@@ -1,0 +1,2207 @@
+{
+  "datadualM-hl": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 7708549,
+      "cycles": 22903656,
+      "stalled-cycles-frontend": 1460251,
+      "branches": 504885,
+      "branch-misses": 21702,
+      "L1-dcache-loads": 3633991,
+      "L1-dcache-load-misses": 898463
+    },
+    {
+      "instructions": 20189807,
+      "cycles": 47248791,
+      "stalled-cycles-frontend": 1569218,
+      "branches": 913788,
+      "branch-misses": 24281,
+      "L1-dcache-loads": 7028675,
+      "L1-dcache-load-misses": 1881371
+    },
+    {
+      "instructions": 56069862,
+      "cycles": 90476644,
+      "stalled-cycles-frontend": 1310126,
+      "branches": 1711340,
+      "branch-misses": 25695,
+      "L1-dcache-loads": 13792278,
+      "L1-dcache-load-misses": 3521727
+    },
+    {
+      "instructions": 116942901,
+      "cycles": 187882893,
+      "stalled-cycles-frontend": 2526412,
+      "branches": 3014373,
+      "branch-misses": 26302,
+      "L1-dcache-loads": 27381027,
+      "L1-dcache-load-misses": 6472414
+    },
+    {
+      "instructions": 206677898,
+      "cycles": 473795455,
+      "stalled-cycles-frontend": 3901610,
+      "branches": 6725841,
+      "branch-misses": 51774,
+      "L1-dcache-loads": 52495048,
+      "L1-dcache-load-misses": 11809546
+    },
+    {
+      "instructions": 406053913,
+      "cycles": 2357163562,
+      "stalled-cycles-frontend": 8341545,
+      "branches": 13762585,
+      "branch-misses": 171798,
+      "L1-dcache-loads": 126336776,
+      "L1-dcache-load-misses": 23848944
+    },
+    {
+      "instructions": 815903538,
+      "cycles": 8144522137,
+      "stalled-cycles-frontend": 21379429,
+      "branches": 28948870,
+      "branch-misses": 527414,
+      "L1-dcache-loads": 265512195,
+      "L1-dcache-load-misses": 48000738
+    },
+    {
+      "instructions": 1632338972,
+      "cycles": 16692573207,
+      "stalled-cycles-frontend": 42648047,
+      "branches": 58037594,
+      "branch-misses": 1064959,
+      "L1-dcache-loads": 533271390,
+      "L1-dcache-load-misses": 96026377
+    },
+    {
+      "instructions": 3266182189,
+      "cycles": 34393827969,
+      "stalled-cycles-frontend": 88824226,
+      "branches": 116364491,
+      "branch-misses": 2145196,
+      "L1-dcache-loads": 1071598056,
+      "L1-dcache-load-misses": 192050429
+    },
+    {
+      "instructions": 6643844643,
+      "cycles": 71139858935,
+      "stalled-cycles-frontend": 298387830,
+      "branches": 258968242,
+      "branch-misses": 7401994,
+      "L1-dcache-loads": 2203133512,
+      "L1-dcache-load-misses": 385027788
+    },
+    {
+      "instructions": 13293401761,
+      "cycles": 143154997539,
+      "stalled-cycles-frontend": 597148571,
+      "branches": 518347985,
+      "branch-misses": 14898854,
+      "L1-dcache-loads": 4416910184,
+      "L1-dcache-load-misses": 1303955527
+    },
+    {
+      "instructions": 26584748486,
+      "cycles": 285464077754,
+      "stalled-cycles-frontend": 1200350537,
+      "branches": 1035362961,
+      "branch-misses": 29633206,
+      "L1-dcache-loads": 8844367584,
+      "L1-dcache-load-misses": 2600879932
+    },
+    {
+      "instructions": 53301300807,
+      "cycles": 608150463921,
+      "stalled-cycles-frontend": 2678553918,
+      "branches": 2101767257,
+      "branch-misses": 63007308,
+      "L1-dcache-loads": 17758773306,
+      "L1-dcache-load-misses": 5169719107
+    },
+    {
+      "instructions": 108333238189,
+      "cycles": 1693964065400,
+      "stalled-cycles-frontend": 7129740356,
+      "branches": 4581369529,
+      "branch-misses": 175626282,
+      "L1-dcache-loads": 36316343619,
+      "L1-dcache-load-misses": 10387618332
+    }
+  ],
+  "datadualM": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 10512821,
+      "cycles": 5158796,
+      "stalled-cycles-frontend": 1137083,
+      "branches": 476538,
+      "branch-misses": 15821,
+      "L1-dcache-loads": 2247508,
+      "L1-dcache-load-misses": 30446
+    },
+    {
+      "instructions": 20485194,
+      "cycles": 8872887,
+      "stalled-cycles-frontend": 1351793,
+      "branches": 885674,
+      "branch-misses": 18880,
+      "L1-dcache-loads": 4336061,
+      "L1-dcache-load-misses": 96646
+    },
+    {
+      "instructions": 33263872,
+      "cycles": 15801010,
+      "stalled-cycles-frontend": 1502783,
+      "branches": 1670443,
+      "branch-misses": 18493,
+      "L1-dcache-loads": 8435363,
+      "L1-dcache-load-misses": 537612
+    },
+    {
+      "instructions": 60975792,
+      "cycles": 29970836,
+      "stalled-cycles-frontend": 1899527,
+      "branches": 3263230,
+      "branch-misses": 22530,
+      "L1-dcache-loads": 16698542,
+      "L1-dcache-load-misses": 1355758
+    },
+    {
+      "instructions": 141012409,
+      "cycles": 56032313,
+      "stalled-cycles-frontend": 2244346,
+      "branches": 6422070,
+      "branch-misses": 24912,
+      "L1-dcache-loads": 33149466,
+      "L1-dcache-load-misses": 2910027
+    },
+    {
+      "instructions": 307754210,
+      "cycles": 108925042,
+      "stalled-cycles-frontend": 1566596,
+      "branches": 12734926,
+      "branch-misses": 28050,
+      "L1-dcache-loads": 66043381,
+      "L1-dcache-load-misses": 5690284
+    },
+    {
+      "instructions": 643867498,
+      "cycles": 225307244,
+      "stalled-cycles-frontend": 3654529,
+      "branches": 25035379,
+      "branch-misses": 41355,
+      "L1-dcache-loads": 131993551,
+      "L1-dcache-load-misses": 10976231
+    },
+    {
+      "instructions": 1260735861,
+      "cycles": 456663270,
+      "stalled-cycles-frontend": 5262703,
+      "branches": 50605784,
+      "branch-misses": 50112,
+      "L1-dcache-loads": 262987600,
+      "L1-dcache-load-misses": 21695022
+    },
+    {
+      "instructions": 2523279624,
+      "cycles": 925946908,
+      "stalled-cycles-frontend": 7819921,
+      "branches": 101040170,
+      "branch-misses": 85372,
+      "L1-dcache-loads": 526144784,
+      "L1-dcache-load-misses": 43748825
+    },
+    {
+      "instructions": 5055791066,
+      "cycles": 1799458586,
+      "stalled-cycles-frontend": 14858462,
+      "branches": 202646563,
+      "branch-misses": 210700,
+      "L1-dcache-loads": 1054739181,
+      "L1-dcache-load-misses": 88398309
+    },
+    {
+      "instructions": 10090282880,
+      "cycles": 4132270380,
+      "stalled-cycles-frontend": 27831927,
+      "branches": 405973456,
+      "branch-misses": 462518,
+      "L1-dcache-loads": 2148795876,
+      "L1-dcache-load-misses": 288427514
+    },
+    {
+      "instructions": 20194654016,
+      "cycles": 8264839442,
+      "stalled-cycles-frontend": 49490180,
+      "branches": 811907211,
+      "branch-misses": 877510,
+      "L1-dcache-loads": 4291772885,
+      "L1-dcache-load-misses": 575892869
+    },
+    {
+      "instructions": 40387002409,
+      "cycles": 16377034966,
+      "stalled-cycles-frontend": 99814535,
+      "branches": 1624005005,
+      "branch-misses": 1768706,
+      "L1-dcache-loads": 8580420974,
+      "L1-dcache-load-misses": 1145371809
+    },
+    {
+      "instructions": 80785571448,
+      "cycles": 32586287753,
+      "stalled-cycles-frontend": 195505342,
+      "branches": 3247621707,
+      "branch-misses": 3450527,
+      "L1-dcache-loads": 17157789278,
+      "L1-dcache-load-misses": 2283162464
+    }
+  ],
+  "datamultiM-hl-1": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 11928576295,
+      "cycles": 138429091324,
+      "stalled-cycles-frontend": 474296389,
+      "branches": 909763004,
+      "branch-misses": 15602754,
+      "L1-dcache-loads": 6383020490,
+      "L1-dcache-load-misses": 393507691
+    },
+    {
+      "instructions": 23850151830,
+      "cycles": 276542865582,
+      "stalled-cycles-frontend": 988808501,
+      "branches": 1817799339,
+      "branch-misses": 31008139,
+      "L1-dcache-loads": 12770191170,
+      "L1-dcache-load-misses": 786848776
+    },
+    {
+      "instructions": 47704981280,
+      "cycles": 551567350490,
+      "stalled-cycles-frontend": 1957467073,
+      "branches": 3636711332,
+      "branch-misses": 62004378,
+      "L1-dcache-loads": 25555143756,
+      "L1-dcache-load-misses": 1573845783
+    },
+    {
+      "instructions": 95607543050,
+      "cycles": 1158217856157,
+      "stalled-cycles-frontend": 4194613352,
+      "branches": 7317330352,
+      "branch-misses": 129962750,
+      "L1-dcache-loads": 51192010568,
+      "L1-dcache-load-misses": 3152357169
+    },
+    {
+      "instructions": 191245775666,
+      "cycles": 2318955119102,
+      "stalled-cycles-frontend": 8599781935,
+      "branches": 14641910081,
+      "branch-misses": 261228179,
+      "L1-dcache-loads": 102384620732,
+      "L1-dcache-load-misses": 6306947032
+    }
+  ],
+  "datamultiM-hl-2": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 16953221,
+      "cycles": 24563665,
+      "stalled-cycles-frontend": 1516074,
+      "branches": 1259187,
+      "branch-misses": 21465,
+      "L1-dcache-loads": 10244807,
+      "L1-dcache-load-misses": 782255
+    },
+    {
+      "instructions": 32093282,
+      "cycles": 51770403,
+      "stalled-cycles-frontend": 1594587,
+      "branches": 2428808,
+      "branch-misses": 25560,
+      "L1-dcache-loads": 20290541,
+      "L1-dcache-load-misses": 1885394
+    },
+    {
+      "instructions": 86189283,
+      "cycles": 102910245,
+      "stalled-cycles-frontend": 1848090,
+      "branches": 4737437,
+      "branch-misses": 29591,
+      "L1-dcache-loads": 40338514,
+      "L1-dcache-load-misses": 3546717
+    },
+    {
+      "instructions": 181931920,
+      "cycles": 212551997,
+      "stalled-cycles-frontend": 2792191,
+      "branches": 8621759,
+      "branch-misses": 31558,
+      "L1-dcache-loads": 79966934,
+      "L1-dcache-load-misses": 6483274
+    },
+    {
+      "instructions": 326313237,
+      "cycles": 528012848,
+      "stalled-cycles-frontend": 3980397,
+      "branches": 18951316,
+      "branch-misses": 51508,
+      "L1-dcache-loads": 154330197,
+      "L1-dcache-load-misses": 11861324
+    },
+    {
+      "instructions": 641486533,
+      "cycles": 2525032162,
+      "stalled-cycles-frontend": 8951682,
+      "branches": 37962388,
+      "branch-misses": 185693,
+      "L1-dcache-loads": 338341106,
+      "L1-dcache-load-misses": 23929834
+    },
+    {
+      "instructions": 1285886408,
+      "cycles": 8333857108,
+      "stalled-cycles-frontend": 22535870,
+      "branches": 77298782,
+      "branch-misses": 539319,
+      "L1-dcache-loads": 688998646,
+      "L1-dcache-load-misses": 48218491
+    },
+    {
+      "instructions": 2572712278,
+      "cycles": 17049089030,
+      "stalled-cycles-frontend": 44528008,
+      "branches": 154684726,
+      "branch-misses": 1086591,
+      "L1-dcache-loads": 1382305118,
+      "L1-dcache-load-misses": 96503674
+    },
+    {
+      "instructions": 5147052527,
+      "cycles": 35030709063,
+      "stalled-cycles-frontend": 91272710,
+      "branches": 309569542,
+      "branch-misses": 2192235,
+      "L1-dcache-loads": 2769795062,
+      "L1-dcache-load-misses": 193103073
+    },
+    {
+      "instructions": 10428140794,
+      "cycles": 71800566922,
+      "stalled-cycles-frontend": 316627184,
+      "branches": 650353489,
+      "branch-misses": 8102542,
+      "L1-dcache-loads": 5612964428,
+      "L1-dcache-load-misses": 388017570
+    },
+    {
+      "instructions": 20859152813,
+      "cycles": 144716017982,
+      "stalled-cycles-frontend": 644016587,
+      "branches": 1301463433,
+      "branch-misses": 16352485,
+      "L1-dcache-loads": 11236309938,
+      "L1-dcache-load-misses": 1273037828
+    },
+    {
+      "instructions": 41710761473,
+      "cycles": 287318737884,
+      "stalled-cycles-frontend": 1309109959,
+      "branches": 2599417490,
+      "branch-misses": 32378389,
+      "L1-dcache-loads": 22481801315,
+      "L1-dcache-load-misses": 2541594868
+    },
+    {
+      "instructions": 83587713293,
+      "cycles": 616768912509,
+      "stalled-cycles-frontend": 2838914120,
+      "branches": 5235843287,
+      "branch-misses": 69285629,
+      "L1-dcache-loads": 45032990512,
+      "L1-dcache-load-misses": 4979735415
+    },
+    {
+      "instructions": 168819855277,
+      "cycles": 1727873738971,
+      "stalled-cycles-frontend": 7154610129,
+      "branches": 10831640462,
+      "branch-misses": 185351094,
+      "L1-dcache-loads": 90841783682,
+      "L1-dcache-load-misses": 9895931403
+    }
+  ],
+  "datamultiM-hl-3": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 9929027119,
+      "cycles": 49398162080,
+      "stalled-cycles-frontend": 244279693,
+      "branches": 563409749,
+      "branch-misses": 5614973,
+      "L1-dcache-loads": 5352809249,
+      "L1-dcache-load-misses": 384876002
+    },
+    {
+      "instructions": 19859283004,
+      "cycles": 99434701353,
+      "stalled-cycles-frontend": 492465216,
+      "branches": 1127203834,
+      "branch-misses": 11240278,
+      "L1-dcache-loads": 10716141809,
+      "L1-dcache-load-misses": 770105238
+    },
+    {
+      "instructions": 39717748007,
+      "cycles": 198674789292,
+      "stalled-cycles-frontend": 977373914,
+      "branches": 2253742046,
+      "branch-misses": 22453185,
+      "L1-dcache-loads": 21439094203,
+      "L1-dcache-load-misses": 1538880284
+    },
+    {
+      "instructions": 79630830102,
+      "cycles": 447697169563,
+      "stalled-cycles-frontend": 2208146098,
+      "branches": 4552041821,
+      "branch-misses": 50466100,
+      "L1-dcache-loads": 43004857852,
+      "L1-dcache-load-misses": 3083839140
+    },
+    {
+      "instructions": 160030214691,
+      "cycles": 1182249548080,
+      "stalled-cycles-frontend": 5239559298,
+      "branches": 9271126473,
+      "branch-misses": 122535650,
+      "L1-dcache-loads": 86389806040,
+      "L1-dcache-load-misses": 6189161651
+    }
+  ],
+  "datamultiM-hl-4": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 10946303,
+      "cycles": 15286469,
+      "stalled-cycles-frontend": 1445084,
+      "branches": 1057150,
+      "branch-misses": 20572,
+      "L1-dcache-loads": 9600610,
+      "L1-dcache-load-misses": 848614
+    },
+    {
+      "instructions": 25834478,
+      "cycles": 30891187,
+      "stalled-cycles-frontend": 1606869,
+      "branches": 2023498,
+      "branch-misses": 23459,
+      "L1-dcache-loads": 18973140,
+      "L1-dcache-load-misses": 1805519
+    },
+    {
+      "instructions": 57572256,
+      "cycles": 62978752,
+      "stalled-cycles-frontend": 2021063,
+      "branches": 3938834,
+      "branch-misses": 26176,
+      "L1-dcache-loads": 37680573,
+      "L1-dcache-load-misses": 4063586
+    },
+    {
+      "instructions": 184112974,
+      "cycles": 132407998,
+      "stalled-cycles-frontend": 2530693,
+      "branches": 7560966,
+      "branch-misses": 31389,
+      "L1-dcache-loads": 75177600,
+      "L1-dcache-load-misses": 6724349
+    },
+    {
+      "instructions": 332490989,
+      "cycles": 282147854,
+      "stalled-cycles-frontend": 3470595,
+      "branches": 14297468,
+      "branch-misses": 44105,
+      "L1-dcache-loads": 138675791,
+      "L1-dcache-load-misses": 12351286
+    },
+    {
+      "instructions": 600358104,
+      "cycles": 1597139752,
+      "stalled-cycles-frontend": 6555760,
+      "branches": 31197645,
+      "branch-misses": 125100,
+      "L1-dcache-loads": 314072295,
+      "L1-dcache-load-misses": 24438593
+    },
+    {
+      "instructions": 1201355532,
+      "cycles": 3903581877,
+      "stalled-cycles-frontend": 12281623,
+      "branches": 62660614,
+      "branch-misses": 270508,
+      "L1-dcache-loads": 642165644,
+      "L1-dcache-load-misses": 49153231
+    },
+    {
+      "instructions": 2401902797,
+      "cycles": 8970735827,
+      "stalled-cycles-frontend": 27048216,
+      "branches": 125812045,
+      "branch-misses": 586866,
+      "L1-dcache-loads": 1290904200,
+      "L1-dcache-load-misses": 98744208
+    },
+    {
+      "instructions": 4802886042,
+      "cycles": 18370845514,
+      "stalled-cycles-frontend": 52498629,
+      "branches": 251688772,
+      "branch-misses": 1160992,
+      "L1-dcache-loads": 2587903487,
+      "L1-dcache-load-misses": 197545466
+    },
+    {
+      "instructions": 9675474027,
+      "cycles": 37893016660,
+      "stalled-cycles-frontend": 190855195,
+      "branches": 519590912,
+      "branch-misses": 4300969,
+      "L1-dcache-loads": 5218505286,
+      "L1-dcache-load-misses": 396446263
+    },
+    {
+      "instructions": 19356897937,
+      "cycles": 76311862699,
+      "stalled-cycles-frontend": 377037842,
+      "branches": 1039897887,
+      "branch-misses": 8654339,
+      "L1-dcache-loads": 10443141711,
+      "L1-dcache-load-misses": 1316034149
+    },
+    {
+      "instructions": 38717229460,
+      "cycles": 153194407357,
+      "stalled-cycles-frontend": 784438096,
+      "branches": 2079999494,
+      "branch-misses": 17337125,
+      "L1-dcache-loads": 21054432593,
+      "L1-dcache-load-misses": 2618374181
+    },
+    {
+      "instructions": 77466886355,
+      "cycles": 315861114559,
+      "stalled-cycles-frontend": 1655108911,
+      "branches": 4168177726,
+      "branch-misses": 35664033,
+      "L1-dcache-loads": 42140167788,
+      "L1-dcache-load-misses": 5259206535
+    },
+    {
+      "instructions": 155731169813,
+      "cycles": 905726824184,
+      "stalled-cycles-frontend": 4191630473,
+      "branches": 8513095783,
+      "branch-misses": 93830418,
+      "L1-dcache-loads": 84705511157,
+      "L1-dcache-load-misses": 10805400305
+    }
+  ],
+  "datamultiM-hl-5": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 9528037151,
+      "cycles": 31567658032,
+      "stalled-cycles-frontend": 209853738,
+      "branches": 493956162,
+      "branch-misses": 6932516,
+      "L1-dcache-loads": 5159159412,
+      "L1-dcache-load-misses": 387674227
+    },
+    {
+      "instructions": 19060625572,
+      "cycles": 63478980362,
+      "stalled-cycles-frontend": 415961554,
+      "branches": 988402436,
+      "branch-misses": 13899457,
+      "L1-dcache-loads": 10321653008,
+      "L1-dcache-load-misses": 775867631
+    },
+    {
+      "instructions": 38120311298,
+      "cycles": 126942545986,
+      "stalled-cycles-frontend": 849098810,
+      "branches": 1976525340,
+      "branch-misses": 27786493,
+      "L1-dcache-loads": 20664618537,
+      "L1-dcache-load-misses": 1551285893
+    },
+    {
+      "instructions": 76263004763,
+      "cycles": 261358625783,
+      "stalled-cycles-frontend": 1737642789,
+      "branches": 3959034144,
+      "branch-misses": 56211076,
+      "L1-dcache-loads": 41372520492,
+      "L1-dcache-load-misses": 3100838748
+    },
+    {
+      "instructions": 152406645261,
+      "cycles": 535672425377,
+      "stalled-cycles-frontend": 3348939135,
+      "branches": 7892883841,
+      "branch-misses": 109158360,
+      "L1-dcache-loads": 82636734820,
+      "L1-dcache-load-misses": 6199698546
+    }
+  ],
+  "datamultiM-hl-6": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 9431487145,
+      "cycles": 27669918136,
+      "stalled-cycles-frontend": 180470381,
+      "branches": 477242514,
+      "branch-misses": 5960113,
+      "L1-dcache-loads": 5096617545,
+      "L1-dcache-load-misses": 387886810
+    },
+    {
+      "instructions": 18863573285,
+      "cycles": 55677541266,
+      "stalled-cycles-frontend": 361924471,
+      "branches": 954707033,
+      "branch-misses": 11857006,
+      "L1-dcache-loads": 10210870311,
+      "L1-dcache-load-misses": 1149158856
+    },
+    {
+      "instructions": 37732598478,
+      "cycles": 111513717664,
+      "stalled-cycles-frontend": 733176589,
+      "branches": 1909395564,
+      "branch-misses": 23815209,
+      "L1-dcache-loads": 20439731995,
+      "L1-dcache-load-misses": 2466051211
+    },
+    {
+      "instructions": 75502773936,
+      "cycles": 235062591004,
+      "stalled-cycles-frontend": 1563900034,
+      "branches": 3828996700,
+      "branch-misses": 48884193,
+      "L1-dcache-loads": 40947944600,
+      "L1-dcache-load-misses": 4626347365
+    },
+    {
+      "instructions": 151537141294,
+      "cycles": 658366056353,
+      "stalled-cycles-frontend": 3748754170,
+      "branches": 7777013197,
+      "branch-misses": 112871854,
+      "L1-dcache-loads": 82221201250,
+      "L1-dcache-load-misses": 10083770839
+    }
+  ],
+  "datamultiM-hl-7": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 9369291110,
+      "cycles": 27440506338,
+      "stalled-cycles-frontend": 175305806,
+      "branches": 467280175,
+      "branch-misses": 5515928,
+      "L1-dcache-loads": 5028727253,
+      "L1-dcache-load-misses": 385952094
+    },
+    {
+      "instructions": 18747503812,
+      "cycles": 55482859750,
+      "stalled-cycles-frontend": 360711779,
+      "branches": 935456158,
+      "branch-misses": 11107153,
+      "L1-dcache-loads": 10130933926,
+      "L1-dcache-load-misses": 771892356
+    },
+    {
+      "instructions": 37496433151,
+      "cycles": 111077581259,
+      "stalled-cycles-frontend": 717775549,
+      "branches": 1870350089,
+      "branch-misses": 22133201,
+      "L1-dcache-loads": 20307965449,
+      "L1-dcache-load-misses": 1544159920
+    },
+    {
+      "instructions": 75022424658,
+      "cycles": 232827931361,
+      "stalled-cycles-frontend": 1514226520,
+      "branches": 3750208403,
+      "branch-misses": 45383702,
+      "L1-dcache-loads": 40684346693,
+      "L1-dcache-load-misses": 3092209990
+    },
+    {
+      "instructions": 150755141468,
+      "cycles": 702083289576,
+      "stalled-cycles-frontend": 3890792287,
+      "branches": 7658403603,
+      "branch-misses": 110901955,
+      "L1-dcache-loads": 81822423162,
+      "L1-dcache-load-misses": 6201201322
+    }
+  ],
+  "datamultiM-hl-8": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 15638414,
+      "cycles": 15603351,
+      "stalled-cycles-frontend": 1581976,
+      "branches": 969759,
+      "branch-misses": 26087,
+      "L1-dcache-loads": 9364685,
+      "L1-dcache-load-misses": 612334
+    },
+    {
+      "instructions": 29113176,
+      "cycles": 29135004,
+      "stalled-cycles-frontend": 1680367,
+      "branches": 1828001,
+      "branch-misses": 31350,
+      "L1-dcache-loads": 18439746,
+      "L1-dcache-load-misses": 2107491
+    },
+    {
+      "instructions": 64423038,
+      "cycles": 65034546,
+      "stalled-cycles-frontend": 2374595,
+      "branches": 3560452,
+      "branch-misses": 44669,
+      "L1-dcache-loads": 36634619,
+      "L1-dcache-load-misses": 4193241
+    },
+    {
+      "instructions": 165391804,
+      "cycles": 131253343,
+      "stalled-cycles-frontend": 2518159,
+      "branches": 6907218,
+      "branch-misses": 62343,
+      "L1-dcache-loads": 72926564,
+      "L1-dcache-load-misses": 7926448
+    },
+    {
+      "instructions": 316475348,
+      "cycles": 287580981,
+      "stalled-cycles-frontend": 4412536,
+      "branches": 13059192,
+      "branch-misses": 105682,
+      "L1-dcache-loads": 136889125,
+      "L1-dcache-load-misses": 14434218
+    },
+    {
+      "instructions": 582195573,
+      "cycles": 1202484757,
+      "stalled-cycles-frontend": 7928363,
+      "branches": 27865238,
+      "branch-misses": 231499,
+      "L1-dcache-loads": 303189040,
+      "L1-dcache-load-misses": 28924351
+    },
+    {
+      "instructions": 1160195290,
+      "cycles": 3117705750,
+      "stalled-cycles-frontend": 15130542,
+      "branches": 56037991,
+      "branch-misses": 479301,
+      "L1-dcache-loads": 620553775,
+      "L1-dcache-load-misses": 59637848
+    },
+    {
+      "instructions": 2319310584,
+      "cycles": 6358411108,
+      "stalled-cycles-frontend": 27491975,
+      "branches": 112013692,
+      "branch-misses": 945470,
+      "L1-dcache-loads": 1252008915,
+      "L1-dcache-load-misses": 120129950
+    },
+    {
+      "instructions": 4639814766,
+      "cycles": 13679465778,
+      "stalled-cycles-frontend": 54241801,
+      "branches": 224384323,
+      "branch-misses": 1926076,
+      "L1-dcache-loads": 2511441742,
+      "L1-dcache-load-misses": 241476729
+    },
+    {
+      "instructions": 9326465732,
+      "cycles": 27499191874,
+      "stalled-cycles-frontend": 172338130,
+      "branches": 460284977,
+      "branch-misses": 5235870,
+      "L1-dcache-loads": 5065664004,
+      "L1-dcache-load-misses": 485227483
+    },
+    {
+      "instructions": 18660307062,
+      "cycles": 55611073975,
+      "stalled-cycles-frontend": 357441213,
+      "branches": 921126155,
+      "branch-misses": 10480229,
+      "L1-dcache-loads": 10161363119,
+      "L1-dcache-load-misses": 1369959106
+    },
+    {
+      "instructions": 37332823889,
+      "cycles": 114892189264,
+      "stalled-cycles-frontend": 734560596,
+      "branches": 1844908870,
+      "branch-misses": 21311839,
+      "L1-dcache-loads": 20465515301,
+      "L1-dcache-load-misses": 2858751400
+    },
+    {
+      "instructions": 74765264749,
+      "cycles": 252595611985,
+      "stalled-cycles-frontend": 1592084775,
+      "branches": 3712869392,
+      "branch-misses": 45524926,
+      "L1-dcache-loads": 41733116981,
+      "L1-dcache-load-misses": 5809567390
+    },
+    {
+      "instructions": 149998166233,
+      "cycles": 687757342153,
+      "stalled-cycles-frontend": 3870054172,
+      "branches": 7531861369,
+      "branch-misses": 104862338,
+      "L1-dcache-loads": 83493480082,
+      "L1-dcache-load-misses": 11660711665
+    }
+  ],
+  "datamultiM-1": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 10056569550,
+      "cycles": 5874968222,
+      "stalled-cycles-frontend": 31583912,
+      "branches": 793235950,
+      "branch-misses": 695722,
+      "L1-dcache-loads": 4718827441,
+      "L1-dcache-load-misses": 86744633
+    },
+    {
+      "instructions": 20113047345,
+      "cycles": 11783407805,
+      "stalled-cycles-frontend": 60660766,
+      "branches": 1586923223,
+      "branch-misses": 1372599,
+      "L1-dcache-loads": 9435374782,
+      "L1-dcache-load-misses": 171946394
+    },
+    {
+      "instructions": 40225031787,
+      "cycles": 23427175970,
+      "stalled-cycles-frontend": 117557633,
+      "branches": 3173880340,
+      "branch-misses": 2682253,
+      "L1-dcache-loads": 18864030178,
+      "L1-dcache-load-misses": 343415834
+    },
+    {
+      "instructions": 80446415029,
+      "cycles": 46778988395,
+      "stalled-cycles-frontend": 239184086,
+      "branches": 6348800446,
+      "branch-misses": 5334104,
+      "L1-dcache-loads": 37720166026,
+      "L1-dcache-load-misses": 684568122
+    },
+    {
+      "instructions": 160903943170,
+      "cycles": 97228035970,
+      "stalled-cycles-frontend": 467469217,
+      "branches": 12701567548,
+      "branch-misses": 11078003,
+      "L1-dcache-loads": 75432343598,
+      "L1-dcache-load-misses": 1367090450
+    }
+  ],
+  "datamultiM-2": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 14969383,
+      "cycles": 8254366,
+      "stalled-cycles-frontend": 1337452,
+      "branches": 1242106,
+      "branch-misses": 18244,
+      "L1-dcache-loads": 8498811,
+      "L1-dcache-load-misses": 72559
+    },
+    {
+      "instructions": 35093344,
+      "cycles": 13960324,
+      "stalled-cycles-frontend": 1259373,
+      "branches": 2379179,
+      "branch-misses": 16104,
+      "L1-dcache-loads": 16746051,
+      "L1-dcache-load-misses": 71042
+    },
+    {
+      "instructions": 61641353,
+      "cycles": 26622871,
+      "stalled-cycles-frontend": 1718258,
+      "branches": 4691050,
+      "branch-misses": 19828,
+      "L1-dcache-loads": 33327793,
+      "L1-dcache-load-misses": 450569
+    },
+    {
+      "instructions": 121399542,
+      "cycles": 49078136,
+      "stalled-cycles-frontend": 1894229,
+      "branches": 9297070,
+      "branch-misses": 23088,
+      "L1-dcache-loads": 66462523,
+      "L1-dcache-load-misses": 1517838
+    },
+    {
+      "instructions": 270848640,
+      "cycles": 93215011,
+      "stalled-cycles-frontend": 1651137,
+      "branches": 18498286,
+      "branch-misses": 27613,
+      "L1-dcache-loads": 132690473,
+      "L1-dcache-load-misses": 2903411
+    },
+    {
+      "instructions": 553856323,
+      "cycles": 194795235,
+      "stalled-cycles-frontend": 3507545,
+      "branches": 36342101,
+      "branch-misses": 30048,
+      "L1-dcache-loads": 265172146,
+      "L1-dcache-load-misses": 5576982
+    },
+    {
+      "instructions": 1102597078,
+      "cycles": 394775741,
+      "stalled-cycles-frontend": 2861210,
+      "branches": 73224301,
+      "branch-misses": 48536,
+      "L1-dcache-loads": 527571771,
+      "L1-dcache-load-misses": 10945599
+    },
+    {
+      "instructions": 2201610280,
+      "cycles": 812349060,
+      "stalled-cycles-frontend": 5662029,
+      "branches": 146869594,
+      "branch-misses": 70927,
+      "L1-dcache-loads": 1059813249,
+      "L1-dcache-load-misses": 21664102
+    },
+    {
+      "instructions": 4400131210,
+      "cycles": 1666220659,
+      "stalled-cycles-frontend": 8871455,
+      "branches": 294207623,
+      "branch-misses": 119599,
+      "L1-dcache-loads": 2117293970,
+      "L1-dcache-load-misses": 44145744
+    },
+    {
+      "instructions": 8801052229,
+      "cycles": 3409336624,
+      "stalled-cycles-frontend": 23718573,
+      "branches": 590168197,
+      "branch-misses": 417931,
+      "L1-dcache-loads": 4248899588,
+      "L1-dcache-load-misses": 89345125
+    },
+    {
+      "instructions": 17622209950,
+      "cycles": 7304999283,
+      "stalled-cycles-frontend": 44586917,
+      "branches": 1180945102,
+      "branch-misses": 860385,
+      "L1-dcache-loads": 8489192079,
+      "L1-dcache-load-misses": 362487237
+    },
+    {
+      "instructions": 35244203303,
+      "cycles": 14981485501,
+      "stalled-cycles-frontend": 87601823,
+      "branches": 2361756716,
+      "branch-misses": 1734031,
+      "L1-dcache-loads": 16976070175,
+      "L1-dcache-load-misses": 731800216
+    },
+    {
+      "instructions": 70501413641,
+      "cycles": 29289757164,
+      "stalled-cycles-frontend": 174386707,
+      "branches": 4724211685,
+      "branch-misses": 3385724,
+      "L1-dcache-loads": 33935501640,
+      "L1-dcache-load-misses": 1437865965
+    },
+    {
+      "instructions": 141008417597,
+      "cycles": 58404175130,
+      "stalled-cycles-frontend": 341773602,
+      "branches": 9446868277,
+      "branch-misses": 6754265,
+      "L1-dcache-loads": 67866270471,
+      "L1-dcache-load-misses": 2867751407
+    }
+  ],
+  "datamultiM-3": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 8350947990,
+      "cycles": 3306495504,
+      "stalled-cycles-frontend": 21389337,
+      "branches": 525097360,
+      "branch-misses": 415151,
+      "L1-dcache-loads": 4092910797,
+      "L1-dcache-load-misses": 87455201
+    },
+    {
+      "instructions": 16773857739,
+      "cycles": 6654122627,
+      "stalled-cycles-frontend": 42473962,
+      "branches": 1047143456,
+      "branch-misses": 787368,
+      "L1-dcache-loads": 8174459802,
+      "L1-dcache-load-misses": 173836108
+    },
+    {
+      "instructions": 33556354614,
+      "cycles": 13340526994,
+      "stalled-cycles-frontend": 82302674,
+      "branches": 2094500784,
+      "branch-misses": 1551490,
+      "L1-dcache-loads": 16340763971,
+      "L1-dcache-load-misses": 347296048
+    },
+    {
+      "instructions": 67199846011,
+      "cycles": 26741330961,
+      "stalled-cycles-frontend": 160910104,
+      "branches": 4185309303,
+      "branch-misses": 3101678,
+      "L1-dcache-loads": 32653779483,
+      "L1-dcache-load-misses": 692355866
+    },
+    {
+      "instructions": 134413031136,
+      "cycles": 53508450986,
+      "stalled-cycles-frontend": 318834861,
+      "branches": 8371034634,
+      "branch-misses": 6168779,
+      "L1-dcache-loads": 65299976690,
+      "L1-dcache-load-misses": 1381559501
+    }
+  ],
+  "datamultiM-4": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 16597431,
+      "cycles": 6443998,
+      "stalled-cycles-frontend": 1327846,
+      "branches": 1039777,
+      "branch-misses": 16794,
+      "L1-dcache-loads": 8016571,
+      "L1-dcache-load-misses": 24929
+    },
+    {
+      "instructions": 27511564,
+      "cycles": 10894938,
+      "stalled-cycles-frontend": 1363250,
+      "branches": 1995141,
+      "branch-misses": 17832,
+      "L1-dcache-loads": 15837514,
+      "L1-dcache-load-misses": 156925
+    },
+    {
+      "instructions": 56286793,
+      "cycles": 20060370,
+      "stalled-cycles-frontend": 1657883,
+      "branches": 3905829,
+      "branch-misses": 19896,
+      "L1-dcache-loads": 31484308,
+      "L1-dcache-load-misses": 554979
+    },
+    {
+      "instructions": 94028392,
+      "cycles": 37920323,
+      "stalled-cycles-frontend": 1910534,
+      "branches": 7715934,
+      "branch-misses": 21738,
+      "L1-dcache-loads": 62747110,
+      "L1-dcache-load-misses": 1689579
+    },
+    {
+      "instructions": 232295993,
+      "cycles": 70454451,
+      "stalled-cycles-frontend": 2337359,
+      "branches": 15346700,
+      "branch-misses": 26941,
+      "L1-dcache-loads": 125287266,
+      "L1-dcache-load-misses": 3043042
+    },
+    {
+      "instructions": 519033279,
+      "cycles": 143984363,
+      "stalled-cycles-frontend": 3533148,
+      "branches": 30670763,
+      "branch-misses": 34185,
+      "L1-dcache-loads": 250349187,
+      "L1-dcache-load-misses": 5651547
+    },
+    {
+      "instructions": 1032195016,
+      "cycles": 331621202,
+      "stalled-cycles-frontend": 3999365,
+      "branches": 60475086,
+      "branch-misses": 46738,
+      "L1-dcache-loads": 504932313,
+      "L1-dcache-load-misses": 11261901
+    },
+    {
+      "instructions": 2036331526,
+      "cycles": 737395424,
+      "stalled-cycles-frontend": 5472568,
+      "branches": 121769715,
+      "branch-misses": 72904,
+      "L1-dcache-loads": 1007558069,
+      "L1-dcache-load-misses": 22177967
+    },
+    {
+      "instructions": 4081596902,
+      "cycles": 1573452276,
+      "stalled-cycles-frontend": 8426427,
+      "branches": 243952741,
+      "branch-misses": 128522,
+      "L1-dcache-loads": 2009982434,
+      "L1-dcache-load-misses": 45276091
+    },
+    {
+      "instructions": 8141411528,
+      "cycles": 3261770266,
+      "stalled-cycles-frontend": 22010368,
+      "branches": 491305321,
+      "branch-misses": 404953,
+      "L1-dcache-loads": 4020740572,
+      "L1-dcache-load-misses": 93713957
+    },
+    {
+      "instructions": 16370137448,
+      "cycles": 6909021712,
+      "stalled-cycles-frontend": 44060822,
+      "branches": 979352454,
+      "branch-misses": 823570,
+      "L1-dcache-loads": 8028267658,
+      "L1-dcache-load-misses": 523487536
+    },
+    {
+      "instructions": 32776093668,
+      "cycles": 14859430753,
+      "stalled-cycles-frontend": 87682292,
+      "branches": 1959446313,
+      "branch-misses": 1734777,
+      "L1-dcache-loads": 16292122251,
+      "L1-dcache-load-misses": 1096417519
+    },
+    {
+      "instructions": 65586645119,
+      "cycles": 29157871505,
+      "stalled-cycles-frontend": 178067376,
+      "branches": 3917489198,
+      "branch-misses": 3362569,
+      "L1-dcache-loads": 32592787690,
+      "L1-dcache-load-misses": 2148693546
+    },
+    {
+      "instructions": 131153855678,
+      "cycles": 58362124179,
+      "stalled-cycles-frontend": 352240019,
+      "branches": 7836006610,
+      "branch-misses": 6702818,
+      "L1-dcache-loads": 65172789693,
+      "L1-dcache-load-misses": 4266072589
+    }
+  ],
+  "datamultiM-5": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 8043611348,
+      "cycles": 3355149732,
+      "stalled-cycles-frontend": 51125279,
+      "branches": 470153948,
+      "branch-misses": 3808189,
+      "L1-dcache-loads": 4031613079,
+      "L1-dcache-load-misses": 88548197
+    },
+    {
+      "instructions": 16118171635,
+      "cycles": 6757674262,
+      "stalled-cycles-frontend": 98994900,
+      "branches": 939275194,
+      "branch-misses": 7572427,
+      "L1-dcache-loads": 8062463996,
+      "L1-dcache-load-misses": 175842554
+    },
+    {
+      "instructions": 32247654095,
+      "cycles": 13650512643,
+      "stalled-cycles-frontend": 197162857,
+      "branches": 1878998801,
+      "branch-misses": 15094230,
+      "L1-dcache-loads": 16130139131,
+      "L1-dcache-load-misses": 351596085
+    },
+    {
+      "instructions": 64553415865,
+      "cycles": 27336470131,
+      "stalled-cycles-frontend": 394507886,
+      "branches": 3756341694,
+      "branch-misses": 30189758,
+      "L1-dcache-loads": 32216101062,
+      "L1-dcache-load-misses": 701968360
+    },
+    {
+      "instructions": 129138901142,
+      "cycles": 54755250895,
+      "stalled-cycles-frontend": 784964364,
+      "branches": 7513176883,
+      "branch-misses": 60292866,
+      "L1-dcache-loads": 64380613299,
+      "L1-dcache-load-misses": 1404232253
+    }
+  ],
+  "datamultiM-6": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 7963495057,
+      "cycles": 3530796570,
+      "stalled-cycles-frontend": 51004325,
+      "branches": 457277881,
+      "branch-misses": 3244280,
+      "L1-dcache-loads": 3965030925,
+      "L1-dcache-load-misses": 92153875
+    },
+    {
+      "instructions": 15940362153,
+      "cycles": 7141890973,
+      "stalled-cycles-frontend": 99005783,
+      "branches": 912849444,
+      "branch-misses": 6449010,
+      "L1-dcache-loads": 7940993482,
+      "L1-dcache-load-misses": 597343900
+    },
+    {
+      "instructions": 31938803456,
+      "cycles": 14376381671,
+      "stalled-cycles-frontend": 195672917,
+      "branches": 1825165493,
+      "branch-misses": 12877568,
+      "L1-dcache-loads": 15841472969,
+      "L1-dcache-load-misses": 1359958694
+    },
+    {
+      "instructions": 63912697309,
+      "cycles": 28740512304,
+      "stalled-cycles-frontend": 390582396,
+      "branches": 3650590232,
+      "branch-misses": 25706209,
+      "L1-dcache-loads": 31680014182,
+      "L1-dcache-load-misses": 2380450839
+    },
+    {
+      "instructions": 127836435015,
+      "cycles": 57227139830,
+      "stalled-cycles-frontend": 777903966,
+      "branches": 7298122917,
+      "branch-misses": 51308974,
+      "L1-dcache-loads": 63347700919,
+      "L1-dcache-load-misses": 5421446905
+    }
+  ],
+  "datamultiM-7": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 7896095198,
+      "cycles": 3715485491,
+      "stalled-cycles-frontend": 47365736,
+      "branches": 447745183,
+      "branch-misses": 2851193,
+      "L1-dcache-loads": 3945742752,
+      "L1-dcache-load-misses": 88772429
+    },
+    {
+      "instructions": 15849184121,
+      "cycles": 7488367833,
+      "stalled-cycles-frontend": 92112273,
+      "branches": 894087500,
+      "branch-misses": 5677703,
+      "L1-dcache-loads": 7875324098,
+      "L1-dcache-load-misses": 176985344
+    },
+    {
+      "instructions": 31710262645,
+      "cycles": 15007535055,
+      "stalled-cycles-frontend": 179118104,
+      "branches": 1786879336,
+      "branch-misses": 11290065,
+      "L1-dcache-loads": 15746063062,
+      "L1-dcache-load-misses": 354001250
+    },
+    {
+      "instructions": 63449150282,
+      "cycles": 30051981241,
+      "stalled-cycles-frontend": 364838513,
+      "branches": 3573921211,
+      "branch-misses": 22617302,
+      "L1-dcache-loads": 31483612928,
+      "L1-dcache-load-misses": 707066122
+    },
+    {
+      "instructions": 126929983385,
+      "cycles": 59914932812,
+      "stalled-cycles-frontend": 723034868,
+      "branches": 7147484355,
+      "branch-misses": 45235302,
+      "L1-dcache-loads": 62934868027,
+      "L1-dcache-load-misses": 1414493664
+    }
+  ],
+  "datamultiM-8": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 16397199,
+      "cycles": 7679530,
+      "stalled-cycles-frontend": 1372257,
+      "branches": 952574,
+      "branch-misses": 22328,
+      "L1-dcache-loads": 7896566,
+      "L1-dcache-load-misses": 23588
+    },
+    {
+      "instructions": 27723286,
+      "cycles": 13790855,
+      "stalled-cycles-frontend": 1582465,
+      "branches": 1818019,
+      "branch-misses": 29411,
+      "L1-dcache-loads": 15600408,
+      "L1-dcache-load-misses": 303754
+    },
+    {
+      "instructions": 43118545,
+      "cycles": 26840312,
+      "stalled-cycles-frontend": 1967345,
+      "branches": 3535491,
+      "branch-misses": 40084,
+      "L1-dcache-loads": 30967452,
+      "L1-dcache-load-misses": 1121355
+    },
+    {
+      "instructions": 109470027,
+      "cycles": 49663889,
+      "stalled-cycles-frontend": 2220988,
+      "branches": 6951663,
+      "branch-misses": 57980,
+      "L1-dcache-loads": 61682988,
+      "L1-dcache-load-misses": 2654924
+    },
+    {
+      "instructions": 250161988,
+      "cycles": 94356672,
+      "stalled-cycles-frontend": 2163896,
+      "branches": 13782113,
+      "branch-misses": 92545,
+      "L1-dcache-loads": 123037714,
+      "L1-dcache-load-misses": 5122527
+    },
+    {
+      "instructions": 495493247,
+      "cycles": 198607226,
+      "stalled-cycles-frontend": 4676692,
+      "branches": 27171478,
+      "branch-misses": 162753,
+      "L1-dcache-loads": 246024484,
+      "L1-dcache-load-misses": 10027000
+    },
+    {
+      "instructions": 995333235,
+      "cycles": 408759244,
+      "stalled-cycles-frontend": 5519068,
+      "branches": 54756266,
+      "branch-misses": 313215,
+      "L1-dcache-loads": 489029072,
+      "L1-dcache-load-misses": 19629787
+    },
+    {
+      "instructions": 1983191120,
+      "cycles": 888354889,
+      "stalled-cycles-frontend": 10562652,
+      "branches": 109117861,
+      "branch-misses": 605847,
+      "L1-dcache-loads": 980475331,
+      "L1-dcache-load-misses": 39736490
+    },
+    {
+      "instructions": 3944700588,
+      "cycles": 1860682548,
+      "stalled-cycles-frontend": 18388039,
+      "branches": 219167821,
+      "branch-misses": 1192771,
+      "L1-dcache-loads": 1958373885,
+      "L1-dcache-load-misses": 80478239
+    },
+    {
+      "instructions": 7871974510,
+      "cycles": 3723999041,
+      "stalled-cycles-frontend": 44050191,
+      "branches": 439481144,
+      "branch-misses": 2554238,
+      "L1-dcache-loads": 3928555478,
+      "L1-dcache-load-misses": 164528133
+    },
+    {
+      "instructions": 15777840458,
+      "cycles": 7848992498,
+      "stalled-cycles-frontend": 86178704,
+      "branches": 879323540,
+      "branch-misses": 5132965,
+      "L1-dcache-loads": 7841610123,
+      "L1-dcache-load-misses": 638638103
+    },
+    {
+      "instructions": 31565186051,
+      "cycles": 17171453023,
+      "stalled-cycles-frontend": 181087373,
+      "branches": 1759420981,
+      "branch-misses": 10373337,
+      "L1-dcache-loads": 15973480941,
+      "L1-dcache-load-misses": 1403426918
+    },
+    {
+      "instructions": 63174168602,
+      "cycles": 43522588124,
+      "stalled-cycles-frontend": 389779202,
+      "branches": 3527300202,
+      "branch-misses": 21685525,
+      "L1-dcache-loads": 32828173255,
+      "L1-dcache-load-misses": 3228740605
+    },
+    {
+      "instructions": 126356641795,
+      "cycles": 87314008004,
+      "stalled-cycles-frontend": 796741514,
+      "branches": 7055542983,
+      "branch-misses": 43457743,
+      "L1-dcache-loads": 65741274461,
+      "L1-dcache-load-misses": 6410643291
+    }
+  ],
+  "datanorM-hl": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 7941063,
+      "cycles": 19890459,
+      "stalled-cycles-frontend": 8860982,
+      "branches": 1477780,
+      "branch-misses": 381864,
+      "L1-dcache-loads": 8882396,
+      "L1-dcache-load-misses": 606597
+    },
+    {
+      "instructions": 16249882,
+      "cycles": 37566629,
+      "stalled-cycles-frontend": 16468863,
+      "branches": 2865178,
+      "branch-misses": 745630,
+      "L1-dcache-loads": 17601790,
+      "L1-dcache-load-misses": 1676294
+    },
+    {
+      "instructions": 33013402,
+      "cycles": 72861559,
+      "stalled-cycles-frontend": 31871445,
+      "branches": 5639194,
+      "branch-misses": 1472470,
+      "L1-dcache-loads": 35106046,
+      "L1-dcache-load-misses": 3500132
+    },
+    {
+      "instructions": 81783201,
+      "cycles": 149772962,
+      "stalled-cycles-frontend": 58516897,
+      "branches": 10835693,
+      "branch-misses": 2921573,
+      "L1-dcache-loads": 70402817,
+      "L1-dcache-load-misses": 6438456
+    },
+    {
+      "instructions": 155088388,
+      "cycles": 332410726,
+      "stalled-cycles-frontend": 128421462,
+      "branches": 21710436,
+      "branch-misses": 5670561,
+      "L1-dcache-loads": 144393375,
+      "L1-dcache-load-misses": 11920962
+    },
+    {
+      "instructions": 298635458,
+      "cycles": 1055203664,
+      "stalled-cycles-frontend": 313719655,
+      "branches": 44503218,
+      "branch-misses": 11652895,
+      "L1-dcache-loads": 382499222,
+      "L1-dcache-load-misses": 23820123
+    },
+    {
+      "instructions": 595639406,
+      "cycles": 2480999964,
+      "stalled-cycles-frontend": 608970105,
+      "branches": 89241086,
+      "branch-misses": 23386663,
+      "L1-dcache-loads": 786494529,
+      "L1-dcache-load-misses": 47583292
+    },
+    {
+      "instructions": 1190504447,
+      "cycles": 5031792090,
+      "stalled-cycles-frontend": 1230537679,
+      "branches": 178440909,
+      "branch-misses": 46772091,
+      "L1-dcache-loads": 1584865901,
+      "L1-dcache-load-misses": 95096909
+    },
+    {
+      "instructions": 2380084576,
+      "cycles": 10289790999,
+      "stalled-cycles-frontend": 2465957966,
+      "branches": 357061287,
+      "branch-misses": 93611761,
+      "L1-dcache-loads": 3194437378,
+      "L1-dcache-load-misses": 190132229
+    },
+    {
+      "instructions": 4802516436,
+      "cycles": 22011795416,
+      "stalled-cycles-frontend": 4632979080,
+      "branches": 724036448,
+      "branch-misses": 188506861,
+      "L1-dcache-loads": 6182402538,
+      "L1-dcache-load-misses": 380689089
+    },
+    {
+      "instructions": 9605621992,
+      "cycles": 43782197527,
+      "stalled-cycles-frontend": 9132101018,
+      "branches": 1447498544,
+      "branch-misses": 376897240,
+      "L1-dcache-loads": 12271174149,
+      "L1-dcache-load-misses": 761067336
+    },
+    {
+      "instructions": 19207894631,
+      "cycles": 86450512093,
+      "stalled-cycles-frontend": 17803335004,
+      "branches": 2894269833,
+      "branch-misses": 753700329,
+      "L1-dcache-loads": 24125514650,
+      "L1-dcache-load-misses": 1521833494
+    },
+    {
+      "instructions": 38433357510,
+      "cycles": 176725333765,
+      "stalled-cycles-frontend": 36350141130,
+      "branches": 5791102025,
+      "branch-misses": 1508026421,
+      "L1-dcache-loads": 48938058715,
+      "L1-dcache-load-misses": 3043630473
+    },
+    {
+      "instructions": 76901042020,
+      "cycles": 369207510057,
+      "stalled-cycles-frontend": 75137062995,
+      "branches": 11597180405,
+      "branch-misses": 3018462760,
+      "L1-dcache-loads": 101322452484,
+      "L1-dcache-load-misses": 6086817051
+    }
+  ],
+  "datanorM": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 6896436,
+      "cycles": 12188666,
+      "stalled-cycles-frontend": 7491932,
+      "branches": 1445645,
+      "branch-misses": 375658,
+      "L1-dcache-loads": 3753564
+    },
+    {
+      "instructions": 12812522,
+      "cycles": 23145435,
+      "stalled-cycles-frontend": 14106070,
+      "branches": 2860271,
+      "branch-misses": 745640,
+      "L1-dcache-loads": 7426595,
+      "L1-dcache-load-misses": 298474
+    },
+    {
+      "instructions": 23055941,
+      "cycles": 43701192,
+      "stalled-cycles-frontend": 26946298,
+      "branches": 5625055,
+      "branch-misses": 1467604,
+      "L1-dcache-loads": 14618377,
+      "L1-dcache-load-misses": 732118
+    },
+    {
+      "instructions": 52162384,
+      "cycles": 79305240,
+      "stalled-cycles-frontend": 51650272,
+      "branches": 11137936,
+      "branch-misses": 2911186,
+      "L1-dcache-loads": 28988954,
+      "L1-dcache-load-misses": 1457296
+    },
+    {
+      "instructions": 106421439,
+      "cycles": 166282261,
+      "stalled-cycles-frontend": 101162333,
+      "branches": 21945221,
+      "branch-misses": 5813612,
+      "L1-dcache-loads": 57762539,
+      "L1-dcache-load-misses": 2797824
+    },
+    {
+      "instructions": 214126895,
+      "cycles": 334589570,
+      "stalled-cycles-frontend": 203278757,
+      "branches": 44039183,
+      "branch-misses": 11517667,
+      "L1-dcache-loads": 114627578,
+      "L1-dcache-load-misses": 5428632
+    },
+    {
+      "instructions": 424628061,
+      "cycles": 667385280,
+      "stalled-cycles-frontend": 405059869,
+      "branches": 88266817,
+      "branch-misses": 23081792,
+      "L1-dcache-loads": 229605313,
+      "L1-dcache-load-misses": 10721597
+    },
+    {
+      "instructions": 848740544,
+      "cycles": 1333666560,
+      "stalled-cycles-frontend": 807514282,
+      "branches": 176670542,
+      "branch-misses": 46209986,
+      "L1-dcache-loads": 459708035,
+      "L1-dcache-load-misses": 21498841
+    },
+    {
+      "instructions": 1694362400,
+      "cycles": 2668910460,
+      "stalled-cycles-frontend": 1617044715,
+      "branches": 353376080,
+      "branch-misses": 92419108,
+      "L1-dcache-loads": 919856007,
+      "L1-dcache-load-misses": 43147710
+    },
+    {
+      "instructions": 3393355124,
+      "cycles": 5402425021,
+      "stalled-cycles-frontend": 3247639580,
+      "branches": 709471196,
+      "branch-misses": 185158434,
+      "L1-dcache-loads": 1847788190,
+      "L1-dcache-load-misses": 86412615
+    },
+    {
+      "instructions": 6788172684,
+      "cycles": 10811290184,
+      "stalled-cycles-frontend": 6503694907,
+      "branches": 1418322415,
+      "branch-misses": 370414470,
+      "L1-dcache-loads": 3693412977,
+      "L1-dcache-load-misses": 171205703
+    },
+    {
+      "instructions": 13576973587,
+      "cycles": 21626995102,
+      "stalled-cycles-frontend": 13004431779,
+      "branches": 2837803557,
+      "branch-misses": 740828117,
+      "L1-dcache-loads": 7383381553,
+      "L1-dcache-load-misses": 342251612
+    },
+    {
+      "instructions": 27150776829,
+      "cycles": 43224824096,
+      "stalled-cycles-frontend": 25983140738,
+      "branches": 5674843772,
+      "branch-misses": 1481975009,
+      "L1-dcache-loads": 14764521835,
+      "L1-dcache-load-misses": 681576418
+    },
+    {
+      "instructions": 54302541416,
+      "cycles": 86425812040,
+      "stalled-cycles-frontend": 51922694230,
+      "branches": 11350415016,
+      "branch-misses": 2963611054,
+      "L1-dcache-loads": 29522282701,
+      "L1-dcache-load-misses": 1361468361
+    }
+  ],
+  "datapredM-hl": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 13046072,
+      "cycles": 45980031,
+      "stalled-cycles-frontend": 1496981,
+      "branches": 848109,
+      "branch-misses": 23962,
+      "L1-dcache-loads": 3611567,
+      "L1-dcache-load-misses": 903434
+    },
+    {
+      "instructions": 27935766,
+      "cycles": 86040718,
+      "stalled-cycles-frontend": 1435669,
+      "branches": 1592236,
+      "branch-misses": 28951,
+      "L1-dcache-loads": 6997745,
+      "L1-dcache-load-misses": 1783892
+    },
+    {
+      "instructions": 63470380,
+      "cycles": 179354306,
+      "stalled-cycles-frontend": 2594199,
+      "branches": 2816384,
+      "branch-misses": 27806,
+      "L1-dcache-loads": 13703403,
+      "L1-dcache-load-misses": 3256803
+    },
+    {
+      "instructions": 111690219,
+      "cycles": 424908531,
+      "stalled-cycles-frontend": 2246616,
+      "branches": 6262636,
+      "branch-misses": 49168,
+      "L1-dcache-loads": 25764655,
+      "L1-dcache-load-misses": 5954581
+    },
+    {
+      "instructions": 220066957,
+      "cycles": 945128517,
+      "stalled-cycles-frontend": 4219865,
+      "branches": 11947340,
+      "branch-misses": 83925,
+      "L1-dcache-loads": 53203775,
+      "L1-dcache-load-misses": 11834636
+    },
+    {
+      "instructions": 442311762,
+      "cycles": 5146960420,
+      "stalled-cycles-frontend": 13487091,
+      "branches": 25488199,
+      "branch-misses": 343046,
+      "L1-dcache-loads": 129838421,
+      "L1-dcache-load-misses": 24026141
+    },
+    {
+      "instructions": 892199760,
+      "cycles": 14797293829,
+      "stalled-cycles-frontend": 35725468,
+      "branches": 52907057,
+      "branch-misses": 938937,
+      "L1-dcache-loads": 268084208,
+      "L1-dcache-load-misses": 48369350
+    },
+    {
+      "instructions": 1787230290,
+      "cycles": 30897443024,
+      "stalled-cycles-frontend": 74005423,
+      "branches": 106454499,
+      "branch-misses": 1938837,
+      "L1-dcache-loads": 538616989,
+      "L1-dcache-load-misses": 96801842
+    },
+    {
+      "instructions": 3578112010,
+      "cycles": 64246836170,
+      "stalled-cycles-frontend": 151052646,
+      "branches": 213565244,
+      "branch-misses": 3972047,
+      "L1-dcache-loads": 1082429174,
+      "L1-dcache-load-misses": 193775563
+    },
+    {
+      "instructions": 7374819160,
+      "cycles": 135112018980,
+      "stalled-cycles-frontend": 430341202,
+      "branches": 477833160,
+      "branch-misses": 14016573,
+      "L1-dcache-loads": 2274637463,
+      "L1-dcache-load-misses": 389514623
+    },
+    {
+      "instructions": 14749575002,
+      "cycles": 270340390065,
+      "stalled-cycles-frontend": 877829475,
+      "branches": 955354296,
+      "branch-misses": 28012616,
+      "L1-dcache-loads": 4562041552,
+      "L1-dcache-load-misses": 778866009
+    },
+    {
+      "instructions": 29491197940,
+      "cycles": 539209130767,
+      "stalled-cycles-frontend": 1774237022,
+      "branches": 1910264295,
+      "branch-misses": 55899295,
+      "L1-dcache-loads": 9128838995,
+      "L1-dcache-load-misses": 1557817525
+    },
+    {
+      "instructions": 59192715804,
+      "cycles": 1134925495261,
+      "stalled-cycles-frontend": 3836483083,
+      "branches": 3864865827,
+      "branch-misses": 117357234,
+      "L1-dcache-loads": 18349340113,
+      "L1-dcache-load-misses": 3120412952
+    },
+    {
+      "instructions": 118385978793,
+      "cycles": 2273425045583,
+      "stalled-cycles-frontend": 8185906680,
+      "branches": 7731173501,
+      "branch-misses": 236018560,
+      "L1-dcache-loads": 36698534954,
+      "L1-dcache-load-misses": 6250124282
+    }
+  ],
+  "datapredM": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+      "instructions": 9393933,
+      "cycles": 8419580,
+      "stalled-cycles-frontend": 1298615,
+      "branches": 811285,
+      "branch-misses": 17499,
+      "L1-dcache-loads": 2217724,
+      "L1-dcache-load-misses": 97780
+    },
+    {
+      "instructions": 19575840,
+      "cycles": 14974165,
+      "stalled-cycles-frontend": 1368514,
+      "branches": 1540501,
+      "branch-misses": 19316,
+      "L1-dcache-loads": 4240989,
+      "L1-dcache-load-misses": 273705
+    },
+    {
+      "instructions": 29468283,
+      "cycles": 28138330,
+      "stalled-cycles-frontend": 1610061,
+      "branches": 2984313,
+      "branch-misses": 19636,
+      "L1-dcache-loads": 8251359,
+      "L1-dcache-load-misses": 523244
+    },
+    {
+      "instructions": 70931163,
+      "cycles": 53255614,
+      "stalled-cycles-frontend": 1940153,
+      "branches": 5891962,
+      "branch-misses": 24285,
+      "L1-dcache-loads": 16317367,
+      "L1-dcache-load-misses": 1539855
+    },
+    {
+      "instructions": 170210532,
+      "cycles": 101437075,
+      "stalled-cycles-frontend": 1527104,
+      "branches": 11695352,
+      "branch-misses": 30334,
+      "L1-dcache-loads": 32417533,
+      "L1-dcache-load-misses": 2853322
+    },
+    {
+      "instructions": 346866561,
+      "cycles": 207917025,
+      "stalled-cycles-frontend": 3173506,
+      "branches": 22927680,
+      "branch-misses": 28544,
+      "L1-dcache-loads": 64559473,
+      "L1-dcache-load-misses": 5527977
+    },
+    {
+      "instructions": 691682571,
+      "cycles": 415568755,
+      "stalled-cycles-frontend": 2546472,
+      "branches": 46335136,
+      "branch-misses": 51300,
+      "L1-dcache-loads": 128413917,
+      "L1-dcache-load-misses": 10816809
+    },
+    {
+      "instructions": 1391977091,
+      "cycles": 832183976,
+      "stalled-cycles-frontend": 4870948,
+      "branches": 92503727,
+      "branch-misses": 78215,
+      "L1-dcache-loads": 256990116,
+      "L1-dcache-load-misses": 21508470
+    },
+    {
+      "instructions": 2774942454,
+      "cycles": 1666314222,
+      "stalled-cycles-frontend": 7154858,
+      "branches": 185000796,
+      "branch-misses": 119286,
+      "L1-dcache-loads": 513389006,
+      "L1-dcache-load-misses": 43045522
+    },
+    {
+      "instructions": 5551223559,
+      "cycles": 3362853570,
+      "stalled-cycles-frontend": 17854023,
+      "branches": 371717978,
+      "branch-misses": 433237,
+      "L1-dcache-loads": 1031121387,
+      "L1-dcache-load-misses": 86047564
+    },
+    {
+      "instructions": 11100098072,
+      "cycles": 6713059716,
+      "stalled-cycles-frontend": 34790911,
+      "branches": 743331112,
+      "branch-misses": 736339,
+      "L1-dcache-loads": 2062909545,
+      "L1-dcache-load-misses": 170814397
+    },
+    {
+      "instructions": 22191996432,
+      "cycles": 13421282978,
+      "stalled-cycles-frontend": 65121474,
+      "branches": 1486943732,
+      "branch-misses": 1415550,
+      "L1-dcache-loads": 4124121219,
+      "L1-dcache-load-misses": 341339628
+    },
+    {
+      "instructions": 44396992008,
+      "cycles": 26828872305,
+      "stalled-cycles-frontend": 131417505,
+      "branches": 2974099022,
+      "branch-misses": 2813338,
+      "L1-dcache-loads": 8246447125,
+      "L1-dcache-load-misses": 679873866
+    },
+    {
+      "instructions": 88781402919,
+      "cycles": 53633539268,
+      "stalled-cycles-frontend": 261745002,
+      "branches": 5948193846,
+      "branch-misses": 5623704,
+      "L1-dcache-loads": 16491542293,
+      "L1-dcache-load-misses": 1357603249
+    }
+  ]
+}

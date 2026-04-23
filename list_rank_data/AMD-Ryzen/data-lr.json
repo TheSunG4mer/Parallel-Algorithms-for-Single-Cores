@@ -1,0 +1,932 @@
+{
+  "datalistrank-1": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "datalistrank-2": [
+    {
+      "task-clock": 1383620,
+      "instructions": 1041386,
+      "cycles": 2490500,
+      "stalled-cycles-frontend": 1293764,
+      "branches": 197161,
+      "branch-misses": 22572,
+      "L1-dcache-loads": 498642,
+      "L1-dcache-load-misses": 3708
+    },
+    {
+      "task-clock": 1717801,
+      "instructions": 1487915,
+      "cycles": 4227863,
+      "stalled-cycles-frontend": 2113295,
+      "branches": 325278,
+      "branch-misses": 32912,
+      "L1-dcache-loads": 821377,
+      "L1-dcache-load-misses": 36133
+    },
+    {
+      "task-clock": 2503600,
+      "instructions": 2609873,
+      "cycles": 5042427,
+      "stalled-cycles-frontend": 1926926,
+      "branches": 520216,
+      "branch-misses": 42014,
+      "L1-dcache-loads": 1336016,
+      "L1-dcache-load-misses": 87862
+    },
+    {
+      "task-clock": 5134133,
+      "instructions": 6154121,
+      "cycles": 10004704,
+      "stalled-cycles-frontend": 3127080,
+      "branches": 1243770,
+      "branch-misses": 101476,
+      "L1-dcache-loads": 3087386,
+      "L1-dcache-load-misses": 82648
+    },
+    {
+      "task-clock": 9068431,
+      "instructions": 11962564,
+      "cycles": 18749697,
+      "stalled-cycles-frontend": 4556147,
+      "branches": 2409711,
+      "branch-misses": 174358,
+      "L1-dcache-loads": 5863419,
+      "L1-dcache-load-misses": 370493
+    },
+    {
+      "task-clock": 15961274,
+      "instructions": 24159011,
+      "cycles": 35865940,
+      "stalled-cycles-frontend": 7279287,
+      "branches": 4456613,
+      "branch-misses": 315974,
+      "L1-dcache-loads": 11139707,
+      "L1-dcache-load-misses": 1310144
+    },
+    {
+      "task-clock": 33935140,
+      "instructions": 53594204,
+      "cycles": 67938124,
+      "stalled-cycles-frontend": 11385670,
+      "branches": 8771209,
+      "branch-misses": 595938,
+      "L1-dcache-loads": 21823208,
+      "L1-dcache-load-misses": 2420061
+    },
+    {
+      "task-clock": 67713668,
+      "instructions": 105733033,
+      "cycles": 138565697,
+      "stalled-cycles-frontend": 22199631,
+      "branches": 17567363,
+      "branch-misses": 1148587,
+      "L1-dcache-loads": 39875839,
+      "L1-dcache-load-misses": 4412933
+    },
+    {
+      "task-clock": 115908371,
+      "instructions": 204758736,
+      "cycles": 294279930,
+      "stalled-cycles-frontend": 42246631,
+      "branches": 34831521,
+      "branch-misses": 2263403,
+      "L1-dcache-loads": 84615388,
+      "L1-dcache-load-misses": 8568114
+    },
+    {
+      "task-clock": 273775528,
+      "instructions": 385646484,
+      "cycles": 726535634,
+      "stalled-cycles-frontend": 83037986,
+      "branches": 68511672,
+      "branch-misses": 4391730,
+      "L1-dcache-loads": 171168519,
+      "L1-dcache-load-misses": 17180495
+    },
+    {
+      "task-clock": 679147887,
+      "instructions": 785209564,
+      "cycles": 2604355434,
+      "stalled-cycles-frontend": 165959602,
+      "branches": 141729736,
+      "branch-misses": 9101871,
+      "L1-dcache-loads": 349291765,
+      "L1-dcache-load-misses": 34527572
+    },
+    {
+      "task-clock": 1640844615,
+      "instructions": 1611684209,
+      "cycles": 6826663897,
+      "stalled-cycles-frontend": 333635694,
+      "branches": 286460825,
+      "branch-misses": 17880072,
+      "L1-dcache-loads": 708398399,
+      "L1-dcache-load-misses": 69596093
+    },
+    {
+      "task-clock": 3310957978,
+      "instructions": 3119290768,
+      "cycles": 13785833926,
+      "stalled-cycles-frontend": 672363030,
+      "branches": 555282192,
+      "branch-misses": 35941035,
+      "L1-dcache-loads": 1406827909,
+      "L1-dcache-load-misses": 140043234
+    },
+    {
+      "task-clock": 6557916249,
+      "instructions": 6140071010,
+      "cycles": 27326249875,
+      "stalled-cycles-frontend": 1347375715,
+      "branches": 1089000789,
+      "branch-misses": 72071265,
+      "L1-dcache-loads": 2817379744,
+      "L1-dcache-load-misses": 281863336
+    },
+    {
+      "task-clock": 13399855176,
+      "instructions": 12374804131,
+      "cycles": 55836836111,
+      "stalled-cycles-frontend": 2723726626,
+      "branches": 2178432175,
+      "branch-misses": 144760351,
+      "L1-dcache-loads": 5704423008,
+      "L1-dcache-load-misses": 599222175
+    },
+    {
+      "task-clock": 26794116206,
+      "instructions": 24827344325,
+      "cycles": 111687031123,
+      "stalled-cycles-frontend": 5474353449,
+      "branches": 4354169214,
+      "branch-misses": 291017167,
+      "L1-dcache-loads": 11458358741,
+      "L1-dcache-load-misses": 1122049787
+    },
+    {
+      "task-clock": 56294466082,
+      "instructions": 50306066403,
+      "cycles": 234612923928,
+      "stalled-cycles-frontend": 11034099803,
+      "branches": 8845292380,
+      "branch-misses": 584145216,
+      "L1-dcache-loads": 23209818166,
+      "L1-dcache-load-misses": 2255054015
+    },
+    {
+      "task-clock": 129994612433,
+      "instructions": 102477058229,
+      "cycles": 541735983351,
+      "stalled-cycles-frontend": 22369811152,
+      "branches": 18125993507,
+      "branch-misses": 1174738487,
+      "L1-dcache-loads": 47048424242,
+      "L1-dcache-load-misses": 4551988995
+    }
+  ],
+  "datalistrank-4": [
+    {
+      "task-clock": 1382671,
+      "instructions": 1135691,
+      "cycles": 2766960,
+      "stalled-cycles-frontend": 1453540,
+      "branches": 234779,
+      "branch-misses": 26652,
+      "L1-dcache-loads": 578550,
+      "L1-dcache-load-misses": 5577
+    },
+    {
+      "task-clock": 1804260,
+      "instructions": 1689060,
+      "cycles": 3630624,
+      "stalled-cycles-frontend": 1774511,
+      "branches": 366126,
+      "branch-misses": 34693,
+      "L1-dcache-loads": 896563,
+      "L1-dcache-load-misses": 25998
+    },
+    {
+      "task-clock": 2363771,
+      "instructions": 3003663,
+      "cycles": 4903529,
+      "stalled-cycles-frontend": 2048937,
+      "branches": 573802,
+      "branch-misses": 47362,
+      "L1-dcache-loads": 1471253,
+      "L1-dcache-load-misses": 46562
+    },
+    {
+      "task-clock": 4923571,
+      "instructions": 6240107,
+      "cycles": 10296867,
+      "stalled-cycles-frontend": 3611241,
+      "branches": 1432195,
+      "branch-misses": 116642,
+      "L1-dcache-loads": 3438725,
+      "L1-dcache-load-misses": 166712
+    },
+    {
+      "task-clock": 8609643,
+      "instructions": 12146600,
+      "cycles": 17778823,
+      "stalled-cycles-frontend": 4988978,
+      "branches": 2698720,
+      "branch-misses": 191242,
+      "L1-dcache-loads": 6380575,
+      "L1-dcache-load-misses": 406372
+    },
+    {
+      "task-clock": 14396374,
+      "instructions": 19808252,
+      "cycles": 32174495,
+      "stalled-cycles-frontend": 7644509,
+      "branches": 4764095,
+      "branch-misses": 330366,
+      "L1-dcache-loads": 11750971,
+      "L1-dcache-load-misses": 1315160
+    },
+    {
+      "task-clock": 26083297,
+      "instructions": 55767657,
+      "cycles": 61096839,
+      "stalled-cycles-frontend": 12401051,
+      "branches": 9231351,
+      "branch-misses": 608875,
+      "L1-dcache-loads": 22760362,
+      "L1-dcache-load-misses": 2459413
+    },
+    {
+      "task-clock": 56638565,
+      "instructions": 115993970,
+      "cycles": 122282068,
+      "stalled-cycles-frontend": 22542690,
+      "branches": 18604320,
+      "branch-misses": 1133470,
+      "L1-dcache-loads": 44844378,
+      "L1-dcache-load-misses": 4595350
+    },
+    {
+      "task-clock": 95435359,
+      "instructions": 202865851,
+      "cycles": 242630700,
+      "stalled-cycles-frontend": 42635162,
+      "branches": 36352900,
+      "branch-misses": 2231354,
+      "L1-dcache-loads": 88689734,
+      "L1-dcache-load-misses": 8898107
+    },
+    {
+      "task-clock": 220691900,
+      "instructions": 407499303,
+      "cycles": 592760553,
+      "stalled-cycles-frontend": 83857939,
+      "branches": 69670541,
+      "branch-misses": 4400508,
+      "L1-dcache-loads": 176527671,
+      "L1-dcache-load-misses": 18253188
+    },
+    {
+      "task-clock": 528520466,
+      "instructions": 848652017,
+      "cycles": 2163879572,
+      "stalled-cycles-frontend": 167559182,
+      "branches": 150698425,
+      "branch-misses": 9109378,
+      "L1-dcache-loads": 365263188,
+      "L1-dcache-load-misses": 35534692
+    },
+    {
+      "task-clock": 1291202549,
+      "instructions": 1730582261,
+      "cycles": 5364334850,
+      "stalled-cycles-frontend": 333039266,
+      "branches": 307417800,
+      "branch-misses": 17787129,
+      "L1-dcache-loads": 739001820,
+      "L1-dcache-load-misses": 71387668
+    },
+    {
+      "task-clock": 2663998608,
+      "instructions": 3375540635,
+      "cycles": 11091509467,
+      "stalled-cycles-frontend": 666396165,
+      "branches": 597474739,
+      "branch-misses": 35863116,
+      "L1-dcache-loads": 1465470464,
+      "L1-dcache-load-misses": 142415208
+    },
+    {
+      "task-clock": 5297269061,
+      "instructions": 6629454330,
+      "cycles": 22066575633,
+      "stalled-cycles-frontend": 1333934366,
+      "branches": 1167782379,
+      "branch-misses": 71642732,
+      "L1-dcache-loads": 2936418391,
+      "L1-dcache-load-misses": 285690696
+    },
+    {
+      "task-clock": 10780909470,
+      "instructions": 13318746331,
+      "cycles": 44928416099,
+      "stalled-cycles-frontend": 2685577329,
+      "branches": 2331879197,
+      "branch-misses": 144018000,
+      "L1-dcache-loads": 5926715009,
+      "L1-dcache-load-misses": 585643681
+    },
+    {
+      "task-clock": 21803209398,
+      "instructions": 26783775232,
+      "cycles": 90868052235,
+      "stalled-cycles-frontend": 5395776330,
+      "branches": 4683772459,
+      "branch-misses": 289494328,
+      "L1-dcache-loads": 11937292700,
+      "L1-dcache-load-misses": 1141530303
+    },
+    {
+      "task-clock": 44934476443,
+      "instructions": 53923471557,
+      "cycles": 187219695236,
+      "stalled-cycles-frontend": 10887708876,
+      "branches": 9426981707,
+      "branch-misses": 581537004,
+      "L1-dcache-loads": 24108360349,
+      "L1-dcache-load-misses": 2278749929
+    },
+    {
+      "task-clock": 108086245980,
+      "instructions": 112080974313,
+      "cycles": 450322790553,
+      "stalled-cycles-frontend": 22048493042,
+      "branches": 19781407046,
+      "branch-misses": 1169437861,
+      "L1-dcache-loads": 49231230867,
+      "L1-dcache-load-misses": 4605210774
+    }
+  ],
+  "datalistrank-8": [
+    {
+      "task-clock": 1789940,
+      "instructions": 1405035,
+      "cycles": 3277542,
+      "stalled-cycles-frontend": 1698785,
+      "branches": 311388,
+      "branch-misses": 35012,
+      "L1-dcache-loads": 736758,
+      "L1-dcache-load-misses": 14726
+    },
+    {
+      "task-clock": 1907262,
+      "instructions": 2353677,
+      "cycles": 4184936,
+      "stalled-cycles-frontend": 2022270,
+      "branches": 434427,
+      "branch-misses": 42560,
+      "L1-dcache-loads": 1059063,
+      "L1-dcache-load-misses": 3730
+    },
+    {
+      "task-clock": 2638000,
+      "instructions": 3845261,
+      "cycles": 5652310,
+      "stalled-cycles-frontend": 2373379,
+      "branches": 750979,
+      "branch-misses": 58449,
+      "L1-dcache-loads": 1754778,
+      "L1-dcache-load-misses": 57825
+    },
+    {
+      "task-clock": 5475400,
+      "instructions": 7502908,
+      "cycles": 11155756,
+      "stalled-cycles-frontend": 4118748,
+      "branches": 1747968,
+      "branch-misses": 136213,
+      "L1-dcache-loads": 3955103,
+      "L1-dcache-load-misses": 195136
+    },
+    {
+      "task-clock": 8818054,
+      "instructions": 12554929,
+      "cycles": 17769485,
+      "stalled-cycles-frontend": 5505453,
+      "branches": 3124292,
+      "branch-misses": 212207,
+      "L1-dcache-loads": 7084944,
+      "L1-dcache-load-misses": 538374
+    },
+    {
+      "task-clock": 14875356,
+      "instructions": 21753760,
+      "cycles": 29472433,
+      "stalled-cycles-frontend": 7910286,
+      "branches": 5285749,
+      "branch-misses": 351358,
+      "L1-dcache-loads": 12615934,
+      "L1-dcache-load-misses": 1442144
+    },
+    {
+      "task-clock": 24185087,
+      "instructions": 61792411,
+      "cycles": 55724995,
+      "stalled-cycles-frontend": 12917276,
+      "branches": 9996186,
+      "branch-misses": 629486,
+      "L1-dcache-loads": 24178184,
+      "L1-dcache-load-misses": 2801179
+    },
+    {
+      "task-clock": 50348111,
+      "instructions": 123963995,
+      "cycles": 106155647,
+      "stalled-cycles-frontend": 23235294,
+      "branches": 18991491,
+      "branch-misses": 1153060,
+      "L1-dcache-loads": 48133120,
+      "L1-dcache-load-misses": 5382917
+    },
+    {
+      "task-clock": 81725162,
+      "instructions": 230040547,
+      "cycles": 217446052,
+      "stalled-cycles-frontend": 42797647,
+      "branches": 39434915,
+      "branch-misses": 2292527,
+      "L1-dcache-loads": 92620181,
+      "L1-dcache-load-misses": 10609481
+    },
+    {
+      "task-clock": 194341341,
+      "instructions": 433326249,
+      "cycles": 521592683,
+      "stalled-cycles-frontend": 86011437,
+      "branches": 74454189,
+      "branch-misses": 4275458,
+      "L1-dcache-loads": 186947101,
+      "L1-dcache-load-misses": 21849577
+    },
+    {
+      "task-clock": 421012688,
+      "instructions": 891255282,
+      "cycles": 1678716223,
+      "stalled-cycles-frontend": 165637090,
+      "branches": 155327352,
+      "branch-misses": 9064008,
+      "L1-dcache-loads": 379055192,
+      "L1-dcache-load-misses": 40520675
+    },
+    {
+      "task-clock": 1029536095,
+      "instructions": 1886891389,
+      "cycles": 4277246073,
+      "stalled-cycles-frontend": 329208524,
+      "branches": 330541908,
+      "branch-misses": 17695039,
+      "L1-dcache-loads": 786753481,
+      "L1-dcache-load-misses": 81177319
+    },
+    {
+      "task-clock": 2151613846,
+      "instructions": 3693862118,
+      "cycles": 8958449137,
+      "stalled-cycles-frontend": 666368875,
+      "branches": 655315949,
+      "branch-misses": 35711103,
+      "L1-dcache-loads": 1558062175,
+      "L1-dcache-load-misses": 163605431
+    },
+    {
+      "task-clock": 4100820318,
+      "instructions": 7059707901,
+      "cycles": 17076986112,
+      "stalled-cycles-frontend": 1322743035,
+      "branches": 1232235284,
+      "branch-misses": 71195251,
+      "L1-dcache-loads": 3082000883,
+      "L1-dcache-load-misses": 341563625
+    },
+    {
+      "task-clock": 8215264110,
+      "instructions": 14083430333,
+      "cycles": 34231650778,
+      "stalled-cycles-frontend": 2666056751,
+      "branches": 2447470560,
+      "branch-misses": 143462129,
+      "L1-dcache-loads": 6178089901,
+      "L1-dcache-load-misses": 674719385
+    },
+    {
+      "task-clock": 16632605427,
+      "instructions": 28257038787,
+      "cycles": 69306335181,
+      "stalled-cycles-frontend": 5347490746,
+      "branches": 4902840975,
+      "branch-misses": 288318625,
+      "L1-dcache-loads": 12481755682,
+      "L1-dcache-load-misses": 1364214690
+    },
+    {
+      "task-clock": 35772630075,
+      "instructions": 57595317382,
+      "cycles": 149010495533,
+      "stalled-cycles-frontend": 10773340223,
+      "branches": 10020426088,
+      "branch-misses": 579042298,
+      "L1-dcache-loads": 25301583326,
+      "L1-dcache-load-misses": 2694153940
+    },
+    {
+      "task-clock": 84776542726,
+      "instructions": 119925189656,
+      "cycles": 353122107912,
+      "stalled-cycles-frontend": 21801656837,
+      "branches": 21024902391,
+      "branch-misses": 1163933756,
+      "L1-dcache-loads": 51723044357,
+      "L1-dcache-load-misses": 5265403389
+    }
+  ],
+  "datalistrank-16": [
+    {
+      "task-clock": 2117090,
+      "instructions": 1892119,
+      "cycles": 4107177,
+      "stalled-cycles-frontend": 2027513,
+      "branches": 415744,
+      "branch-misses": 47413,
+      "L1-dcache-loads": 964867,
+      "L1-dcache-load-misses": 28910
+    },
+    {
+      "task-clock": 2416202,
+      "instructions": 2916642,
+      "cycles": 4787062,
+      "stalled-cycles-frontend": 2158551,
+      "branches": 603508,
+      "branch-misses": 55851,
+      "L1-dcache-loads": 1358680,
+      "L1-dcache-load-misses": 14203
+    },
+    {
+      "task-clock": 3344390,
+      "instructions": 4174878,
+      "cycles": 6607388,
+      "stalled-cycles-frontend": 2681453,
+      "branches": 947288,
+      "branch-misses": 75123,
+      "L1-dcache-loads": 2115704,
+      "L1-dcache-load-misses": 156471
+    },
+    {
+      "task-clock": 6733322,
+      "instructions": 9921073,
+      "cycles": 13452883,
+      "stalled-cycles-frontend": 4957342,
+      "branches": 2088623,
+      "branch-misses": 175596,
+      "L1-dcache-loads": 4799694,
+      "L1-dcache-load-misses": 241392
+    },
+    {
+      "task-clock": 10088535,
+      "instructions": 16511487,
+      "cycles": 20259502,
+      "stalled-cycles-frontend": 6330796,
+      "branches": 3625619,
+      "branch-misses": 252406,
+      "L1-dcache-loads": 8173788,
+      "L1-dcache-load-misses": 439800
+    },
+    {
+      "task-clock": 16332483,
+      "instructions": 26502695,
+      "cycles": 33098215,
+      "stalled-cycles-frontend": 8862285,
+      "branches": 6372985,
+      "branch-misses": 394630,
+      "L1-dcache-loads": 14497471,
+      "L1-dcache-load-misses": 1596234
+    },
+    {
+      "task-clock": 28328088,
+      "instructions": 72973384,
+      "cycles": 59235756,
+      "stalled-cycles-frontend": 13566176,
+      "branches": 11681713,
+      "branch-misses": 677620,
+      "L1-dcache-loads": 27074300,
+      "L1-dcache-load-misses": 3293258
+    },
+    {
+      "task-clock": 52509762,
+      "instructions": 127657350,
+      "cycles": 108173656,
+      "stalled-cycles-frontend": 24108604,
+      "branches": 18159373,
+      "branch-misses": 1187379,
+      "L1-dcache-loads": 50858289,
+      "L1-dcache-load-misses": 6626025
+    },
+    {
+      "task-clock": 84164374,
+      "instructions": 253870987,
+      "cycles": 226679708,
+      "stalled-cycles-frontend": 45104727,
+      "branches": 44711400,
+      "branch-misses": 2342602,
+      "L1-dcache-loads": 100652415,
+      "L1-dcache-load-misses": 12410501
+    },
+    {
+      "task-clock": 191736015,
+      "instructions": 455132008,
+      "cycles": 509763964,
+      "stalled-cycles-frontend": 86236956,
+      "branches": 78789354,
+      "branch-misses": 4502708,
+      "L1-dcache-loads": 198854968,
+      "L1-dcache-load-misses": 26720569
+    },
+    {
+      "task-clock": 388076709,
+      "instructions": 958411310,
+      "cycles": 1477490750,
+      "stalled-cycles-frontend": 169600275,
+      "branches": 167679013,
+      "branch-misses": 9020720,
+      "L1-dcache-loads": 408583860,
+      "L1-dcache-load-misses": 53094417
+    },
+    {
+      "task-clock": 828264499,
+      "instructions": 1933153182,
+      "cycles": 3438711827,
+      "stalled-cycles-frontend": 335058944,
+      "branches": 341647167,
+      "branch-misses": 17921820,
+      "L1-dcache-loads": 824815263,
+      "L1-dcache-load-misses": 106649015
+    },
+    {
+      "task-clock": 1760508540,
+      "instructions": 3948099343,
+      "cycles": 7324678336,
+      "stalled-cycles-frontend": 662230015,
+      "branches": 694288733,
+      "branch-misses": 35664929,
+      "L1-dcache-loads": 1666274685,
+      "L1-dcache-load-misses": 209340121
+    },
+    {
+      "task-clock": 3659006926,
+      "instructions": 8030747172,
+      "cycles": 15236557485,
+      "stalled-cycles-frontend": 1330932718,
+      "branches": 1418836783,
+      "branch-misses": 71262618,
+      "L1-dcache-loads": 3395610318,
+      "L1-dcache-load-misses": 434745702
+    },
+    {
+      "task-clock": 7074895423,
+      "instructions": 15424294362,
+      "cycles": 29476313204,
+      "stalled-cycles-frontend": 2647167184,
+      "branches": 2694704073,
+      "branch-misses": 143402978,
+      "L1-dcache-loads": 6734231808,
+      "L1-dcache-load-misses": 862243457
+    },
+    {
+      "task-clock": 13397283007,
+      "instructions": 29234898449,
+      "cycles": 55811961516,
+      "stalled-cycles-frontend": 5288647963,
+      "branches": 5040763770,
+      "branch-misses": 287810967,
+      "L1-dcache-loads": 13184140782,
+      "L1-dcache-load-misses": 1783043197
+    },
+    {
+      "task-clock": 30713170989,
+      "instructions": 61908909338,
+      "cycles": 127901358777,
+      "stalled-cycles-frontend": 10699207406,
+      "branches": 10790280015,
+      "branch-misses": 578551670,
+      "L1-dcache-loads": 26941985126,
+      "L1-dcache-load-misses": 3381387222
+    },
+    {
+      "task-clock": 75184916592,
+      "instructions": 131124391242,
+      "cycles": 313085268611,
+      "stalled-cycles-frontend": 21733054271,
+      "branches": 23062801274,
+      "branch-misses": 1160483972,
+      "L1-dcache-loads": 55672662239,
+      "L1-dcache-load-misses": 6800304080
+    }
+  ],
+  "datanaiverank": [
+    {
+      "task-clock": 4257160,
+      "instructions": 1555956,
+      "cycles": 8926941,
+      "stalled-cycles-frontend": 4633216,
+      "branches": 341771,
+      "branch-misses": 58523,
+      "L1-dcache-loads": 827614,
+      "L1-dcache-load-misses": 4810
+    },
+    {
+      "task-clock": 4743061,
+      "instructions": 1697439,
+      "cycles": 9801412,
+      "stalled-cycles-frontend": 4521101,
+      "branches": 374876,
+      "branch-misses": 57697,
+      "L1-dcache-loads": 892009,
+      "L1-dcache-load-misses": 14153
+    },
+    {
+      "task-clock": 6622551,
+      "instructions": 2109334,
+      "cycles": 14134035,
+      "stalled-cycles-frontend": 4743698,
+      "branches": 479255,
+      "branch-misses": 62251,
+      "L1-dcache-loads": 1105635,
+      "L1-dcache-load-misses": 52887
+    },
+    {
+      "task-clock": 10378236,
+      "instructions": 2769350,
+      "cycles": 21837033,
+      "stalled-cycles-frontend": 4604424,
+      "branches": 648426,
+      "branch-misses": 63328,
+      "L1-dcache-loads": 1448564,
+      "L1-dcache-load-misses": 194043
+    },
+    {
+      "task-clock": 19608108,
+      "instructions": 4095620,
+      "cycles": 41906356,
+      "stalled-cycles-frontend": 4915352,
+      "branches": 1009292,
+      "branch-misses": 69864,
+      "L1-dcache-loads": 2405668,
+      "L1-dcache-load-misses": 602994
+    },
+    {
+      "task-clock": 41354053,
+      "instructions": 6121773,
+      "cycles": 88374926,
+      "stalled-cycles-frontend": 5318490,
+      "branches": 1728491,
+      "branch-misses": 82158,
+      "L1-dcache-loads": 4525435,
+      "L1-dcache-load-misses": 2126560
+    },
+    {
+      "task-clock": 88415385,
+      "instructions": 16675354,
+      "cycles": 180554461,
+      "stalled-cycles-frontend": 5300640,
+      "branches": 3127311,
+      "branch-misses": 96533,
+      "L1-dcache-loads": 8648892,
+      "L1-dcache-load-misses": 3993430
+    },
+    {
+      "task-clock": 180110060,
+      "instructions": 32943108,
+      "cycles": 377419346,
+      "stalled-cycles-frontend": 7781111,
+      "branches": 5048440,
+      "branch-misses": 109307,
+      "L1-dcache-loads": 16876244,
+      "L1-dcache-load-misses": 6904099
+    },
+    {
+      "task-clock": 331050478,
+      "instructions": 57423215,
+      "cycles": 843247615,
+      "stalled-cycles-frontend": 8690306,
+      "branches": 11766090,
+      "branch-misses": 171334,
+      "L1-dcache-loads": 31163221,
+      "L1-dcache-load-misses": 11489446
+    },
+    {
+      "task-clock": 768240425,
+      "instructions": 114758546,
+      "cycles": 2000876786,
+      "stalled-cycles-frontend": 13595944,
+      "branches": 22533397,
+      "branch-misses": 270779,
+      "L1-dcache-loads": 73328684,
+      "L1-dcache-load-misses": 24450026
+    },
+    {
+      "task-clock": 2150929107,
+      "instructions": 232831664,
+      "cycles": 8626095178,
+      "stalled-cycles-frontend": 28518147,
+      "branches": 46567818,
+      "branch-misses": 676526,
+      "L1-dcache-loads": 163219268,
+      "L1-dcache-load-misses": 48657139
+    },
+    {
+      "task-clock": 5907093223,
+      "instructions": 478451708,
+      "cycles": 24557256479,
+      "stalled-cycles-frontend": 66215599,
+      "branches": 96180053,
+      "branch-misses": 1697282,
+      "L1-dcache-loads": 346985258,
+      "L1-dcache-load-misses": 97399665
+    },
+    {
+      "task-clock": 13603039156,
+      "instructions": 973023964,
+      "cycles": 56650259174,
+      "stalled-cycles-frontend": 140731944,
+      "branches": 195701300,
+      "branch-misses": 3775719,
+      "L1-dcache-loads": 715347356,
+      "L1-dcache-load-misses": 195047822
+    },
+    {
+      "task-clock": 29586753715,
+      "instructions": 1967170506,
+      "cycles": 123293350000,
+      "stalled-cycles-frontend": 293885138,
+      "branches": 395910609,
+      "branch-misses": 8067488,
+      "L1-dcache-loads": 1455961311,
+      "L1-dcache-load-misses": 390554127
+    },
+    {
+      "task-clock": 62067603992,
+      "instructions": 3958099391,
+      "cycles": 258653660057,
+      "stalled-cycles-frontend": 604451900,
+      "branches": 796636151,
+      "branch-misses": 16786533,
+      "L1-dcache-loads": 2956781075,
+      "L1-dcache-load-misses": 781518307
+    },
+    {
+      "task-clock": 127749073059,
+      "instructions": 7951949736,
+      "cycles": 532556364003,
+      "stalled-cycles-frontend": 1239078011,
+      "branches": 1600896941,
+      "branch-misses": 34445832,
+      "L1-dcache-loads": 6059286811,
+      "L1-dcache-load-misses": 1563920428
+    },
+    {
+      "task-clock": 261878527505,
+      "instructions": 15962205239,
+      "cycles": 1091680868313,
+      "stalled-cycles-frontend": 2539862024,
+      "branches": 3213131127,
+      "branch-misses": 70402714,
+      "L1-dcache-loads": 12602826213,
+      "L1-dcache-load-misses": 3128345598
+    },
+    {
+      "task-clock": 577952524018,
+      "instructions": 32452197897,
+      "cycles": 2409598381959,
+      "stalled-cycles-frontend": 5531853306,
+      "branches": 6532104505,
+      "branch-misses": 154582010,
+      "L1-dcache-loads": 26565031004,
+      "L1-dcache-load-misses": 6274421889
+    }
+  ]
+}

@@ -1,0 +1,2662 @@
+Test starst: 15 2 1
+
+ Performance counter stats for process id '14063':
+
+         1,817,681      task-clock                       #    0.002 CPUs utilized             
+                 1      context-switches                 #  550.152 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.650 K/sec                     
+         1,671,881      instructions                     #    0.36  insn per cycle            
+                                                  #    0.10  stalled cycles per insn     (57.16%)
+         4,656,014      cycles                           #    2.562 GHz                         (51.56%)
+           174,817      stalled-cycles-frontend          #    3.75% frontend cycles idle      
+            87,662      branches                         #   48.227 M/sec                     
+             3,012      branch-misses                    #    3.44% of all branches           
+           367,457      L1-dcache-loads                  #  202.157 M/sec                     
+            81,678      L1-dcache-load-misses            #   22.23% of all L1-dcache accesses   (91.28%)
+
+       1.001085486 seconds time elapsed
+
+Test starst: 15 2 2
+
+ Performance counter stats for process id '14070':
+
+         1,824,401      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.644 K/sec                     
+           822,871      instructions                     #    0.18  insn per cycle            
+                                                  #    0.20  stalled cycles per insn     (45.50%)
+         4,630,082      cycles                           #    2.538 GHz                         (91.35%)
+           160,672      stalled-cycles-frontend          #    3.47% frontend cycles idle      
+            88,118      branches                         #   48.300 M/sec                     
+             2,568      branch-misses                    #    2.91% of all branches           
+           367,407      L1-dcache-loads                  #  201.385 M/sec                     
+           102,460      L1-dcache-load-misses            #   27.89% of all L1-dcache accesses   (63.14%)
+
+       1.001084199 seconds time elapsed
+
+Test starst: 15 2 3
+
+ Performance counter stats for process id '14078':
+
+         1,773,930      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.691 K/sec                     
+         1,636,492      instructions                     #    0.36  insn per cycle            
+                                                  #    0.09  stalled cycles per insn     (44.07%)
+         4,596,914      cycles                           #    2.591 GHz                         (63.10%)
+           148,787      stalled-cycles-frontend          #    3.24% frontend cycles idle      
+            84,235      branches                         #   47.485 M/sec                     
+             2,320      branch-misses                    #    2.75% of all branches           
+           360,242      L1-dcache-loads                  #  203.076 M/sec                     
+            80,097      L1-dcache-load-misses            #   22.23% of all L1-dcache accesses   (92.83%)
+
+       1.001546898 seconds time elapsed
+
+Test starst: 15 2 4
+
+ Performance counter stats for process id '14085':
+
+         1,815,341      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.653 K/sec                     
+         1,487,619      instructions                     #    0.31  insn per cycle            
+                                                  #    0.10  stalled cycles per insn     (45.25%)
+         4,755,374      cycles                           #    2.620 GHz                         (66.46%)
+           142,813      stalled-cycles-frontend          #    3.00% frontend cycles idle      
+            84,489      branches                         #   46.542 M/sec                     
+             2,370      branch-misses                    #    2.81% of all branches           
+           360,973      L1-dcache-loads                  #  198.846 M/sec                     
+            83,104      L1-dcache-load-misses            #   23.02% of all L1-dcache accesses   (88.28%)
+
+       1.001549591 seconds time elapsed
+
+Test starst: 15 2 5
+
+ Performance counter stats for process id '14092':
+
+         1,891,910      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.586 K/sec                     
+           867,536      instructions                     #    0.19  insn per cycle            
+                                                  #    0.17  stalled cycles per insn     (53.05%)
+         4,587,984      cycles                           #    2.425 GHz                       
+           148,656      stalled-cycles-frontend          #    3.24% frontend cycles idle      
+            84,567      branches                         #   44.699 M/sec                     
+             2,429      branch-misses                    #    2.87% of all branches           
+           361,202      L1-dcache-loads                  #  190.919 M/sec                     
+           108,791      L1-dcache-load-misses            #   30.12% of all L1-dcache accesses   (46.95%)
+
+       1.001090749 seconds time elapsed
+
+Test starst: 15 2 6
+
+ Performance counter stats for process id '14099':
+
+         1,760,161      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.704 K/sec                     
+         1,780,699      instructions                     #    0.38  insn per cycle            
+                                                  #    0.09  stalled cycles per insn     (43.67%)
+         4,630,791      cycles                           #    2.631 GHz                         (60.26%)
+           154,656      stalled-cycles-frontend          #    3.34% frontend cycles idle      
+            85,226      branches                         #   48.419 M/sec                     
+             2,551      branch-misses                    #    2.99% of all branches           
+           362,319      L1-dcache-loads                  #  205.844 M/sec                     
+            78,294      L1-dcache-load-misses            #   21.61% of all L1-dcache accesses   (96.07%)
+
+       1.001121014 seconds time elapsed
+
+Test starst: 15 2 7
+
+ Performance counter stats for process id '14106':
+
+         1,806,201      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.661 K/sec                     
+         1,015,050      instructions                     #    0.23  insn per cycle            
+                                                  #    0.15  stalled cycles per insn     (45.04%)
+         4,510,716      cycles                           #    2.497 GHz                         (80.79%)
+           151,655      stalled-cycles-frontend          #    3.36% frontend cycles idle      
+            84,306      branches                         #   46.676 M/sec                     
+             2,361      branch-misses                    #    2.80% of all branches           
+           359,777      L1-dcache-loads                  #  199.190 M/sec                     
+            95,081      L1-dcache-load-misses            #   26.43% of all L1-dcache accesses   (74.17%)
+
+       1.001064817 seconds time elapsed
+
+Test starst: 15 2 8
+
+ Performance counter stats for process id '14113':
+
+         1,841,491      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.629 K/sec                     
+         1,322,292      instructions                     #    0.29  insn per cycle            
+                                                  #    0.10  stalled cycles per insn     (45.92%)
+         4,626,773      cycles                           #    2.513 GHz                         (71.03%)
+           131,258      stalled-cycles-frontend          #    2.84% frontend cycles idle      
+            83,946      branches                         #   45.586 M/sec                     
+             2,250      branch-misses                    #    2.68% of all branches           
+           358,542      L1-dcache-loads                  #  194.702 M/sec                     
+            86,823      L1-dcache-load-misses            #   24.22% of all L1-dcache accesses   (83.05%)
+
+       1.001094799 seconds time elapsed
+
+Test starst: 15 2 9
+
+ Performance counter stats for process id '14120':
+
+         1,670,770      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.796 K/sec                     
+           918,145      instructions                     #    0.21  insn per cycle            
+                                                  #    0.15  stalled cycles per insn     (53.39%)
+         4,453,466      cycles                           #    2.666 GHz                       
+           133,658      stalled-cycles-frontend          #    3.00% frontend cycles idle      
+            81,545      branches                         #   48.807 M/sec                     
+             1,810      branch-misses                    #    2.22% of all branches           
+           353,987      L1-dcache-loads                  #  211.871 M/sec                     
+           104,353      L1-dcache-load-misses            #   29.48% of all L1-dcache accesses   (46.61%)
+
+       1.001549319 seconds time elapsed
+
+Test starst: 15 2 10
+
+ Performance counter stats for process id '14127':
+
+         1,811,601      task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.656 K/sec                     
+         1,523,487      instructions                     #    0.34  insn per cycle            
+                                                  #    0.10  stalled cycles per insn     (45.33%)
+         4,531,917      cycles                           #    2.502 GHz                         (65.77%)
+           150,009      stalled-cycles-frontend          #    3.31% frontend cycles idle      
+            84,015      branches                         #   46.376 M/sec                     
+             2,291      branch-misses                    #    2.73% of all branches           
+           359,661      L1-dcache-loads                  #  198.532 M/sec                     
+            82,753      L1-dcache-load-misses            #   23.01% of all L1-dcache accesses   (88.90%)
+
+       1.001096439 seconds time elapsed
+
+Test starst: 16 2 1
+
+ Performance counter stats for process id '14134':
+
+         3,341,321      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  897.848 /sec                      
+         3,176,644      instructions                     #    0.37  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (70.21%)
+         8,673,002      cycles                           #    2.596 GHz                         (70.08%)
+           195,140      stalled-cycles-frontend          #    2.25% frontend cycles idle        (70.10%)
+           155,791      branches                         #   46.626 M/sec                       (98.23%)
+             2,645      branch-misses                    #    1.70% of all branches           
+           695,754      L1-dcache-loads                  #  208.227 M/sec                     
+           160,348      L1-dcache-load-misses            #   23.05% of all L1-dcache accesses   (91.38%)
+
+       1.001081631 seconds time elapsed
+
+Test starst: 16 2 2
+
+ Performance counter stats for process id '14141':
+
+         3,387,521      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  885.603 /sec                      
+         2,700,366      instructions                     #    0.36  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (70.72%)
+         7,445,199      cycles                           #    2.198 GHz                         (70.47%)
+            86,655      stalled-cycles-frontend          #    1.16% frontend cycles idle        (80.72%)
+           157,700      branches                         #   46.553 M/sec                     
+             2,529      branch-misses                    #    1.60% of all branches           
+           694,867      L1-dcache-loads                  #  205.126 M/sec                     
+           178,743      L1-dcache-load-misses            #   25.72% of all L1-dcache accesses   (78.09%)
+
+       1.001067605 seconds time elapsed
+
+Test starst: 16 2 3
+
+ Performance counter stats for process id '14148':
+
+         3,274,381      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  916.204 /sec                      
+         2,719,011      instructions                     #    0.30  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (69.67%)
+         9,023,494      cycles                           #    2.756 GHz                         (69.50%)
+           149,891      stalled-cycles-frontend          #    1.66% frontend cycles idle        (82.56%)
+           159,877      branches                         #   48.827 M/sec                     
+             2,953      branch-misses                    #    1.85% of all branches           
+           698,874      L1-dcache-loads                  #  213.437 M/sec                     
+           179,533      L1-dcache-load-misses            #   25.69% of all L1-dcache accesses   (78.27%)
+
+       1.001095978 seconds time elapsed
+
+Test starst: 16 2 4
+
+ Performance counter stats for process id '14155':
+
+         3,319,631      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  903.715 /sec                      
+         2,479,557      instructions                     #    0.28  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (69.98%)
+         8,804,193      cycles                           #    2.652 GHz                         (69.97%)
+           124,320      stalled-cycles-frontend          #    1.41% frontend cycles idle        (89.45%)
+           161,812      branches                         #   48.744 M/sec                     
+             2,863      branch-misses                    #    1.77% of all branches           
+           704,070      L1-dcache-loads                  #  212.093 M/sec                     
+           193,342      L1-dcache-load-misses            #   27.46% of all L1-dcache accesses   (70.60%)
+
+       1.001094331 seconds time elapsed
+
+Test starst: 16 2 5
+
+ Performance counter stats for process id '14162':
+
+         3,304,851      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  907.757 /sec                      
+         2,411,143      instructions                     #    0.28  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (69.76%)
+         8,685,108      cycles                           #    2.628 GHz                         (69.74%)
+            97,922      stalled-cycles-frontend          #    1.13% frontend cycles idle        (90.89%)
+           159,214      branches                         #   48.176 M/sec                     
+             2,736      branch-misses                    #    1.72% of all branches           
+           697,218      L1-dcache-loads                  #  210.968 M/sec                     
+           195,304      L1-dcache-load-misses            #   28.01% of all L1-dcache accesses   (69.62%)
+
+       1.001071515 seconds time elapsed
+
+Test starst: 16 2 6
+
+ Performance counter stats for process id '14169':
+
+         3,279,951      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  914.648 /sec                      
+         2,668,593      instructions                     #    0.30  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (69.69%)
+         8,801,553      cycles                           #    2.683 GHz                         (69.53%)
+           124,798      stalled-cycles-frontend          #    1.42% frontend cycles idle        (83.80%)
+           158,945      branches                         #   48.460 M/sec                     
+             2,761      branch-misses                    #    1.74% of all branches           
+           697,716      L1-dcache-loads                  #  212.721 M/sec                     
+           181,877      L1-dcache-load-misses            #   26.07% of all L1-dcache accesses   (76.99%)
+
+       1.000984599 seconds time elapsed
+
+Test starst: 16 2 7
+
+ Performance counter stats for process id '14176':
+
+         3,337,301      task-clock                       #    0.003 CPUs utilized             
+                 1      context-switches                 #  299.643 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  898.930 /sec                      
+         3,288,702      instructions                     #    0.37  insn per cycle            
+                                                  #    0.08  stalled cycles per insn     (70.28%)
+         8,909,031      cycles                           #    2.670 GHz                         (70.03%)
+           249,109      stalled-cycles-frontend          #    2.80% frontend cycles idle        (70.03%)
+           159,575      branches                         #   47.816 M/sec                       (97.34%)
+             3,508      branch-misses                    #    2.20% of all branches           
+           707,443      L1-dcache-loads                  #  211.981 M/sec                     
+           160,234      L1-dcache-load-misses            #   22.65% of all L1-dcache accesses   (92.32%)
+
+       1.001102124 seconds time elapsed
+
+Test starst: 16 2 8
+
+ Performance counter stats for process id '14183':
+
+         3,316,951      task-clock                       #    0.003 CPUs utilized             
+                 1      context-switches                 #  301.482 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  904.445 /sec                      
+         2,432,424      instructions                     #    0.28  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (70.07%)
+         8,606,126      cycles                           #    2.595 GHz                         (69.89%)
+           114,647      stalled-cycles-frontend          #    1.33% frontend cycles idle        (89.85%)
+           160,399      branches                         #   48.357 M/sec                     
+             3,030      branch-misses                    #    1.89% of all branches           
+           700,731      L1-dcache-loads                  #  211.258 M/sec                     
+           194,583      L1-dcache-load-misses            #   27.77% of all L1-dcache accesses   (70.19%)
+
+       1.001093198 seconds time elapsed
+
+Test starst: 16 2 9
+
+ Performance counter stats for process id '14190':
+
+         3,365,301      task-clock                       #    0.003 CPUs utilized             
+                 1      context-switches                 #  297.150 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  891.451 /sec                      
+         3,266,199      instructions                     #    0.39  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (70.47%)
+         8,367,001      cycles                           #    2.486 GHz                         (70.32%)
+           176,513      stalled-cycles-frontend          #    2.11% frontend cycles idle        (70.20%)
+           160,703      branches                         #   47.753 M/sec                       (98.86%)
+             3,322      branch-misses                    #    2.07% of all branches           
+           705,093      L1-dcache-loads                  #  209.519 M/sec                     
+           162,914      L1-dcache-load-misses            #   23.11% of all L1-dcache accesses   (90.14%)
+
+       1.001091261 seconds time elapsed
+
+Test starst: 16 2 10
+
+ Performance counter stats for process id '14197':
+
+         3,273,651      task-clock                       #    0.003 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  916.408 /sec                      
+         2,793,127      instructions                     #    0.32  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (69.63%)
+         8,726,011      cycles                           #    2.666 GHz                         (69.47%)
+           116,674      stalled-cycles-frontend          #    1.34% frontend cycles idle        (80.75%)
+           158,220      branches                         #   48.331 M/sec                     
+             2,604      branch-misses                    #    1.65% of all branches           
+           695,979      L1-dcache-loads                  #  212.600 M/sec                     
+           177,014      L1-dcache-load-misses            #   25.43% of all L1-dcache accesses   (80.15%)
+
+       1.001086506 seconds time elapsed
+
+Test starst: 17 2 1
+
+ Performance counter stats for process id '14204':
+
+         4,544,132      task-clock                       #    0.005 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  660.192 /sec                      
+         6,465,672      instructions                     #    0.37  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (78.11%)
+        17,579,922      cycles                           #    3.869 GHz                         (78.00%)
+           245,979      stalled-cycles-frontend          #    1.40% frontend cycles idle        (77.99%)
+           280,155      branches                         #   61.652 M/sec                       (77.99%)
+             2,315      branch-misses                    #    0.83% of all branches             (97.74%)
+         1,367,770      L1-dcache-loads                  #  300.997 M/sec                     
+           324,212      L1-dcache-load-misses            #   23.70% of all L1-dcache accesses   (90.17%)
+
+       1.000882237 seconds time elapsed
+
+Test starst: 17 2 2
+
+ Performance counter stats for process id '14211':
+
+         4,646,672      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  215.208 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  645.623 /sec                      
+         6,479,346      instructions                     #    0.37  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (78.54%)
+        17,712,571      cycles                           #    3.812 GHz                         (78.51%)
+           249,078      stalled-cycles-frontend          #    1.41% frontend cycles idle        (78.48%)
+           280,501      branches                         #   60.366 M/sec                       (78.81%)
+             2,752      branch-misses                    #    0.98% of all branches             (95.83%)
+         1,372,931      L1-dcache-loads                  #  295.465 M/sec                     
+           326,114      L1-dcache-load-misses            #   23.75% of all L1-dcache accesses   (89.83%)
+
+       1.001062094 seconds time elapsed
+
+Test starst: 17 2 3
+
+ Performance counter stats for process id '14218':
+
+         4,622,361      task-clock                       #    0.005 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  649.019 /sec                      
+         6,487,014      instructions                     #    0.37  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (78.43%)
+        17,662,969      cycles                           #    3.821 GHz                         (78.37%)
+           225,988      stalled-cycles-frontend          #    1.28% frontend cycles idle        (78.37%)
+           277,465      branches                         #   60.027 M/sec                       (78.36%)
+             2,079      branch-misses                    #    0.75% of all branches             (95.88%)
+         1,365,499      L1-dcache-loads                  #  295.412 M/sec                     
+           323,182      L1-dcache-load-misses            #   23.67% of all L1-dcache accesses   (90.58%)
+
+       1.001084547 seconds time elapsed
+
+Test starst: 17 2 4
+
+ Performance counter stats for process id '14225':
+
+         4,649,782      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  215.064 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  645.192 /sec                      
+         6,349,270      instructions                     #    0.35  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (78.56%)
+        17,891,853      cycles                           #    3.848 GHz                         (78.53%)
+           279,371      stalled-cycles-frontend          #    1.56% frontend cycles idle        (78.49%)
+           281,028      branches                         #   60.439 M/sec                       (78.86%)
+             2,612      branch-misses                    #    0.93% of all branches             (98.16%)
+         1,371,758      L1-dcache-loads                  #  295.016 M/sec                     
+           333,731      L1-dcache-load-misses            #   24.33% of all L1-dcache accesses   (87.40%)
+
+       1.001060232 seconds time elapsed
+
+Test starst: 17 2 5
+
+ Performance counter stats for process id '14232':
+
+         4,762,091      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  209.992 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  629.975 /sec                      
+         6,541,509      instructions                     #    0.38  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (79.97%)
+        17,220,766      cycles                           #    3.616 GHz                         (79.03%)
+           269,312      stalled-cycles-frontend          #    1.56% frontend cycles idle        (79.00%)
+           279,345      branches                         #   58.660 M/sec                       (79.00%)
+             3,383      branch-misses                    #    1.21% of all branches             (84.23%)
+         1,374,401      L1-dcache-loads                  #  288.613 M/sec                     
+           301,829      L1-dcache-load-misses            #   21.96% of all L1-dcache accesses   (98.76%)
+
+       1.001085995 seconds time elapsed
+
+Test starst: 17 2 6
+
+ Performance counter stats for process id '14239':
+
+         4,607,222      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  217.051 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  651.152 /sec                      
+         5,911,523      instructions                     #    0.32  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (78.80%)
+        18,287,722      cycles                           #    3.969 GHz                         (78.31%)
+           282,527      stalled-cycles-frontend          #    1.54% frontend cycles idle        (78.29%)
+           285,902      branches                         #   62.055 M/sec                       (83.18%)
+             3,410      branch-misses                    #    1.19% of all branches           
+         1,370,224      L1-dcache-loads                  #  297.408 M/sec                     
+           350,427      L1-dcache-load-misses            #   25.57% of all L1-dcache accesses   (81.42%)
+
+       1.001051941 seconds time elapsed
+
+Test starst: 17 2 7
+
+ Performance counter stats for process id '14246':
+
+         4,655,072      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  214.819 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  644.458 /sec                      
+         6,524,977      instructions                     #    0.36  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (78.75%)
+        18,302,861      cycles                           #    3.932 GHz                         (78.53%)
+           264,984      stalled-cycles-frontend          #    1.45% frontend cycles idle        (78.51%)
+           282,436      branches                         #   60.673 M/sec                       (79.03%)
+             2,848      branch-misses                    #    1.01% of all branches             (92.22%)
+         1,372,793      L1-dcache-loads                  #  294.903 M/sec                     
+           317,228      L1-dcache-load-misses            #   23.11% of all L1-dcache accesses   (92.97%)
+
+       1.001080564 seconds time elapsed
+
+Test starst: 17 2 8
+
+ Performance counter stats for process id '14253':
+
+         4,556,352      task-clock                       #    0.005 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  658.421 /sec                      
+         5,642,523      instructions                     #    0.31  insn per cycle            
+                                                  #    0.05  stalled cycles per insn     (78.18%)
+        18,184,738      cycles                           #    3.991 GHz                         (78.06%)
+           284,906      stalled-cycles-frontend          #    1.57% frontend cycles idle        (78.05%)
+           290,972      branches                         #   63.861 M/sec                       (87.43%)
+             3,137      branch-misses                    #    1.08% of all branches           
+         1,367,820      L1-dcache-loads                  #  300.201 M/sec                     
+           360,326      L1-dcache-load-misses            #   26.34% of all L1-dcache accesses   (78.28%)
+
+       1.001075598 seconds time elapsed
+
+Test starst: 17 2 9
+
+ Performance counter stats for process id '14260':
+
+         4,629,811      task-clock                       #    0.005 CPUs utilized             
+                 1      context-switches                 #  215.992 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  647.975 /sec                      
+         6,521,938      instructions                     #    0.35  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (79.27%)
+        18,541,697      cycles                           #    4.005 GHz                         (78.44%)
+           272,033      stalled-cycles-frontend          #    1.47% frontend cycles idle        (78.38%)
+           281,082      branches                         #   60.711 M/sec                       (78.41%)
+             3,110      branch-misses                    #    1.11% of all branches             (88.60%)
+         1,374,405      L1-dcache-loads                  #  296.860 M/sec                     
+           306,488      L1-dcache-load-misses            #   22.30% of all L1-dcache accesses   (96.90%)
+
+       1.001080641 seconds time elapsed
+
+Test starst: 17 2 10
+
+ Performance counter stats for process id '14267':
+
+         4,613,641      task-clock                       #    0.005 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  650.246 /sec                      
+         6,546,608      instructions                     #    0.36  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (78.49%)
+        17,969,207      cycles                           #    3.895 GHz                         (78.34%)
+           220,021      stalled-cycles-frontend          #    1.22% frontend cycles idle        (78.32%)
+           277,498      branches                         #   60.147 M/sec                       (78.33%)
+             2,160      branch-misses                    #    0.78% of all branches             (92.40%)
+         1,365,802      L1-dcache-loads                  #  296.036 M/sec                     
+           313,266      L1-dcache-load-misses            #   22.94% of all L1-dcache accesses   (94.12%)
+
+       1.001082466 seconds time elapsed
+
+Test starst: 18 2 1
+
+ Performance counter stats for process id '14274':
+
+        10,503,613      task-clock                       #    0.010 CPUs utilized             
+                 1      context-switches                 #   95.205 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  285.616 /sec                      
+        11,186,236      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (81.01%)
+        42,868,584      cycles                           #    4.081 GHz                         (80.96%)
+           204,815      stalled-cycles-frontend          #    0.48% frontend cycles idle        (82.92%)
+           625,228      branches                         #   59.525 M/sec                       (90.48%)
+             5,070      branch-misses                    #    0.81% of all branches             (90.48%)
+         2,577,863      L1-dcache-loads                  #  245.426 M/sec                       (90.48%)
+           598,252      L1-dcache-load-misses            #   23.21% of all L1-dcache accesses   (83.67%)
+
+       1.001090299 seconds time elapsed
+
+Test starst: 18 2 2
+
+ Performance counter stats for process id '14281':
+
+        10,606,673      task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  282.841 /sec                      
+        11,169,464      instructions                     #    0.27  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (81.25%)
+        41,768,694      cycles                           #    3.938 GHz                         (81.15%)
+           202,858      stalled-cycles-frontend          #    0.49% frontend cycles idle        (81.85%)
+           633,836      branches                         #   59.758 M/sec                       (90.57%)
+             4,922      branch-misses                    #    0.78% of all branches             (90.57%)
+         2,572,239      L1-dcache-loads                  #  242.511 M/sec                       (90.57%)
+           596,894      L1-dcache-load-misses            #   23.21% of all L1-dcache accesses   (84.03%)
+
+       1.001098374 seconds time elapsed
+
+Test starst: 18 2 3
+
+ Performance counter stats for process id '14288':
+
+        10,493,193      task-clock                       #    0.010 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  285.900 /sec                      
+        11,155,082      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (80.99%)
+        42,838,888      cycles                           #    4.083 GHz                         (80.94%)
+           179,212      stalled-cycles-frontend          #    0.42% frontend cycles idle        (84.07%)
+           614,266      branches                         #   58.539 M/sec                       (90.47%)
+             4,381      branch-misses                    #    0.71% of all branches             (90.47%)
+         2,571,366      L1-dcache-loads                  #  245.051 M/sec                       (90.47%)
+           604,230      L1-dcache-load-misses            #   23.50% of all L1-dcache accesses   (82.59%)
+
+       1.001080488 seconds time elapsed
+
+Test starst: 18 2 4
+
+ Performance counter stats for process id '14295':
+
+        10,549,993      task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   94.787 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  284.360 /sec                      
+        11,185,317      instructions                     #    0.26  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (81.35%)
+        42,502,598      cycles                           #    4.029 GHz                         (81.05%)
+           351,860      stalled-cycles-frontend          #    0.83% frontend cycles idle        (81.05%)
+           639,992      branches                         #   60.663 M/sec                       (87.96%)
+             5,733      branch-misses                    #    0.90% of all branches             (90.52%)
+         2,585,068      L1-dcache-loads                  #  245.030 M/sec                       (90.52%)
+           578,256      L1-dcache-load-misses            #   22.37% of all L1-dcache accesses   (87.55%)
+
+       1.001081122 seconds time elapsed
+
+Test starst: 18 2 5
+
+ Performance counter stats for process id '14302':
+
+        10,522,403      task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   95.035 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  285.106 /sec                      
+        11,146,430      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (81.05%)
+        42,934,599      cycles                           #    4.080 GHz                         (81.00%)
+           210,174      stalled-cycles-frontend          #    0.49% frontend cycles idle        (84.47%)
+           615,715      branches                         #   58.515 M/sec                       (90.50%)
+             5,036      branch-misses                    #    0.82% of all branches             (90.50%)
+         2,578,258      L1-dcache-loads                  #  245.026 M/sec                       (90.49%)
+           607,888      L1-dcache-load-misses            #   23.58% of all L1-dcache accesses   (81.99%)
+
+       1.001102538 seconds time elapsed
+
+Test starst: 18 2 6
+
+ Performance counter stats for process id '14309':
+
+        10,486,083      task-clock                       #    0.010 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  286.093 /sec                      
+        11,181,961      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (80.95%)
+        42,899,312      cycles                           #    4.091 GHz                         (80.94%)
+           180,361      stalled-cycles-frontend          #    0.42% frontend cycles idle        (82.25%)
+           628,286      branches                         #   59.916 M/sec                       (90.46%)
+             4,612      branch-misses                    #    0.73% of all branches             (90.47%)
+         2,573,604      L1-dcache-loads                  #  245.430 M/sec                       (90.46%)
+           593,686      L1-dcache-load-misses            #   23.07% of all L1-dcache accesses   (84.48%)
+
+       1.001080112 seconds time elapsed
+
+Test starst: 18 2 7
+
+ Performance counter stats for process id '14316':
+
+        10,535,143      task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   94.920 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  284.761 /sec                      
+        11,126,229      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (81.27%)
+        42,555,500      cycles                           #    4.039 GHz                         (81.03%)
+           225,841      stalled-cycles-frontend          #    0.53% frontend cycles idle        (84.67%)
+           614,286      branches                         #   58.308 M/sec                       (90.51%)
+             5,280      branch-misses                    #    0.86% of all branches             (90.50%)
+         2,579,901      L1-dcache-loads                  #  244.885 M/sec                       (90.51%)
+           611,252      L1-dcache-load-misses            #   23.69% of all L1-dcache accesses   (81.51%)
+
+       1.001055754 seconds time elapsed
+
+Test starst: 18 2 8
+
+ Performance counter stats for process id '14323':
+
+        10,374,153      task-clock                       #    0.010 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  289.180 /sec                      
+        11,194,693      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (80.75%)
+        42,431,582      cycles                           #    4.090 GHz                         (80.73%)
+           203,534      stalled-cycles-frontend          #    0.48% frontend cycles idle        (81.28%)
+           633,697      branches                         #   61.084 M/sec                       (90.36%)
+             4,528      branch-misses                    #    0.71% of all branches             (90.36%)
+         2,575,497      L1-dcache-loads                  #  248.261 M/sec                       (90.36%)
+           584,870      L1-dcache-load-misses            #   22.71% of all L1-dcache accesses   (86.16%)
+
+       1.001084969 seconds time elapsed
+
+Test starst: 18 2 9
+
+ Performance counter stats for process id '14330':
+
+        10,580,012      task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  283.554 /sec                      
+        11,187,058      instructions                     #    0.27  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (81.20%)
+        41,912,949      cycles                           #    3.962 GHz                         (81.10%)
+           289,214      stalled-cycles-frontend          #    0.69% frontend cycles idle        (81.09%)
+           634,049      branches                         #   59.929 M/sec                       (87.61%)
+             4,571      branch-misses                    #    0.72% of all branches             (90.55%)
+         2,572,119      L1-dcache-loads                  #  243.111 M/sec                       (90.54%)
+           575,831      L1-dcache-load-misses            #   22.39% of all L1-dcache accesses   (87.90%)
+
+       1.001095893 seconds time elapsed
+
+Test starst: 18 2 10
+
+ Performance counter stats for process id '14337':
+
+        10,557,123      task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   94.723 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  284.168 /sec                      
+        11,157,749      instructions                     #    0.26  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (81.11%)
+        42,195,825      cycles                           #    3.997 GHz                         (81.06%)
+           198,747      stalled-cycles-frontend          #    0.47% frontend cycles idle        (83.50%)
+           623,281      branches                         #   59.039 M/sec                       (90.54%)
+             5,035      branch-misses                    #    0.81% of all branches             (90.53%)
+         2,578,740      L1-dcache-loads                  #  244.265 M/sec                       (90.53%)
+           603,422      L1-dcache-load-misses            #   23.40% of all L1-dcache accesses   (82.74%)
+
+       1.001073010 seconds time elapsed
+
+Test starst: 19 2 1
+
+ Performance counter stats for process id '14344':
+
+        22,715,076      task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   44.024 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  132.071 /sec                      
+        22,021,741      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.49%)
+        94,018,218      cycles                           #    4.139 GHz                         (84.28%)
+           480,921      stalled-cycles-frontend          #    0.51% frontend cycles idle        (86.79%)
+         1,207,752      branches                         #   53.170 M/sec                       (86.80%)
+             9,057      branch-misses                    #    0.75% of all branches             (86.79%)
+         5,322,191      L1-dcache-loads                  #  234.302 M/sec                       (86.79%)
+         1,167,468      L1-dcache-load-misses            #   21.94% of all L1-dcache accesses   (86.06%)
+
+       2.001880431 seconds time elapsed
+
+Test starst: 19 2 2
+
+ Performance counter stats for process id '14351':
+
+        23,327,866      task-clock                       #    0.012 CPUs utilized             
+                 1      context-switches                 #   42.867 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  128.602 /sec                      
+        22,029,860      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.89%)
+        96,288,519      cycles                           #    4.128 GHz                         (82.86%)
+           337,698      stalled-cycles-frontend          #    0.35% frontend cycles idle        (86.95%)
+         1,207,053      branches                         #   51.743 M/sec                       (87.21%)
+             8,644      branch-misses                    #    0.72% of all branches             (87.13%)
+         5,341,870      L1-dcache-loads                  #  228.991 M/sec                       (87.15%)
+         1,178,048      L1-dcache-load-misses            #   22.05% of all L1-dcache accesses   (85.81%)
+
+       2.002258548 seconds time elapsed
+
+Test starst: 19 2 3
+
+ Performance counter stats for process id '14359':
+
+        23,256,036      task-clock                       #    0.023 CPUs utilized             
+                 1      context-switches                 #   43.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  128.999 /sec                      
+        22,071,645      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.93%)
+        96,243,275      cycles                           #    4.138 GHz                         (82.81%)
+           346,304      stalled-cycles-frontend          #    0.36% frontend cycles idle        (86.74%)
+         1,213,848      branches                         #   52.195 M/sec                       (87.10%)
+             9,131      branch-misses                    #    0.75% of all branches             (87.10%)
+         5,343,529      L1-dcache-loads                  #  229.770 M/sec                       (87.10%)
+         1,172,399      L1-dcache-load-misses            #   21.94% of all L1-dcache accesses   (86.22%)
+
+       1.001091577 seconds time elapsed
+
+Test starst: 19 2 4
+
+ Performance counter stats for process id '14366':
+
+        23,332,726      task-clock                       #    0.023 CPUs utilized             
+                 1      context-switches                 #   42.858 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  128.575 /sec                      
+        21,999,711      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.86%)
+        95,521,404      cycles                           #    4.094 GHz                         (85.07%)
+           423,161      stalled-cycles-frontend          #    0.44% frontend cycles idle        (87.22%)
+         1,181,397      branches                         #   50.633 M/sec                       (87.14%)
+             8,401      branch-misses                    #    0.71% of all branches             (87.14%)
+         5,332,232      L1-dcache-loads                  #  228.530 M/sec                       (87.14%)
+         1,202,530      L1-dcache-load-misses            #   22.55% of all L1-dcache accesses   (83.43%)
+
+       1.001081210 seconds time elapsed
+
+Test starst: 19 2 5
+
+ Performance counter stats for process id '14373':
+
+        23,052,186      task-clock                       #    0.023 CPUs utilized             
+                 1      context-switches                 #   43.380 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  130.140 /sec                      
+        21,953,347      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.75%)
+        94,433,999      cycles                           #    4.097 GHz                         (85.82%)
+           466,551      stalled-cycles-frontend          #    0.49% frontend cycles idle        (86.99%)
+         1,184,517      branches                         #   51.384 M/sec                       (86.98%)
+             8,586      branch-misses                    #    0.72% of all branches             (86.99%)
+         5,314,692      L1-dcache-loads                  #  230.550 M/sec                       (86.98%)
+         1,197,201      L1-dcache-load-misses            #   22.53% of all L1-dcache accesses   (83.49%)
+
+       1.000572678 seconds time elapsed
+
+Test starst: 19 2 6
+
+ Performance counter stats for process id '14380':
+
+        22,767,596      task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  131.766 /sec                      
+        21,974,766      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.48%)
+        94,069,498      cycles                           #    4.132 GHz                         (84.62%)
+           484,682      stalled-cycles-frontend          #    0.52% frontend cycles idle        (86.82%)
+         1,204,733      branches                         #   52.914 M/sec                       (86.83%)
+             8,621      branch-misses                    #    0.72% of all branches             (86.82%)
+         5,315,347      L1-dcache-loads                  #  233.461 M/sec                       (86.82%)
+         1,170,869      L1-dcache-load-misses            #   22.03% of all L1-dcache accesses   (85.60%)
+
+       2.002614633 seconds time elapsed
+
+Test starst: 19 2 7
+
+ Performance counter stats for process id '14388':
+
+        22,802,956      task-clock                       #    0.023 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  131.562 /sec                      
+        22,055,948      instructions                     #    0.24  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.79%)
+        93,010,924      cycles                           #    4.079 GHz                         (86.86%)
+           399,529      stalled-cycles-frontend          #    0.43% frontend cycles idle        (86.84%)
+         1,172,106      branches                         #   51.401 M/sec                       (86.84%)
+             7,563      branch-misses                    #    0.65% of all branches             (86.85%)
+         5,291,874      L1-dcache-loads                  #  232.070 M/sec                       (86.84%)
+         1,200,561      L1-dcache-load-misses            #   22.69% of all L1-dcache accesses   (82.97%)
+
+       1.001086211 seconds time elapsed
+
+Test starst: 19 2 8
+
+ Performance counter stats for process id '14395':
+
+        22,805,407      task-clock                       #    0.023 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  131.548 /sec                      
+        22,022,995      instructions                     #    0.24  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.47%)
+        93,559,813      cycles                           #    4.103 GHz                         (84.62%)
+           426,794      stalled-cycles-frontend          #    0.46% frontend cycles idle        (86.85%)
+         1,198,020      branches                         #   52.532 M/sec                       (86.84%)
+             8,012      branch-misses                    #    0.67% of all branches             (86.84%)
+         5,318,828      L1-dcache-loads                  #  233.227 M/sec                       (86.85%)
+         1,174,341      L1-dcache-load-misses            #   22.08% of all L1-dcache accesses   (85.53%)
+
+       1.001078866 seconds time elapsed
+
+Test starst: 19 2 9
+
+ Performance counter stats for process id '14402':
+
+        23,058,526      task-clock                       #    0.023 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  130.104 /sec                      
+        21,963,564      instructions                     #    0.23  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.69%)
+        94,733,347      cycles                           #    4.108 GHz                         (84.57%)
+           420,003      stalled-cycles-frontend          #    0.44% frontend cycles idle        (86.99%)
+         1,192,142      branches                         #   51.701 M/sec                       (86.99%)
+             7,813      branch-misses                    #    0.66% of all branches             (86.99%)
+         5,320,814      L1-dcache-loads                  #  230.753 M/sec                       (86.99%)
+         1,184,170      L1-dcache-load-misses            #   22.26% of all L1-dcache accesses   (84.78%)
+
+       1.001090301 seconds time elapsed
+
+Test starst: 19 2 10
+
+ Performance counter stats for process id '14409':
+
+        22,772,576      task-clock                       #    0.023 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #  131.737 /sec                      
+        21,973,380      instructions                     #    0.24  insn per cycle            
+                                                  #    0.02  stalled cycles per insn     (82.47%)
+        93,249,520      cycles                           #    4.095 GHz                         (86.03%)
+           434,222      stalled-cycles-frontend          #    0.47% frontend cycles idle        (86.83%)
+         1,185,772      branches                         #   52.070 M/sec                       (86.83%)
+             8,097      branch-misses                    #    0.68% of all branches             (86.83%)
+         5,302,398      L1-dcache-loads                  #  232.841 M/sec                       (86.82%)
+         1,187,049      L1-dcache-load-misses            #   22.39% of all L1-dcache accesses   (84.20%)
+
+       1.001081765 seconds time elapsed
+
+Test starst: 20 2 1
+
+ Performance counter stats for process id '14416':
+
+       122,575,334      task-clock                       #    0.061 CPUs utilized             
+                 1      context-switches                 #    8.158 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   24.475 /sec                      
+        44,193,797      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.33%)
+       508,863,150      cycles                           #    4.151 GHz                         (85.31%)
+         1,205,923      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.42%)
+         2,541,548      branches                         #   20.735 M/sec                       (86.13%)
+            33,434      branch-misses                    #    1.32% of all branches             (86.15%)
+        12,985,860      L1-dcache-loads                  #  105.942 M/sec                       (86.13%)
+         2,404,117      L1-dcache-load-misses            #   18.51% of all L1-dcache accesses   (85.53%)
+
+       2.002192546 seconds time elapsed
+
+Test starst: 20 2 2
+
+ Performance counter stats for process id '14423':
+
+       116,702,623      task-clock                       #    0.058 CPUs utilized             
+                 1      context-switches                 #    8.569 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   25.706 /sec                      
+        44,166,555      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.44%)
+       485,092,746      cycles                           #    4.157 GHz                         (85.43%)
+         1,305,228      stalled-cycles-frontend          #    0.27% frontend cycles idle        (85.43%)
+         2,535,658      branches                         #   21.728 M/sec                       (85.45%)
+            31,981      branch-misses                    #    1.26% of all branches             (85.96%)
+        12,943,909      L1-dcache-loads                  #  110.914 M/sec                       (86.29%)
+         2,398,144      L1-dcache-load-misses            #   18.53% of all L1-dcache accesses   (85.99%)
+
+       2.002037410 seconds time elapsed
+
+Test starst: 20 2 3
+
+ Performance counter stats for process id '14430':
+
+       145,067,921      task-clock                       #    0.072 CPUs utilized             
+                 2      context-switches                 #   13.787 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   20.680 /sec                      
+        44,383,623      instructions                     #    0.07  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.54%)
+       603,544,966      cycles                           #    4.160 GHz                         (85.52%)
+         1,562,656      stalled-cycles-frontend          #    0.26% frontend cycles idle        (85.52%)
+         2,588,706      branches                         #   17.845 M/sec                       (85.52%)
+            39,334      branch-misses                    #    1.52% of all branches             (85.61%)
+        13,056,917      L1-dcache-loads                  #   90.006 M/sec                       (86.22%)
+         2,408,881      L1-dcache-load-misses            #   18.45% of all L1-dcache accesses   (86.06%)
+
+       2.002602201 seconds time elapsed
+
+Test starst: 20 2 4
+
+ Performance counter stats for process id '14437':
+
+       129,181,496      task-clock                       #    0.065 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   23.223 /sec                      
+        44,268,420      instructions                     #    0.08  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.30%)
+       538,273,375      cycles                           #    4.167 GHz                         (85.29%)
+         1,347,479      stalled-cycles-frontend          #    0.25% frontend cycles idle        (85.86%)
+         2,556,522      branches                         #   19.790 M/sec                       (86.07%)
+            35,888      branch-misses                    #    1.40% of all branches             (86.07%)
+        13,047,774      L1-dcache-loads                  #  101.003 M/sec                       (86.07%)
+         2,407,152      L1-dcache-load-misses            #   18.45% of all L1-dcache accesses   (85.35%)
+
+       2.002377514 seconds time elapsed
+
+Test starst: 20 2 5
+
+ Performance counter stats for process id '14444':
+
+       123,988,005      task-clock                       #    0.062 CPUs utilized             
+                 2      context-switches                 #   16.131 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   24.196 /sec                      
+        44,255,271      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.51%)
+       515,015,652      cycles                           #    4.154 GHz                         (85.48%)
+         1,396,156      stalled-cycles-frontend          #    0.27% frontend cycles idle        (85.48%)
+         2,548,582      branches                         #   20.555 M/sec                       (85.48%)
+            34,118      branch-misses                    #    1.34% of all branches             (85.79%)
+        12,991,572      L1-dcache-loads                  #  104.781 M/sec                       (86.29%)
+         2,401,250      L1-dcache-load-misses            #   18.48% of all L1-dcache accesses   (85.95%)
+
+       2.002620421 seconds time elapsed
+
+Test starst: 20 2 6
+
+ Performance counter stats for process id '14451':
+
+       120,528,543      task-clock                       #    0.060 CPUs utilized             
+                 1      context-switches                 #    8.297 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   24.890 /sec                      
+        44,207,704      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.44%)
+       501,429,278      cycles                           #    4.160 GHz                         (85.89%)
+         1,361,953      stalled-cycles-frontend          #    0.27% frontend cycles idle        (85.90%)
+         2,542,975      branches                         #   21.099 M/sec                       (85.90%)
+            33,277      branch-misses                    #    1.31% of all branches             (85.91%)
+        12,968,218      L1-dcache-loads                  #  107.595 M/sec                       (85.90%)
+         2,406,921      L1-dcache-load-misses            #   18.56% of all L1-dcache accesses   (85.07%)
+
+       2.002139828 seconds time elapsed
+
+Test starst: 20 2 7
+
+ Performance counter stats for process id '14458':
+
+       119,711,803      task-clock                       #    0.060 CPUs utilized             
+                 2      context-switches                 #   16.707 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   25.060 /sec                      
+        44,202,892      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.34%)
+       497,525,155      cycles                           #    4.156 GHz                         (85.80%)
+         1,371,993      stalled-cycles-frontend          #    0.28% frontend cycles idle        (85.80%)
+         2,546,872      branches                         #   21.275 M/sec                       (85.80%)
+            34,277      branch-misses                    #    1.35% of all branches             (85.81%)
+        12,957,114      L1-dcache-loads                  #  108.236 M/sec                       (85.80%)
+         2,394,782      L1-dcache-load-misses            #   18.48% of all L1-dcache accesses   (85.65%)
+
+       2.002606168 seconds time elapsed
+
+Test starst: 20 2 8
+
+ Performance counter stats for process id '14465':
+
+       121,357,653      task-clock                       #    0.061 CPUs utilized             
+                 1      context-switches                 #    8.240 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   24.720 /sec                      
+        44,241,600      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.20%)
+       504,251,386      cycles                           #    4.155 GHz                         (85.17%)
+         1,206,859      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.78%)
+         2,547,295      branches                         #   20.990 M/sec                       (85.99%)
+            34,119      branch-misses                    #    1.34% of all branches             (85.99%)
+        12,970,526      L1-dcache-loads                  #  106.879 M/sec                       (85.99%)
+         2,399,145      L1-dcache-load-misses            #   18.50% of all L1-dcache accesses   (85.87%)
+
+       2.002187797 seconds time elapsed
+
+Test starst: 20 2 9
+
+ Performance counter stats for process id '14472':
+
+       119,708,894      task-clock                       #    0.060 CPUs utilized             
+                 1      context-switches                 #    8.354 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   25.061 /sec                      
+        44,211,848      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.43%)
+       498,284,955      cycles                           #    4.162 GHz                         (85.80%)
+         1,377,593      stalled-cycles-frontend          #    0.28% frontend cycles idle        (85.80%)
+         2,543,028      branches                         #   21.243 M/sec                       (85.80%)
+            33,400      branch-misses                    #    1.31% of all branches             (85.81%)
+        12,950,110      L1-dcache-loads                  #  108.180 M/sec                       (85.80%)
+         2,399,950      L1-dcache-load-misses            #   18.53% of all L1-dcache accesses   (85.56%)
+
+       2.002626659 seconds time elapsed
+
+Test starst: 20 2 10
+
+ Performance counter stats for process id '14479':
+
+       118,928,763      task-clock                       #    0.059 CPUs utilized             
+                 1      context-switches                 #    8.408 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #   25.225 /sec                      
+        44,180,052      instructions                     #    0.09  insn per cycle            
+                                                  #    0.03  stalled cycles per insn     (85.73%)
+       494,679,757      cycles                           #    4.159 GHz                         (85.70%)
+         1,351,251      stalled-cycles-frontend          #    0.27% frontend cycles idle        (85.71%)
+         2,537,013      branches                         #   21.332 M/sec                       (85.70%)
+            33,218      branch-misses                    #    1.31% of all branches             (85.71%)
+        12,966,421      L1-dcache-loads                  #  109.027 M/sec                       (85.71%)
+         2,405,799      L1-dcache-load-misses            #   18.55% of all L1-dcache accesses   (85.74%)
+
+       2.002591461 seconds time elapsed
+
+Test starst: 21 2 1
+
+ Performance counter stats for process id '14486':
+
+       369,449,172      task-clock                       #    0.185 CPUs utilized             
+                 3      context-switches                 #    8.120 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.120 /sec                      
+        89,326,521      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.66%)
+     1,539,491,955      cycles                           #    4.167 GHz                         (85.65%)
+         3,694,562      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.66%)
+         5,317,272      branches                         #   14.392 M/sec                       (85.65%)
+            97,382      branch-misses                    #    1.83% of all branches             (85.66%)
+        26,834,350      L1-dcache-loads                  #   72.633 M/sec                       (85.86%)
+         4,844,120      L1-dcache-load-misses            #   18.05% of all L1-dcache accesses   (85.85%)
+
+       2.002156684 seconds time elapsed
+
+Test starst: 21 2 2
+
+ Performance counter stats for process id '14493':
+
+       364,792,261      task-clock                       #    0.182 CPUs utilized             
+                 3      context-switches                 #    8.224 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.224 /sec                      
+        89,242,513      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.60%)
+     1,519,978,271      cycles                           #    4.167 GHz                         (85.75%)
+         3,588,567      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.75%)
+         5,299,675      branches                         #   14.528 M/sec                       (85.75%)
+            95,460      branch-misses                    #    1.80% of all branches             (85.75%)
+        26,830,561      L1-dcache-loads                  #   73.550 M/sec                       (85.74%)
+         4,838,652      L1-dcache-load-misses            #   18.03% of all L1-dcache accesses   (85.67%)
+
+       2.002144287 seconds time elapsed
+
+Test starst: 21 2 3
+
+ Performance counter stats for process id '14500':
+
+       330,362,442      task-clock                       #    0.165 CPUs utilized             
+                 4      context-switches                 #   12.108 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    9.081 /sec                      
+        88,981,329      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.53%)
+     1,376,341,837      cycles                           #    4.166 GHz                         (85.77%)
+         3,414,482      stalled-cycles-frontend          #    0.25% frontend cycles idle        (85.79%)
+         5,240,424      branches                         #   15.863 M/sec                       (85.78%)
+            87,669      branch-misses                    #    1.67% of all branches             (85.77%)
+        26,729,514      L1-dcache-loads                  #   80.910 M/sec                       (85.77%)
+         4,827,203      L1-dcache-load-misses            #   18.06% of all L1-dcache accesses   (85.59%)
+
+       2.002606408 seconds time elapsed
+
+Test starst: 21 2 4
+
+ Performance counter stats for process id '14507':
+
+       326,247,861      task-clock                       #    0.163 CPUs utilized             
+                 4      context-switches                 #   12.261 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    9.195 /sec                      
+        88,965,315      instructions                     #    0.07  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.61%)
+     1,359,441,271      cycles                           #    4.167 GHz                         (85.60%)
+         3,230,134      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.59%)
+         5,234,182      branches                         #   16.044 M/sec                       (85.59%)
+            85,136      branch-misses                    #    1.63% of all branches             (85.84%)
+        26,656,801      L1-dcache-loads                  #   81.707 M/sec                       (85.91%)
+         4,826,503      L1-dcache-load-misses            #   18.11% of all L1-dcache accesses   (85.86%)
+
+       2.001793415 seconds time elapsed
+
+Test starst: 21 2 5
+
+ Performance counter stats for process id '14514':
+
+       364,328,311      task-clock                       #    0.182 CPUs utilized             
+                 3      context-switches                 #    8.234 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.234 /sec                      
+        89,307,428      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     1,516,086,816      cycles                           #    4.161 GHz                         (85.73%)
+         3,689,801      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.73%)
+         5,301,535      branches                         #   14.552 M/sec                       (85.74%)
+            96,292      branch-misses                    #    1.82% of all branches             (85.73%)
+        26,862,997      L1-dcache-loads                  #   73.733 M/sec                       (85.73%)
+         4,837,799      L1-dcache-load-misses            #   18.01% of all L1-dcache accesses   (85.68%)
+
+       2.002182497 seconds time elapsed
+
+Test starst: 21 2 6
+
+ Performance counter stats for process id '14521':
+
+       355,057,748      task-clock                       #    0.177 CPUs utilized             
+                 5      context-switches                 #   14.082 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.449 /sec                      
+        89,205,809      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.65%)
+     1,478,414,747      cycles                           #    4.164 GHz                         (85.64%)
+         3,606,312      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.64%)
+         5,291,359      branches                         #   14.903 M/sec                       (85.64%)
+            93,827      branch-misses                    #    1.77% of all branches             (85.78%)
+        26,808,096      L1-dcache-loads                  #   75.503 M/sec                       (85.92%)
+         4,838,806      L1-dcache-load-misses            #   18.05% of all L1-dcache accesses   (85.73%)
+
+       2.002634245 seconds time elapsed
+
+Test starst: 21 2 7
+
+ Performance counter stats for process id '14528':
+
+       362,289,361      task-clock                       #    0.181 CPUs utilized             
+                 2      context-switches                 #    5.520 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.281 /sec                      
+        89,298,018      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.65%)
+     1,509,171,546      cycles                           #    4.166 GHz                         (85.65%)
+         3,582,155      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.65%)
+         5,301,763      branches                         #   14.634 M/sec                       (85.65%)
+            95,388      branch-misses                    #    1.80% of all branches             (85.65%)
+        26,819,237      L1-dcache-loads                  #   74.027 M/sec                       (85.87%)
+         4,841,775      L1-dcache-load-misses            #   18.05% of all L1-dcache accesses   (85.89%)
+
+       2.002633069 seconds time elapsed
+
+Test starst: 21 2 8
+
+ Performance counter stats for process id '14535':
+
+       351,777,748      task-clock                       #    0.176 CPUs utilized             
+                 5      context-switches                 #   14.214 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.528 /sec                      
+        89,185,249      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.53%)
+     1,465,897,910      cycles                           #    4.167 GHz                         (85.79%)
+         3,597,593      stalled-cycles-frontend          #    0.25% frontend cycles idle        (85.79%)
+         5,289,979      branches                         #   15.038 M/sec                       (85.79%)
+            93,280      branch-misses                    #    1.76% of all branches             (85.79%)
+        26,805,501      L1-dcache-loads                  #   76.200 M/sec                       (85.79%)
+         4,836,469      L1-dcache-load-misses            #   18.04% of all L1-dcache accesses   (85.53%)
+
+       2.002219841 seconds time elapsed
+
+Test starst: 21 2 9
+
+ Performance counter stats for process id '14542':
+
+       360,246,600      task-clock                       #    0.180 CPUs utilized             
+                 5      context-switches                 #   13.879 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.328 /sec                      
+        89,291,887      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.57%)
+     1,501,056,324      cycles                           #    4.167 GHz                         (85.57%)
+         3,582,344      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.66%)
+         5,307,258      branches                         #   14.732 M/sec                       (85.85%)
+            95,644      branch-misses                    #    1.80% of all branches             (85.85%)
+        26,842,877      L1-dcache-loads                  #   74.513 M/sec                       (85.85%)
+         4,839,515      L1-dcache-load-misses            #   18.03% of all L1-dcache accesses   (85.66%)
+
+       2.002627210 seconds time elapsed
+
+Test starst: 21 2 10
+
+ Performance counter stats for process id '14549':
+
+       367,570,872      task-clock                       #    0.184 CPUs utilized             
+                 6      context-switches                 #   16.323 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    8.162 /sec                      
+        89,395,691      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.60%)
+     1,531,413,152      cycles                           #    4.166 GHz                         (85.59%)
+         3,739,518      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.59%)
+         5,323,610      branches                         #   14.483 M/sec                       (85.70%)
+            98,859      branch-misses                    #    1.86% of all branches             (85.86%)
+        26,894,274      L1-dcache-loads                  #   73.168 M/sec                       (85.85%)
+         4,838,508      L1-dcache-load-misses            #   17.99% of all L1-dcache accesses   (85.82%)
+
+       2.002618786 seconds time elapsed
+
+Test starst: 22 2 1
+
+ Performance counter stats for process id '14556':
+
+       731,654,913      task-clock                       #    0.365 CPUs utilized             
+                 6      context-switches                 #    8.201 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.100 /sec                      
+       178,631,594      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.66%)
+     3,049,110,089      cycles                           #    4.167 GHz                         (85.65%)
+         7,118,303      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.65%)
+        10,614,625      branches                         #   14.508 M/sec                       (85.70%)
+           191,013      branch-misses                    #    1.80% of all branches             (85.79%)
+        53,781,055      L1-dcache-loads                  #   73.506 M/sec                       (85.79%)
+         9,675,309      L1-dcache-load-misses            #   17.99% of all L1-dcache accesses   (85.77%)
+
+       2.002122292 seconds time elapsed
+
+Test starst: 22 2 2
+
+ Performance counter stats for process id '14564':
+
+       744,762,117      task-clock                       #    0.372 CPUs utilized             
+                 8      context-switches                 #   10.742 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.028 /sec                      
+       178,746,504      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.64%)
+     3,104,322,739      cycles                           #    4.168 GHz                         (85.64%)
+         7,500,682      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.74%)
+        10,660,537      branches                         #   14.314 M/sec                       (85.77%)
+           195,171      branch-misses                    #    1.83% of all branches             (85.77%)
+        53,885,379      L1-dcache-loads                  #   72.352 M/sec                       (85.77%)
+         9,680,716      L1-dcache-load-misses            #   17.97% of all L1-dcache accesses   (85.68%)
+
+       2.002154422 seconds time elapsed
+
+Test starst: 22 2 3
+
+ Performance counter stats for process id '14572':
+
+       743,095,177      task-clock                       #    0.371 CPUs utilized             
+                 8      context-switches                 #   10.766 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.037 /sec                      
+       178,692,649      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.70%)
+     3,096,869,107      cycles                           #    4.168 GHz                         (85.74%)
+         7,431,190      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.74%)
+        10,646,843      branches                         #   14.328 M/sec                       (85.74%)
+           193,652      branch-misses                    #    1.82% of all branches             (85.74%)
+        53,875,483      L1-dcache-loads                  #   72.501 M/sec                       (85.74%)
+         9,682,029      L1-dcache-load-misses            #   17.97% of all L1-dcache accesses   (85.61%)
+
+       2.002156915 seconds time elapsed
+
+Test starst: 22 2 4
+
+ Performance counter stats for process id '14580':
+
+       746,335,797      task-clock                       #    0.373 CPUs utilized             
+                 7      context-switches                 #    9.379 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.020 /sec                      
+       178,758,599      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     3,110,196,913      cycles                           #    4.167 GHz                         (85.67%)
+         7,503,108      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.66%)
+        10,648,244      branches                         #   14.267 M/sec                       (85.70%)
+           194,131      branch-misses                    #    1.82% of all branches             (85.80%)
+        53,881,929      L1-dcache-loads                  #   72.195 M/sec                       (85.80%)
+         9,682,643      L1-dcache-load-misses            #   17.97% of all L1-dcache accesses   (85.70%)
+
+       2.001940905 seconds time elapsed
+
+Test starst: 22 2 5
+
+ Performance counter stats for process id '14588':
+
+       738,720,505      task-clock                       #    0.369 CPUs utilized             
+                 6      context-switches                 #    8.122 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.061 /sec                      
+       178,704,284      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.65%)
+     3,079,065,915      cycles                           #    4.168 GHz                         (85.65%)
+         7,310,579      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.66%)
+        10,633,625      branches                         #   14.395 M/sec                       (85.71%)
+           193,077      branch-misses                    #    1.82% of all branches             (85.79%)
+        53,867,149      L1-dcache-loads                  #   72.920 M/sec                       (85.79%)
+         9,677,625      L1-dcache-load-misses            #   17.97% of all L1-dcache accesses   (85.75%)
+
+       2.002146319 seconds time elapsed
+
+Test starst: 22 2 6
+
+ Performance counter stats for process id '14596':
+
+       742,327,926      task-clock                       #    0.371 CPUs utilized             
+                 8      context-switches                 #   10.777 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.041 /sec                      
+       178,731,222      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.72%)
+     3,094,019,326      cycles                           #    4.168 GHz                         (85.72%)
+         7,468,129      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.73%)
+        10,653,557      branches                         #   14.352 M/sec                       (85.72%)
+           194,439      branch-misses                    #    1.83% of all branches             (85.72%)
+        53,894,693      L1-dcache-loads                  #   72.602 M/sec                       (85.72%)
+         9,682,094      L1-dcache-load-misses            #   17.96% of all L1-dcache accesses   (85.67%)
+
+       2.002141642 seconds time elapsed
+
+Test starst: 22 2 7
+
+ Performance counter stats for process id '14604':
+
+       739,713,726      task-clock                       #    0.369 CPUs utilized             
+                 8      context-switches                 #   10.815 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.056 /sec                      
+       178,723,516      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     3,082,796,822      cycles                           #    4.168 GHz                         (85.67%)
+         7,425,607      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.68%)
+        10,651,983      branches                         #   14.400 M/sec                       (85.67%)
+           193,187      branch-misses                    #    1.81% of all branches             (85.77%)
+        53,869,020      L1-dcache-loads                  #   72.824 M/sec                       (85.81%)
+         9,681,262      L1-dcache-load-misses            #   17.97% of all L1-dcache accesses   (85.73%)
+
+       2.002158072 seconds time elapsed
+
+Test starst: 22 2 8
+
+ Performance counter stats for process id '14612':
+
+       745,378,527      task-clock                       #    0.372 CPUs utilized             
+                 5      context-switches                 #    6.708 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.025 /sec                      
+       178,742,681      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.65%)
+     3,105,963,167      cycles                           #    4.167 GHz                         (85.65%)
+         7,365,537      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.65%)
+        10,644,161      branches                         #   14.280 M/sec                       (85.78%)
+           194,546      branch-misses                    #    1.83% of all branches             (85.78%)
+        53,857,503      L1-dcache-loads                  #   72.255 M/sec                       (85.78%)
+         9,682,894      L1-dcache-load-misses            #   17.98% of all L1-dcache accesses   (85.72%)
+
+       2.002168936 seconds time elapsed
+
+Test starst: 22 2 9
+
+ Performance counter stats for process id '14620':
+
+       736,981,735      task-clock                       #    0.368 CPUs utilized             
+                 5      context-switches                 #    6.784 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.071 /sec                      
+       178,693,908      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.62%)
+     3,070,039,007      cycles                           #    4.166 GHz                         (85.72%)
+         7,325,594      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.75%)
+        10,641,099      branches                         #   14.439 M/sec                       (85.75%)
+           191,718      branch-misses                    #    1.80% of all branches             (85.75%)
+        53,823,184      L1-dcache-loads                  #   73.032 M/sec                       (85.76%)
+         9,678,700      L1-dcache-load-misses            #   17.98% of all L1-dcache accesses   (85.64%)
+
+       2.002132688 seconds time elapsed
+
+Test starst: 22 2 10
+
+ Performance counter stats for process id '14628':
+
+       745,122,777      task-clock                       #    0.372 CPUs utilized             
+                 3      context-switches                 #    4.026 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    4.026 /sec                      
+       178,805,333      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.64%)
+     3,105,059,939      cycles                           #    4.167 GHz                         (85.64%)
+         7,556,694      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.64%)
+        10,659,825      branches                         #   14.306 M/sec                       (85.76%)
+           197,903      branch-misses                    #    1.86% of all branches             (85.77%)
+        53,881,594      L1-dcache-loads                  #   72.312 M/sec                       (85.77%)
+         9,678,570      L1-dcache-load-misses            #   17.96% of all L1-dcache accesses   (85.77%)
+
+       2.002143389 seconds time elapsed
+
+Test starst: 23 2 1
+
+ Performance counter stats for process id '14636':
+
+     1,537,195,906      task-clock                       #    0.512 CPUs utilized             
+                 9      context-switches                 #    5.855 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.952 /sec                      
+       357,710,945      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.69%)
+     6,404,823,914      cycles                           #    4.167 GHz                         (85.69%)
+        15,133,875      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.69%)
+        21,340,846      branches                         #   13.883 M/sec                       (85.73%)
+           397,122      branch-misses                    #    1.86% of all branches             (85.76%)
+       108,215,924      L1-dcache-loads                  #   70.398 M/sec                       (85.76%)
+        19,381,429      L1-dcache-load-misses            #   17.91% of all L1-dcache accesses   (85.69%)
+
+       3.003185099 seconds time elapsed
+
+Test starst: 23 2 2
+
+ Performance counter stats for process id '14645':
+
+     1,553,245,321      task-clock                       #    0.517 CPUs utilized             
+                11      context-switches                 #    7.082 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.931 /sec                      
+       357,882,923      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.71%)
+     6,469,121,527      cycles                           #    4.165 GHz                         (85.71%)
+        15,101,088      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.71%)
+        21,373,102      branches                         #   13.760 M/sec                       (85.71%)
+           399,890      branch-misses                    #    1.87% of all branches             (85.71%)
+       108,240,183      L1-dcache-loads                  #   69.686 M/sec                       (85.72%)
+        19,377,094      L1-dcache-load-misses            #   17.90% of all L1-dcache accesses   (85.74%)
+
+       3.003501515 seconds time elapsed
+
+Test starst: 23 2 3
+
+ Performance counter stats for process id '14654':
+
+     1,544,501,458      task-clock                       #    0.514 CPUs utilized             
+                11      context-switches                 #    7.122 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.942 /sec                      
+       357,927,538      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.70%)
+     6,435,249,461      cycles                           #    4.167 GHz                         (85.69%)
+        15,194,487      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.69%)
+        21,369,322      branches                         #   13.836 M/sec                       (85.69%)
+           395,278      branch-misses                    #    1.85% of all branches             (85.72%)
+       108,246,914      L1-dcache-loads                  #   70.085 M/sec                       (85.76%)
+        19,381,793      L1-dcache-load-misses            #   17.91% of all L1-dcache accesses   (85.75%)
+
+       3.002997181 seconds time elapsed
+
+Test starst: 23 2 4
+
+ Performance counter stats for process id '14663':
+
+     1,528,353,524      task-clock                       #    0.509 CPUs utilized             
+                10      context-switches                 #    6.543 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.963 /sec                      
+       357,614,926      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     6,369,155,996      cycles                           #    4.167 GHz                         (85.67%)
+        14,863,197      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.74%)
+        21,319,174      branches                         #   13.949 M/sec                       (85.74%)
+           394,429      branch-misses                    #    1.85% of all branches             (85.74%)
+       108,155,989      L1-dcache-loads                  #   70.766 M/sec                       (85.74%)
+        19,382,066      L1-dcache-load-misses            #   17.92% of all L1-dcache accesses   (85.70%)
+
+       3.001904991 seconds time elapsed
+
+Test starst: 23 2 5
+
+ Performance counter stats for process id '14672':
+
+     1,547,959,759      task-clock                       #    0.515 CPUs utilized             
+                10      context-switches                 #    6.460 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.938 /sec                      
+       357,794,061      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     6,452,219,093      cycles                           #    4.168 GHz                         (85.72%)
+        15,125,798      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.73%)
+        21,364,659      branches                         #   13.802 M/sec                       (85.72%)
+           399,728      branch-misses                    #    1.87% of all branches             (85.72%)
+       108,223,502      L1-dcache-loads                  #   69.914 M/sec                       (85.72%)
+        19,373,860      L1-dcache-load-misses            #   17.90% of all L1-dcache accesses   (85.70%)
+
+       3.003713514 seconds time elapsed
+
+Test starst: 23 2 6
+
+ Performance counter stats for process id '14681':
+
+     1,523,787,162      task-clock                       #    0.507 CPUs utilized             
+                 9      context-switches                 #    5.906 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.969 /sec                      
+       357,665,388      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.70%)
+     6,351,653,448      cycles                           #    4.168 GHz                         (85.69%)
+        15,077,594      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.69%)
+        21,320,750      branches                         #   13.992 M/sec                       (85.69%)
+           391,070      branch-misses                    #    1.83% of all branches             (85.71%)
+       108,187,819      L1-dcache-loads                  #   70.999 M/sec                       (85.76%)
+        19,372,348      L1-dcache-load-misses            #   17.91% of all L1-dcache accesses   (85.75%)
+
+       3.003649745 seconds time elapsed
+
+Test starst: 23 2 7
+
+ Performance counter stats for process id '14690':
+
+     1,542,879,088      task-clock                       #    0.514 CPUs utilized             
+                12      context-switches                 #    7.778 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.944 /sec                      
+       357,827,051      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.68%)
+     6,430,978,156      cycles                           #    4.168 GHz                         (85.68%)
+        15,112,518      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.70%)
+        21,363,424      branches                         #   13.846 M/sec                       (85.74%)
+           398,593      branch-misses                    #    1.87% of all branches             (85.74%)
+       108,301,097      L1-dcache-loads                  #   70.194 M/sec                       (85.74%)
+        19,377,872      L1-dcache-load-misses            #   17.89% of all L1-dcache accesses   (85.72%)
+
+       3.003663587 seconds time elapsed
+
+Test starst: 23 2 8
+
+ Performance counter stats for process id '14699':
+
+     1,553,648,171      task-clock                       #    0.517 CPUs utilized             
+                13      context-switches                 #    8.367 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.931 /sec                      
+       357,973,673      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.71%)
+     6,476,097,074      cycles                           #    4.168 GHz                         (85.71%)
+        15,268,155      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.71%)
+        21,389,989      branches                         #   13.768 M/sec                       (85.71%)
+           402,917      branch-misses                    #    1.88% of all branches             (85.71%)
+       108,320,926      L1-dcache-loads                  #   69.720 M/sec                       (85.71%)
+        19,382,370      L1-dcache-load-misses            #   17.89% of all L1-dcache accesses   (85.72%)
+
+       3.003212687 seconds time elapsed
+
+Test starst: 23 2 9
+
+ Performance counter stats for process id '14708':
+
+     1,535,524,396      task-clock                       #    0.511 CPUs utilized             
+                12      context-switches                 #    7.815 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.954 /sec                      
+       357,751,872      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.68%)
+     6,400,247,851      cycles                           #    4.168 GHz                         (85.69%)
+        14,901,833      stalled-cycles-frontend          #    0.23% frontend cycles idle        (85.74%)
+        21,346,627      branches                         #   13.902 M/sec                       (85.74%)
+           392,648      branch-misses                    #    1.84% of all branches             (85.74%)
+       108,196,465      L1-dcache-loads                  #   70.462 M/sec                       (85.74%)
+        19,367,444      L1-dcache-load-misses            #   17.90% of all L1-dcache accesses   (85.67%)
+
+       3.003197163 seconds time elapsed
+
+Test starst: 23 2 10
+
+ Performance counter stats for process id '14717':
+
+     1,549,362,600      task-clock                       #    0.516 CPUs utilized             
+                13      context-switches                 #    8.391 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    1.936 /sec                      
+       357,963,633      instructions                     #    0.06  insn per cycle            
+                                                  #    0.04  stalled cycles per insn     (85.67%)
+     6,457,289,650      cycles                           #    4.168 GHz                         (85.67%)
+        15,274,101      stalled-cycles-frontend          #    0.24% frontend cycles idle        (85.73%)
+        21,377,351      branches                         #   13.798 M/sec                       (85.74%)
+           400,372      branch-misses                    #    1.87% of all branches             (85.74%)
+       108,340,355      L1-dcache-loads                  #   69.926 M/sec                       (85.74%)
+        19,379,287      L1-dcache-load-misses            #   17.89% of all L1-dcache accesses   (85.71%)
+
+       3.003196557 seconds time elapsed
+
+
+
+Test starst: 24 1 1
+
+ Performance counter stats for process id '143911':
+
+     3,232,828,657      task-clock                       #    0.646 CPUs utilized             
+                39      context-switches                 #   12.064 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.928 /sec                      
+       737,661,031      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.40%)
+    13,488,628,140      cycles                           #    4.172 GHz                         (71.43%)
+        42,018,266      stalled-cycles-frontend          #    0.31% frontend cycles idle        (71.40%)
+        47,749,118      branches                         #   14.770 M/sec                       (71.42%)
+         1,399,705      branch-misses                    #    2.93% of all branches             (71.47%)
+       227,451,637      L1-dcache-loads                  #   70.357 M/sec                       (71.47%)
+        38,957,590      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.41%)
+
+       5.005260654 seconds time elapsed
+
+Test starst: 24 1 2
+
+ Performance counter stats for process id '143923':
+
+     3,241,335,517      task-clock                       #    0.648 CPUs utilized             
+                36      context-switches                 #   11.107 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,385,024      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.40%)
+    13,523,775,760      cycles                           #    4.172 GHz                         (71.44%)
+        43,863,413      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.44%)
+        47,806,231      branches                         #   14.749 M/sec                       (71.44%)
+         1,407,717      branch-misses                    #    2.94% of all branches             (71.44%)
+       227,607,568      L1-dcache-loads                  #   70.220 M/sec                       (71.44%)
+        38,954,118      L1-dcache-load-misses            #   17.11% of all L1-dcache accesses   (71.41%)
+
+       5.004618839 seconds time elapsed
+
+Test starst: 24 1 3
+
+ Performance counter stats for process id '143935':
+
+     3,236,092,387      task-clock                       #    0.647 CPUs utilized             
+                37      context-switches                 #   11.434 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.927 /sec                      
+       737,406,592      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.40%)
+    13,502,403,735      cycles                           #    4.172 GHz                         (71.43%)
+        41,313,537      stalled-cycles-frontend          #    0.31% frontend cycles idle        (71.46%)
+        47,800,902      branches                         #   14.771 M/sec                       (71.43%)
+         1,406,865      branch-misses                    #    2.94% of all branches             (71.42%)
+       227,484,816      L1-dcache-loads                  #   70.296 M/sec                       (71.44%)
+        38,945,931      L1-dcache-load-misses            #   17.12% of all L1-dcache accesses   (71.42%)
+
+       5.005208887 seconds time elapsed
+
+Test starst: 24 1 4
+
+ Performance counter stats for process id '143947':
+
+     3,240,215,347      task-clock                       #    0.647 CPUs utilized             
+                42      context-switches                 #   12.962 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,326,653      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    13,519,026,334      cycles                           #    4.172 GHz                         (71.43%)
+        45,676,535      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+        47,753,057      branches                         #   14.738 M/sec                       (71.44%)
+         1,398,757      branch-misses                    #    2.93% of all branches             (71.43%)
+       227,402,239      L1-dcache-loads                  #   70.181 M/sec                       (71.42%)
+        38,954,518      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.42%)
+
+       5.005611871 seconds time elapsed
+
+Test starst: 24 1 5
+
+ Performance counter stats for process id '143961':
+
+     3,235,419,777      task-clock                       #    0.646 CPUs utilized             
+                40      context-switches                 #   12.363 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.927 /sec                      
+       737,379,150      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.39%)
+    13,499,602,263      cycles                           #    4.172 GHz                         (71.41%)
+        40,799,941      stalled-cycles-frontend          #    0.30% frontend cycles idle        (71.45%)
+        47,778,102      branches                         #   14.767 M/sec                       (71.45%)
+         1,396,780      branch-misses                    #    2.92% of all branches             (71.45%)
+       227,441,427      L1-dcache-loads                  #   70.297 M/sec                       (71.45%)
+        38,939,265      L1-dcache-load-misses            #   17.12% of all L1-dcache accesses   (71.42%)
+
+       5.004651302 seconds time elapsed
+
+Test starst: 24 1 6
+
+ Performance counter stats for process id '143973':
+
+     3,238,451,667      task-clock                       #    0.647 CPUs utilized             
+                38      context-switches                 #   11.734 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,007,123      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.41%)
+    13,511,460,973      cycles                           #    4.172 GHz                         (71.41%)
+        46,148,149      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.41%)
+        47,655,461      branches                         #   14.716 M/sec                       (71.43%)
+         1,388,177      branch-misses                    #    2.91% of all branches             (71.46%)
+       227,432,251      L1-dcache-loads                  #   70.229 M/sec                       (71.45%)
+        38,956,695      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.42%)
+
+       5.005674746 seconds time elapsed
+
+Test starst: 24 1 7
+
+ Performance counter stats for process id '143988':
+
+     3,238,592,157      task-clock                       #    0.647 CPUs utilized             
+                37      context-switches                 #   11.425 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,786,004      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.39%)
+    13,512,582,054      cycles                           #    4.172 GHz                         (71.39%)
+        40,906,252      stalled-cycles-frontend          #    0.30% frontend cycles idle        (71.41%)
+        47,813,190      branches                         #   14.764 M/sec                       (71.44%)
+         1,402,884      branch-misses                    #    2.93% of all branches             (71.48%)
+       227,395,490      L1-dcache-loads                  #   70.214 M/sec                       (71.47%)
+        38,949,008      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.43%)
+
+       5.005254722 seconds time elapsed
+
+Test starst: 24 1 8
+
+ Performance counter stats for process id '144000':
+
+     3,240,019,937      task-clock                       #    0.647 CPUs utilized             
+                39      context-switches                 #   12.037 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,709,082      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    13,518,268,839      cycles                           #    4.172 GHz                         (71.43%)
+        44,907,753      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+        47,883,413      branches                         #   14.779 M/sec                       (71.42%)
+         1,414,955      branch-misses                    #    2.96% of all branches             (71.43%)
+       227,482,107      L1-dcache-loads                  #   70.210 M/sec                       (71.43%)
+        38,957,495      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.43%)
+
+       5.005260683 seconds time elapsed
+
+Test starst: 24 1 9
+
+ Performance counter stats for process id '144012':
+
+     3,238,526,387      task-clock                       #    0.647 CPUs utilized             
+                38      context-switches                 #   11.734 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,351,210      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.41%)
+    13,512,271,166      cycles                           #    4.172 GHz                         (71.42%)
+        41,494,677      stalled-cycles-frontend          #    0.31% frontend cycles idle        (71.42%)
+        47,772,697      branches                         #   14.751 M/sec                       (71.42%)
+         1,397,897      branch-misses                    #    2.93% of all branches             (71.45%)
+       227,516,433      L1-dcache-loads                  #   70.253 M/sec                       (71.46%)
+        38,946,237      L1-dcache-load-misses            #   17.12% of all L1-dcache accesses   (71.43%)
+
+       5.003250874 seconds time elapsed
+
+Test starst: 24 1 10
+
+ Performance counter stats for process id '144024':
+
+     3,241,306,457      task-clock                       #    0.648 CPUs utilized             
+                37      context-switches                 #   11.415 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.926 /sec                      
+       737,807,291      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    13,523,999,716      cycles                           #    4.172 GHz                         (71.44%)
+        43,212,679      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.40%)
+        47,820,989      branches                         #   14.754 M/sec                       (71.41%)
+         1,402,836      branch-misses                    #    2.93% of all branches             (71.45%)
+       227,423,495      L1-dcache-loads                  #   70.164 M/sec                       (71.44%)
+        38,953,766      L1-dcache-load-misses            #   17.13% of all L1-dcache accesses   (71.43%)
+
+       5.005706541 seconds time elapsed
+
+Test starst: 25 1 1
+
+ Performance counter stats for process id '144036':
+
+     6,463,129,354      task-clock                       #    0.807 CPUs utilized             
+                78      context-switches                 #   12.068 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.464 /sec                      
+     1,474,511,379      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    26,965,478,753      cycles                           #    4.172 GHz                         (71.41%)
+        90,887,841      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.41%)
+        95,359,926      branches                         #   14.754 M/sec                       (71.43%)
+         2,778,028      branch-misses                    #    2.91% of all branches             (71.44%)
+       455,942,174      L1-dcache-loads                  #   70.545 M/sec                       (71.45%)
+        77,881,382      L1-dcache-load-misses            #   17.08% of all L1-dcache accesses   (71.44%)
+
+       8.007497599 seconds time elapsed
+
+Test starst: 25 1 2
+
+ Performance counter stats for process id '144053':
+
+     6,478,671,734      task-clock                       #    0.809 CPUs utilized             
+                73      context-switches                 #   11.268 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,474,617,261      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    27,025,531,020      cycles                           #    4.171 GHz                         (71.42%)
+        90,705,427      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.42%)
+        95,511,781      branches                         #   14.742 M/sec                       (71.44%)
+         2,799,439      branch-misses                    #    2.93% of all branches             (71.44%)
+       455,882,627      L1-dcache-loads                  #   70.367 M/sec                       (71.43%)
+        77,918,477      L1-dcache-load-misses            #   17.09% of all L1-dcache accesses   (71.43%)
+
+       8.008718815 seconds time elapsed
+
+Test starst: 25 1 3
+
+ Performance counter stats for process id '144070':
+
+     6,541,288,904      task-clock                       #    0.817 CPUs utilized             
+                69      context-switches                 #   10.548 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.459 /sec                      
+     1,475,698,183      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    27,280,021,750      cycles                           #    4.170 GHz                         (71.42%)
+        91,246,340      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.42%)
+        95,637,114      branches                         #   14.621 M/sec                       (71.44%)
+         2,809,117      branch-misses                    #    2.94% of all branches             (71.43%)
+       456,510,690      L1-dcache-loads                  #   69.789 M/sec                       (71.43%)
+        77,883,799      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.43%)
+
+       8.008782208 seconds time elapsed
+
+Test starst: 25 1 4
+
+ Performance counter stats for process id '144087':
+
+     6,477,903,414      task-clock                       #    0.809 CPUs utilized             
+                75      context-switches                 #   11.578 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,474,813,080      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    27,008,898,301      cycles                           #    4.169 GHz                         (71.42%)
+        89,198,831      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.42%)
+        95,373,324      branches                         #   14.723 M/sec                       (71.43%)
+         2,790,639      branch-misses                    #    2.93% of all branches             (71.44%)
+       456,134,005      L1-dcache-loads                  #   70.414 M/sec                       (71.45%)
+        77,859,110      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.43%)
+
+       8.008749649 seconds time elapsed
+
+Test starst: 25 1 5
+
+ Performance counter stats for process id '144104':
+
+     6,479,347,524      task-clock                       #    0.809 CPUs utilized             
+                67      context-switches                 #   10.341 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,475,279,637      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    27,017,449,720      cycles                           #    4.170 GHz                         (71.41%)
+        90,411,089      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.41%)
+        95,596,245      branches                         #   14.754 M/sec                       (71.42%)
+         2,806,825      branch-misses                    #    2.94% of all branches             (71.44%)
+       456,321,134      L1-dcache-loads                  #   70.427 M/sec                       (71.46%)
+        77,902,030      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.43%)
+
+       8.008294329 seconds time elapsed
+
+Test starst: 25 1 6
+
+ Performance counter stats for process id '144121':
+
+     6,477,972,404      task-clock                       #    0.809 CPUs utilized             
+                73      context-switches                 #   11.269 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,475,201,823      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.40%)
+    27,016,364,486      cycles                           #    4.170 GHz                         (71.42%)
+        86,516,861      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.44%)
+        95,580,538      branches                         #   14.755 M/sec                       (71.45%)
+         2,806,684      branch-misses                    #    2.94% of all branches             (71.45%)
+       456,466,839      L1-dcache-loads                  #   70.464 M/sec                       (71.44%)
+        77,889,039      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.40%)
+
+       8.008719035 seconds time elapsed
+
+Test starst: 25 1 7
+
+ Performance counter stats for process id '144138':
+
+     6,474,190,824      task-clock                       #    0.808 CPUs utilized             
+                72      context-switches                 #   11.121 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,474,833,749      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    27,003,873,302      cycles                           #    4.171 GHz                         (71.43%)
+        86,524,369      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.43%)
+        95,516,783      branches                         #   14.753 M/sec                       (71.43%)
+         2,818,913      branch-misses                    #    2.95% of all branches             (71.44%)
+       456,315,380      L1-dcache-loads                  #   70.482 M/sec                       (71.42%)
+        77,891,233      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.42%)
+
+       8.008694206 seconds time elapsed
+
+Test starst: 25 1 8
+
+ Performance counter stats for process id '144155':
+
+     6,475,593,413      task-clock                       #    0.809 CPUs utilized             
+                74      context-switches                 #   11.428 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,474,827,741      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.40%)
+    27,007,824,528      cycles                           #    4.171 GHz                         (71.42%)
+        85,198,851      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.44%)
+        95,597,019      branches                         #   14.763 M/sec                       (71.44%)
+         2,802,042      branch-misses                    #    2.93% of all branches             (71.44%)
+       456,346,728      L1-dcache-loads                  #   70.472 M/sec                       (71.44%)
+        77,895,361      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.42%)
+
+       8.008727111 seconds time elapsed
+
+Test starst: 25 1 9
+
+ Performance counter stats for process id '144172':
+
+     6,474,768,694      task-clock                       #    0.809 CPUs utilized             
+                75      context-switches                 #   11.583 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.463 /sec                      
+     1,475,163,802      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    27,012,346,213      cycles                           #    4.172 GHz                         (71.44%)
+        84,171,569      stalled-cycles-frontend          #    0.31% frontend cycles idle        (71.44%)
+        95,588,172      branches                         #   14.763 M/sec                       (71.43%)
+         2,800,858      branch-misses                    #    2.93% of all branches             (71.42%)
+       456,095,910      L1-dcache-loads                  #   70.442 M/sec                       (71.42%)
+        77,858,213      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.42%)
+
+       8.008332350 seconds time elapsed
+
+Test starst: 25 1 10
+
+ Performance counter stats for process id '144189':
+
+     6,472,259,854      task-clock                       #    0.808 CPUs utilized             
+                72      context-switches                 #   11.124 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.464 /sec                      
+     1,474,628,347      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    27,002,601,992      cycles                           #    4.172 GHz                         (71.42%)
+        82,968,297      stalled-cycles-frontend          #    0.31% frontend cycles idle        (71.42%)
+        95,593,394      branches                         #   14.770 M/sec                       (71.43%)
+         2,800,071      branch-misses                    #    2.93% of all branches             (71.43%)
+       456,026,065      L1-dcache-loads                  #   70.459 M/sec                       (71.44%)
+        77,887,365      L1-dcache-load-misses            #   17.08% of all L1-dcache accesses   (71.44%)
+
+       8.008719856 seconds time elapsed
+
+Test starst: 26 1 1
+
+ Performance counter stats for process id '144206':
+
+    12,916,116,688      task-clock                       #    0.860 CPUs utilized             
+               150      context-switches                 #   11.613 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,948,841,910      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    53,889,239,285      cycles                           #    4.172 GHz                         (71.42%)
+       178,104,796      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.42%)
+       191,041,517      branches                         #   14.791 M/sec                       (71.43%)
+         5,586,137      branch-misses                    #    2.92% of all branches             (71.44%)
+       912,797,550      L1-dcache-loads                  #   70.671 M/sec                       (71.44%)
+       155,769,107      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.43%)
+
+      15.015953376 seconds time elapsed
+
+Test starst: 26 1 2
+
+ Performance counter stats for process id '144234':
+
+    12,926,961,327      task-clock                       #    0.861 CPUs utilized             
+               145      context-switches                 #   11.217 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,948,398,480      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,933,336,020      cycles                           #    4.172 GHz                         (71.43%)
+       181,559,962      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       190,959,241      branches                         #   14.772 M/sec                       (71.43%)
+         5,586,837      branch-misses                    #    2.93% of all branches             (71.43%)
+       913,070,569      L1-dcache-loads                  #   70.633 M/sec                       (71.42%)
+       155,753,763      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.42%)
+
+      15.015542911 seconds time elapsed
+
+Test starst: 26 1 3
+
+ Performance counter stats for process id '144268':
+
+    12,925,832,018      task-clock                       #    0.861 CPUs utilized             
+               140      context-switches                 #   10.831 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,948,252,442      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    53,930,599,706      cycles                           #    4.172 GHz                         (71.42%)
+       179,982,229      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+       190,942,337      branches                         #   14.772 M/sec                       (71.43%)
+         5,581,519      branch-misses                    #    2.92% of all branches             (71.43%)
+       912,916,671      L1-dcache-loads                  #   70.627 M/sec                       (71.43%)
+       155,713,660      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.43%)
+
+      15.015949171 seconds time elapsed
+
+Test starst: 26 1 4
+
+ Performance counter stats for process id '144296':
+
+    12,917,955,068      task-clock                       #    0.860 CPUs utilized             
+               148      context-switches                 #   11.457 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,949,983,314      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+    53,897,224,258      cycles                           #    4.172 GHz                         (71.43%)
+       177,027,237      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+       191,028,622      branches                         #   14.788 M/sec                       (71.44%)
+         5,603,607      branch-misses                    #    2.93% of all branches             (71.43%)
+       912,874,301      L1-dcache-loads                  #   70.667 M/sec                       (71.43%)
+       155,773,513      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.42%)
+
+      15.015194461 seconds time elapsed
+
+Test starst: 26 1 5
+
+ Performance counter stats for process id '144330':
+
+    12,920,980,528      task-clock                       #    0.860 CPUs utilized             
+               144      context-switches                 #   11.145 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,948,942,607      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,910,199,439      cycles                           #    4.172 GHz                         (71.43%)
+       171,269,318      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.42%)
+       191,033,824      branches                         #   14.785 M/sec                       (71.43%)
+         5,590,166      branch-misses                    #    2.93% of all branches             (71.44%)
+       912,908,054      L1-dcache-loads                  #   70.653 M/sec                       (71.43%)
+       155,821,119      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.43%)
+
+      15.015690662 seconds time elapsed
+
+Test starst: 26 1 6
+
+ Performance counter stats for process id '144361':
+
+    12,918,308,988      task-clock                       #    0.860 CPUs utilized             
+               143      context-switches                 #   11.070 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,949,619,274      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,900,001,956      cycles                           #    4.172 GHz                         (71.43%)
+       169,912,389      stalled-cycles-frontend          #    0.32% frontend cycles idle        (71.43%)
+       191,136,559      branches                         #   14.796 M/sec                       (71.43%)
+         5,607,678      branch-misses                    #    2.93% of all branches             (71.43%)
+       913,075,980      L1-dcache-loads                  #   70.681 M/sec                       (71.43%)
+       155,788,466      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.43%)
+
+      15.016000321 seconds time elapsed
+
+Test starst: 26 1 7
+
+ Performance counter stats for process id '144389':
+
+    12,926,351,858      task-clock                       #    0.861 CPUs utilized             
+               143      context-switches                 #   11.063 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,949,172,634      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,934,544,102      cycles                           #    4.172 GHz                         (71.43%)
+       175,955,866      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+       190,916,890      branches                         #   14.770 M/sec                       (71.42%)
+         5,580,392      branch-misses                    #    2.92% of all branches             (71.43%)
+       912,442,108      L1-dcache-loads                  #   70.588 M/sec                       (71.44%)
+       155,836,222      L1-dcache-load-misses            #   17.08% of all L1-dcache accesses   (71.43%)
+
+      15.014087656 seconds time elapsed
+
+Test starst: 26 1 8
+
+ Performance counter stats for process id '144417':
+
+    12,922,137,318      task-clock                       #    0.861 CPUs utilized             
+               162      context-switches                 #   12.537 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,949,516,463      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.41%)
+    53,915,829,832      cycles                           #    4.172 GHz                         (71.43%)
+       182,437,041      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.44%)
+       190,954,068      branches                         #   14.777 M/sec                       (71.44%)
+         5,570,676      branch-misses                    #    2.92% of all branches             (71.44%)
+       912,661,804      L1-dcache-loads                  #   70.628 M/sec                       (71.43%)
+       155,743,028      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.41%)
+
+      15.015521211 seconds time elapsed
+
+Test starst: 26 1 9
+
+ Performance counter stats for process id '144454':
+
+    12,923,167,428      task-clock                       #    0.861 CPUs utilized             
+               155      context-switches                 #   11.994 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,950,014,631      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,921,353,863      cycles                           #    4.172 GHz                         (71.42%)
+       179,861,860      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.42%)
+       191,295,765      branches                         #   14.803 M/sec                       (71.43%)
+         5,597,802      branch-misses                    #    2.93% of all branches             (71.44%)
+       912,902,446      L1-dcache-loads                  #   70.641 M/sec                       (71.44%)
+       155,829,100      L1-dcache-load-misses            #   17.07% of all L1-dcache accesses   (71.43%)
+
+      15.015921695 seconds time elapsed
+
+Test starst: 26 1 10
+
+ Performance counter stats for process id '144482':
+
+    12,937,067,578      task-clock                       #    0.862 CPUs utilized             
+               154      context-switches                 #   11.904 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.232 /sec                      
+     2,948,456,185      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+    53,976,802,306      cycles                           #    4.172 GHz                         (71.42%)
+       178,126,324      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+       190,955,472      branches                         #   14.760 M/sec                       (71.43%)
+         5,594,481      branch-misses                    #    2.93% of all branches             (71.44%)
+       913,189,512      L1-dcache-loads                  #   70.587 M/sec                       (71.43%)
+       155,789,547      L1-dcache-load-misses            #   17.06% of all L1-dcache accesses   (71.42%)
+
+      15.015488326 seconds time elapsed
+
+Test starst: 27 1 1
+
+ Performance counter stats for process id '144517':
+
+    27,381,362,745      task-clock                       #    0.943 CPUs utilized             
+               326      context-switches                 #   11.906 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,922,549,517      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+   114,247,038,575      cycles                           #    4.172 GHz                         (71.43%)
+       380,358,764      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.42%)
+       387,236,001      branches                         #   14.142 M/sec                       (71.43%)
+        11,841,502      branch-misses                    #    3.06% of all branches             (71.43%)
+     1,836,534,059      L1-dcache-loads                  #   67.072 M/sec                       (71.43%)
+       312,109,897      L1-dcache-load-misses            #   16.99% of all L1-dcache accesses   (71.43%)
+
+      29.024949220 seconds time elapsed
+
+Test starst: 27 1 2
+
+ Performance counter stats for process id '144571':
+
+    27,194,684,725      task-clock                       #    0.937 CPUs utilized             
+               331      context-switches                 #   12.171 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,919,720,212      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+   113,467,851,450      cycles                           #    4.172 GHz                         (71.42%)
+       382,928,068      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       386,599,667      branches                         #   14.216 M/sec                       (71.44%)
+        11,748,904      branch-misses                    #    3.04% of all branches             (71.43%)
+     1,835,068,949      L1-dcache-loads                  #   67.479 M/sec                       (71.43%)
+       312,035,537      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.43%)
+
+      29.030743045 seconds time elapsed
+
+Test starst: 27 1 3
+
+ Performance counter stats for process id '144622':
+
+    27,141,812,815      task-clock                       #    0.935 CPUs utilized             
+               318      context-switches                 #   11.716 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.111 /sec                      
+     5,918,316,247      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   113,246,826,074      cycles                           #    4.172 GHz                         (71.43%)
+       385,986,562      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       386,177,627      branches                         #   14.228 M/sec                       (71.43%)
+        11,714,839      branch-misses                    #    3.03% of all branches             (71.43%)
+     1,833,500,543      L1-dcache-loads                  #   67.553 M/sec                       (71.43%)
+       312,036,247      L1-dcache-load-misses            #   17.02% of all L1-dcache accesses   (71.43%)
+
+      29.024379215 seconds time elapsed
+
+Test starst: 27 1 4
+
+ Performance counter stats for process id '144675':
+
+    27,153,452,715      task-clock                       #    0.935 CPUs utilized             
+               332      context-switches                 #   12.227 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,918,056,522      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+   113,291,584,496      cycles                           #    4.172 GHz                         (71.43%)
+       376,821,364      stalled-cycles-frontend          #    0.33% frontend cycles idle        (71.43%)
+       386,470,634      branches                         #   14.233 M/sec                       (71.43%)
+        11,756,378      branch-misses                    #    3.04% of all branches             (71.43%)
+     1,835,036,344      L1-dcache-loads                  #   67.580 M/sec                       (71.43%)
+       311,953,964      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.43%)
+
+      29.029997009 seconds time elapsed
+
+Test starst: 27 1 5
+
+ Performance counter stats for process id '144732':
+
+    27,095,617,295      task-clock                       #    0.933 CPUs utilized             
+               317      context-switches                 #   11.699 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.111 /sec                      
+     5,917,513,902      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+   113,056,659,796      cycles                           #    4.173 GHz                         (71.43%)
+       380,594,546      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       386,250,849      branches                         #   14.255 M/sec                       (71.43%)
+        11,666,396      branch-misses                    #    3.02% of all branches             (71.43%)
+     1,832,973,222      L1-dcache-loads                  #   67.648 M/sec                       (71.43%)
+       311,966,946      L1-dcache-load-misses            #   17.02% of all L1-dcache accesses   (71.43%)
+
+      29.030904893 seconds time elapsed
+
+Test starst: 27 1 6
+
+ Performance counter stats for process id '144783':
+
+    27,170,274,975      task-clock                       #    0.936 CPUs utilized             
+               310      context-switches                 #   11.410 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,918,636,573      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   113,367,123,189      cycles                           #    4.172 GHz                         (71.43%)
+       388,352,290      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       385,992,148      branches                         #   14.206 M/sec                       (71.43%)
+        11,683,524      branch-misses                    #    3.03% of all branches             (71.43%)
+     1,835,209,839      L1-dcache-loads                  #   67.545 M/sec                       (71.43%)
+       312,031,382      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.42%)
+
+      29.030899598 seconds time elapsed
+
+Test starst: 27 1 7
+
+ Performance counter stats for process id '144834':
+
+    27,250,880,265      task-clock                       #    0.939 CPUs utilized             
+               315      context-switches                 #   11.559 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,919,720,169      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.43%)
+   113,704,374,710      cycles                           #    4.173 GHz                         (71.43%)
+       382,270,021      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       386,908,974      branches                         #   14.198 M/sec                       (71.43%)
+        11,775,677      branch-misses                    #    3.04% of all branches             (71.43%)
+     1,834,990,570      L1-dcache-loads                  #   67.337 M/sec                       (71.43%)
+       312,113,156      L1-dcache-load-misses            #   17.01% of all L1-dcache accesses   (71.43%)
+
+      29.030160134 seconds time elapsed
+
+Test starst: 27 1 8
+
+ Performance counter stats for process id '144885':
+
+    27,264,239,545      task-clock                       #    0.939 CPUs utilized             
+               322      context-switches                 #   11.810 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,921,285,586      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   113,758,299,983      cycles                           #    4.172 GHz                         (71.43%)
+       391,899,208      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       387,028,551      branches                         #   14.195 M/sec                       (71.43%)
+        11,769,258      branch-misses                    #    3.04% of all branches             (71.43%)
+     1,836,414,119      L1-dcache-loads                  #   67.356 M/sec                       (71.43%)
+       312,145,844      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.42%)
+
+      29.030561566 seconds time elapsed
+
+Test starst: 27 1 9
+
+ Performance counter stats for process id '144943':
+
+    27,096,187,865      task-clock                       #    0.933 CPUs utilized             
+               312      context-switches                 #   11.515 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.111 /sec                      
+     5,917,327,428      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   113,058,853,800      cycles                           #    4.173 GHz                         (71.43%)
+       384,959,694      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       385,771,058      branches                         #   14.237 M/sec                       (71.43%)
+        11,648,391      branch-misses                    #    3.02% of all branches             (71.43%)
+     1,833,880,959      L1-dcache-loads                  #   67.680 M/sec                       (71.43%)
+       311,983,768      L1-dcache-load-misses            #   17.01% of all L1-dcache accesses   (71.43%)
+
+      29.030099638 seconds time elapsed
+
+Test starst: 27 1 10
+
+ Performance counter stats for process id '144995':
+
+    27,256,101,725      task-clock                       #    0.939 CPUs utilized             
+               310      context-switches                 #   11.374 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.110 /sec                      
+     5,919,589,648      instructions                     #    0.05  insn per cycle            
+                                                  #    0.06  stalled cycles per insn     (71.42%)
+   113,726,883,188      cycles                           #    4.173 GHz                         (71.43%)
+       382,312,566      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       386,430,318      branches                         #   14.178 M/sec                       (71.43%)
+        11,752,365      branch-misses                    #    3.04% of all branches             (71.43%)
+     1,835,731,509      L1-dcache-loads                  #   67.351 M/sec                       (71.43%)
+       312,036,211      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.43%)
+
+      29.026320101 seconds time elapsed
+
+Test starst: 28 1 1
+
+ Performance counter stats for process id '145048':
+
+    54,539,819,510      task-clock                       #    0.956 CPUs utilized             
+               636      context-switches                 #   11.661 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,839,936,252      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,559,728,132      cycles                           #    4.172 GHz                         (71.43%)
+       826,392,092      stalled-cycles-frontend          #    0.36% frontend cycles idle        (71.43%)
+       773,258,796      branches                         #   14.178 M/sec                       (71.43%)
+        23,640,721      branch-misses                    #    3.06% of all branches             (71.43%)
+     3,670,732,918      L1-dcache-loads                  #   67.304 M/sec                       (71.42%)
+       624,880,178      L1-dcache-load-misses            #   17.02% of all L1-dcache accesses   (71.43%)
+
+      57.057959041 seconds time elapsed
+
+Test starst: 28 1 2
+
+ Performance counter stats for process id '145154':
+
+    54,442,909,040      task-clock                       #    0.954 CPUs utilized             
+               619      context-switches                 #   11.370 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,837,189,050      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,160,242,413      cycles                           #    4.172 GHz                         (71.43%)
+       805,646,594      stalled-cycles-frontend          #    0.35% frontend cycles idle        (71.43%)
+       772,844,581      branches                         #   14.196 M/sec                       (71.43%)
+        23,578,959      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,669,575,337      L1-dcache-loads                  #   67.402 M/sec                       (71.43%)
+       624,657,658      L1-dcache-load-misses            #   17.02% of all L1-dcache accesses   (71.43%)
+
+      57.058428819 seconds time elapsed
+
+Test starst: 28 1 3
+
+ Performance counter stats for process id '145254':
+
+    54,481,258,229      task-clock                       #    0.955 CPUs utilized             
+               619      context-switches                 #   11.362 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,837,253,605      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.42%)
+   227,318,356,418      cycles                           #    4.172 GHz                         (71.43%)
+       846,192,570      stalled-cycles-frontend          #    0.37% frontend cycles idle        (71.43%)
+       773,028,977      branches                         #   14.189 M/sec                       (71.43%)
+        23,616,209      branch-misses                    #    3.06% of all branches             (71.43%)
+     3,669,931,268      L1-dcache-loads                  #   67.361 M/sec                       (71.43%)
+       625,057,836      L1-dcache-load-misses            #   17.03% of all L1-dcache accesses   (71.43%)
+
+      57.058517088 seconds time elapsed
+
+Test starst: 28 1 4
+
+ Performance counter stats for process id '145359':
+
+    54,372,093,349      task-clock                       #    0.953 CPUs utilized             
+               633      context-switches                 #   11.642 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,836,443,594      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   226,864,282,464      cycles                           #    4.172 GHz                         (71.43%)
+       824,636,136      stalled-cycles-frontend          #    0.36% frontend cycles idle        (71.43%)
+       772,567,838      branches                         #   14.209 M/sec                       (71.43%)
+        23,536,136      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,669,336,429      L1-dcache-loads                  #   67.486 M/sec                       (71.42%)
+       626,923,397      L1-dcache-load-misses            #   17.09% of all L1-dcache accesses   (71.42%)
+
+      57.059230966 seconds time elapsed
+
+Test starst: 28 1 5
+
+ Performance counter stats for process id '145458':
+
+    54,645,525,759      task-clock                       #    0.958 CPUs utilized             
+               646      context-switches                 #   11.822 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,843,490,577      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   228,006,348,203      cycles                           #    4.172 GHz                         (71.43%)
+       784,732,488      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       774,070,549      branches                         #   14.165 M/sec                       (71.43%)
+        23,623,060      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,671,732,568      L1-dcache-loads                  #   67.192 M/sec                       (71.43%)
+       624,117,322      L1-dcache-load-misses            #   17.00% of all L1-dcache accesses   (71.43%)
+
+      57.060694270 seconds time elapsed
+
+Test starst: 28 1 6
+
+ Performance counter stats for process id '145564':
+
+    54,334,257,689      task-clock                       #    0.952 CPUs utilized             
+               634      context-switches                 #   11.669 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,836,336,110      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   226,705,417,558      cycles                           #    4.172 GHz                         (71.43%)
+       819,041,153      stalled-cycles-frontend          #    0.36% frontend cycles idle        (71.43%)
+       772,576,344      branches                         #   14.219 M/sec                       (71.43%)
+        23,532,545      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,669,099,991      L1-dcache-loads                  #   67.528 M/sec                       (71.43%)
+       624,750,213      L1-dcache-load-misses            #   17.03% of all L1-dcache accesses   (71.43%)
+
+      57.060581539 seconds time elapsed
+
+Test starst: 28 1 7
+
+ Performance counter stats for process id '145663':
+
+    54,550,255,879      task-clock                       #    0.956 CPUs utilized             
+               596      context-switches                 #   10.926 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,839,180,048      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,610,799,775      cycles                           #    4.172 GHz                         (71.43%)
+       826,905,076      stalled-cycles-frontend          #    0.36% frontend cycles idle        (71.43%)
+       773,465,239      branches                         #   14.179 M/sec                       (71.43%)
+        23,657,068      branch-misses                    #    3.06% of all branches             (71.42%)
+     3,669,242,650      L1-dcache-loads                  #   67.264 M/sec                       (71.43%)
+       625,113,837      L1-dcache-load-misses            #   17.04% of all L1-dcache accesses   (71.43%)
+
+      57.058402556 seconds time elapsed
+
+Test starst: 28 1 8
+
+ Performance counter stats for process id '145768':
+
+    54,404,658,550      task-clock                       #    0.953 CPUs utilized             
+               606      context-switches                 #   11.139 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,836,424,907      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,000,482,983      cycles                           #    4.172 GHz                         (71.43%)
+       836,229,376      stalled-cycles-frontend          #    0.37% frontend cycles idle        (71.43%)
+       772,724,262      branches                         #   14.203 M/sec                       (71.43%)
+        23,561,153      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,668,005,928      L1-dcache-loads                  #   67.421 M/sec                       (71.43%)
+       625,130,736      L1-dcache-load-misses            #   17.04% of all L1-dcache accesses   (71.43%)
+
+      57.059261120 seconds time elapsed
+
+Test starst: 28 1 9
+
+ Performance counter stats for process id '145867':
+
+    54,532,507,120      task-clock                       #    0.956 CPUs utilized             
+               631      context-switches                 #   11.571 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,838,649,758      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,532,570,298      cycles                           #    4.172 GHz                         (71.43%)
+       833,351,857      stalled-cycles-frontend          #    0.37% frontend cycles idle        (71.42%)
+       773,487,617      branches                         #   14.184 M/sec                       (71.43%)
+        23,694,307      branch-misses                    #    3.06% of all branches             (71.43%)
+     3,669,788,003      L1-dcache-loads                  #   67.295 M/sec                       (71.43%)
+       625,100,536      L1-dcache-load-misses            #   17.03% of all L1-dcache accesses   (71.43%)
+
+      57.059311623 seconds time elapsed
+
+Test starst: 28 1 10
+
+ Performance counter stats for process id '145972':
+
+    54,563,662,200      task-clock                       #    0.956 CPUs utilized             
+               636      context-switches                 #   11.656 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 3      page-faults                      #    0.055 /sec                      
+    11,841,074,892      instructions                     #    0.05  insn per cycle            
+                                                  #    0.07  stalled cycles per insn     (71.43%)
+   227,666,817,339      cycles                           #    4.172 GHz                         (71.43%)
+       782,779,338      stalled-cycles-frontend          #    0.34% frontend cycles idle        (71.43%)
+       773,149,298      branches                         #   14.170 M/sec                       (71.43%)
+        23,578,402      branch-misses                    #    3.05% of all branches             (71.43%)
+     3,671,089,862      L1-dcache-loads                  #   67.281 M/sec                       (71.43%)
+       624,392,569      L1-dcache-load-misses            #   17.01% of all L1-dcache accesses   (71.43%)
+
+      57.059209941 seconds time elapsed
+

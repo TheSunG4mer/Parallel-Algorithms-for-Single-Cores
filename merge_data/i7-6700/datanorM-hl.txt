@@ -1,0 +1,2661 @@
+Test starst: 15 2 1
+
+ Performance counter stats for process id '810778':
+
+              0.54 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.715 K/sec                     
+         2,089,204      cycles                           #    3.881 GHz                         (78.36%)
+           960,851      instructions                     #    0.46  insn per cycle            
+           144,838      branches                         #  269.049 M/sec                     
+            37,065      branch-misses                    #   25.59% of all branches           
+           275,424      L1-dcache-loads                  #  511.623 M/sec                     
+            75,262      L1-dcache-load-misses            #   27.33% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001157810 seconds time elapsed
+
+Test starst: 15 2 2
+
+ Performance counter stats for process id '810800':
+
+              0.50 msec task-clock                       #    0.000 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    4.022 K/sec                     
+         1,948,285      cycles                           #    3.918 GHz                       
+           947,835      instructions                     #    0.49  insn per cycle            
+           142,740      branches                         #  287.074 M/sec                     
+            36,638      branch-misses                    #   25.67% of all branches           
+           272,069      L1-dcache-loads                  #  547.177 M/sec                     
+            74,947      L1-dcache-load-misses            #   27.55% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001151245 seconds time elapsed
+
+Test starst: 15 2 3
+
+ Performance counter stats for process id '810818':
+
+              0.50 msec task-clock                       #    0.000 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    4.000 K/sec                     
+         1,955,771      cycles                           #    3.911 GHz                         (91.06%)
+           963,920      instructions                     #    0.49  insn per cycle            
+           145,390      branches                         #  290.765 M/sec                     
+            36,959      branch-misses                    #   25.42% of all branches           
+           276,029      L1-dcache-loads                  #  552.030 M/sec                     
+            75,345      L1-dcache-load-misses            #   27.30% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001146398 seconds time elapsed
+
+Test starst: 15 2 4
+
+ Performance counter stats for process id '810833':
+
+              0.53 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.748 K/sec                     
+         2,087,287      cycles                           #    3.911 GHz                         (86.45%)
+           962,649      instructions                     #    0.46  insn per cycle            
+           145,180      branches                         #  272.056 M/sec                     
+            36,958      branch-misses                    #   25.46% of all branches           
+           275,815      L1-dcache-loads                  #  516.856 M/sec                     
+            75,341      L1-dcache-load-misses            #   27.32% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001147692 seconds time elapsed
+
+Test starst: 15 2 5
+
+ Performance counter stats for process id '810850':
+
+              0.53 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.746 K/sec                     
+         1,989,599      cycles                           #    3.726 GHz                       
+           947,709      instructions                     #    0.48  insn per cycle            
+           142,700      branches                         #  267.255 M/sec                     
+            36,558      branch-misses                    #   25.62% of all branches           
+           272,046      L1-dcache-loads                  #  509.500 M/sec                     
+            74,956      L1-dcache-load-misses            #   27.55% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001147693 seconds time elapsed
+
+Test starst: 15 2 6
+
+ Performance counter stats for process id '810867':
+
+              0.55 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.659 K/sec                     
+         1,880,783      cycles                           #    3.441 GHz                         (12.29%)
+           957,198      instructions                     #    0.51  insn per cycle            
+           144,341      branches                         #  264.104 M/sec                     
+            37,005      branch-misses                    #   25.64% of all branches           
+           274,466      L1-dcache-loads                  #  502.197 M/sec                     
+            75,193      L1-dcache-load-misses            #   27.40% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001189768 seconds time elapsed
+
+Test starst: 15 2 7
+
+ Performance counter stats for process id '810883':
+
+              0.58 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.429 K/sec                     
+         2,180,914      cycles                           #    3.739 GHz                         (60.45%)
+           968,456      instructions                     #    0.44  insn per cycle            
+           146,237      branches                         #  250.695 M/sec                     
+            37,154      branch-misses                    #   25.41% of all branches           
+           277,022      L1-dcache-loads                  #  474.901 M/sec                     
+            79,465      L1-dcache-load-misses            #   28.69% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001146494 seconds time elapsed
+
+Test starst: 15 2 8
+
+ Performance counter stats for process id '810898':
+
+              0.49 msec task-clock                       #    0.000 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    4.050 K/sec                     
+         1,935,165      cycles                           #    3.919 GHz                       
+           947,674      instructions                     #    0.49  insn per cycle            
+           142,713      branches                         #  289.020 M/sec                     
+            36,555      branch-misses                    #   25.61% of all branches           
+           272,026      L1-dcache-loads                  #  550.902 M/sec                     
+            74,832      L1-dcache-load-misses            #   27.51% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001148738 seconds time elapsed
+
+Test starst: 15 2 9
+
+ Performance counter stats for process id '810916':
+
+              0.54 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.691 K/sec                     
+         2,082,234      cycles                           #    3.843 GHz                         (48.26%)
+           965,824      instructions                     #    0.46  insn per cycle            
+           145,741      branches                         #  268.992 M/sec                     
+            37,065      branch-misses                    #   25.43% of all branches           
+           276,471      L1-dcache-loads                  #  510.278 M/sec                     
+            75,330      L1-dcache-load-misses            #   27.25% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001147558 seconds time elapsed
+
+Test starst: 15 2 10
+
+ Performance counter stats for process id '810932':
+
+              0.54 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.735 K/sec                     
+         2,094,095      cycles                           #    3.910 GHz                         (83.12%)
+           958,316      instructions                     #    0.46  insn per cycle            
+           144,479      branches                         #  269.786 M/sec                     
+            36,883      branch-misses                    #   25.53% of all branches           
+           274,789      L1-dcache-loads                  #  513.114 M/sec                     
+            75,245      L1-dcache-load-misses            #   27.38% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001153777 seconds time elapsed
+
+Test starst: 16 2 1
+
+ Performance counter stats for process id '810947':
+
+              1.03 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.947 K/sec                     
+         4,036,503      cycles                           #    3.929 GHz                         (55.60%)
+         1,885,848      instructions                     #    0.47  insn per cycle            
+           283,200      branches                         #  275.675 M/sec                     
+            73,139      branch-misses                    #   25.83% of all branches           
+           541,817      L1-dcache-loads                  #  527.420 M/sec                     
+           149,238      L1-dcache-load-misses            #   27.54% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001144668 seconds time elapsed
+
+Test starst: 16 2 2
+
+ Performance counter stats for process id '810965':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.963 K/sec                     
+         4,014,226      cycles                           #    3.940 GHz                         (72.54%)
+         1,885,876      instructions                     #    0.47  insn per cycle            
+           283,207      branches                         #  277.995 M/sec                     
+            73,034      branch-misses                    #   25.79% of all branches           
+           541,823      L1-dcache-loads                  #  531.852 M/sec                     
+           149,256      L1-dcache-load-misses            #   27.55% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001151895 seconds time elapsed
+
+Test starst: 16 2 3
+
+ Performance counter stats for process id '810982':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.969 K/sec                     
+         3,955,044      cycles                           #    3.893 GHz                         (37.10%)
+         1,883,398      instructions                     #    0.48  insn per cycle            
+           282,863      branches                         #  278.445 M/sec                     
+            73,058      branch-misses                    #   25.83% of all branches           
+           541,209      L1-dcache-loads                  #  532.757 M/sec                     
+           149,210      L1-dcache-load-misses            #   27.57% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001149663 seconds time elapsed
+
+Test starst: 16 2 4
+
+ Performance counter stats for process id '810999':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.955 K/sec                     
+         3,928,059      cycles                           #    3.839 GHz                         (24.40%)
+         1,883,528      instructions                     #    0.48  insn per cycle            
+           282,889      branches                         #  276.472 M/sec                     
+            72,967      branch-misses                    #   25.79% of all branches           
+           541,230      L1-dcache-loads                  #  528.953 M/sec                     
+           149,200      L1-dcache-load-misses            #   27.57% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001156710 seconds time elapsed
+
+Test starst: 16 2 5
+
+ Performance counter stats for process id '811013':
+
+              1.03 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.937 K/sec                     
+         3,704,367      cycles                           #    3.587 GHz                         (8.57%)
+         1,885,583      instructions                     #    0.51  insn per cycle            
+           283,226      branches                         #  274.272 M/sec                     
+            73,423      branch-misses                    #   25.92% of all branches           
+           541,598      L1-dcache-loads                  #  524.476 M/sec                     
+           149,275      L1-dcache-load-misses            #   27.56% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001161483 seconds time elapsed
+
+Test starst: 16 2 6
+
+ Performance counter stats for process id '811033':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.957 K/sec                     
+         4,016,343      cycles                           #    3.931 GHz                         (61.11%)
+         1,884,200      instructions                     #    0.47  insn per cycle            
+           282,971      branches                         #  276.924 M/sec                     
+            73,122      branch-misses                    #   25.84% of all branches           
+           541,397      L1-dcache-loads                  #  529.827 M/sec                     
+           149,209      L1-dcache-load-misses            #   27.56% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001148173 seconds time elapsed
+
+Test starst: 16 2 7
+
+ Performance counter stats for process id '811049':
+
+              1.01 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.977 K/sec                     
+         3,914,454      cycles                           #    3.869 GHz                         (27.09%)
+         1,884,183      instructions                     #    0.48  insn per cycle            
+           283,022      branches                         #  279.745 M/sec                     
+            73,398      branch-misses                    #   25.93% of all branches           
+           541,335      L1-dcache-loads                  #  535.066 M/sec                     
+           149,254      L1-dcache-load-misses            #   27.57% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001152686 seconds time elapsed
+
+Test starst: 16 2 8
+
+ Performance counter stats for process id '811064':
+
+              1.00 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.992 K/sec                     
+         3,793,541      cycles                           #    3.778 GHz                         (17.04%)
+         1,877,676      instructions                     #    0.49  insn per cycle            
+           281,899      branches                         #  280.764 M/sec                     
+            72,802      branch-misses                    #   25.83% of all branches           
+           539,820      L1-dcache-loads                  #  537.646 M/sec                     
+           149,139      L1-dcache-load-misses            #   27.63% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001156377 seconds time elapsed
+
+Test starst: 16 2 9
+
+ Performance counter stats for process id '811079':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.968 K/sec                     
+         3,980,011      cycles                           #    3.916 GHz                         (49.06%)
+         1,885,917      instructions                     #    0.47  insn per cycle            
+           283,254      branches                         #  278.732 M/sec                     
+            73,199      branch-misses                    #   25.84% of all branches           
+           541,792      L1-dcache-loads                  #  533.143 M/sec                     
+           149,268      L1-dcache-load-misses            #   27.55% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001151340 seconds time elapsed
+
+Test starst: 16 2 10
+
+ Performance counter stats for process id '811095':
+
+              1.02 msec task-clock                       #    0.001 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.959 K/sec                     
+         4,019,247      cycles                           #    3.936 GHz                         (66.03%)
+         1,882,128      instructions                     #    0.47  insn per cycle            
+           282,567      branches                         #  276.710 M/sec                     
+            73,087      branch-misses                    #   25.87% of all branches           
+           540,968      L1-dcache-loads                  #  529.754 M/sec                     
+           149,173      L1-dcache-load-misses            #   27.58% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001148945 seconds time elapsed
+
+Test starst: 17 2 1
+
+ Performance counter stats for process id '811114':
+
+              2.00 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  999.283 /sec                      
+         7,869,552      cycles                           #    3.932 GHz                         (32.07%)
+         3,701,555      instructions                     #    0.47  insn per cycle              (81.94%)
+           559,915      branches                         #  279.757 M/sec                     
+           145,663      branch-misses                    #   26.02% of all branches           
+         1,074,890      L1-dcache-loads                  #  537.059 M/sec                     
+           297,346      L1-dcache-load-misses            #   27.66% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001150034 seconds time elapsed
+
+Test starst: 17 2 2
+
+ Performance counter stats for process id '811129':
+
+              1.96 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.020 K/sec                     
+         7,702,574      cycles                           #    3.927 GHz                         (28.98%)
+         3,609,711      instructions                     #    0.47  insn per cycle              (80.00%)
+           558,586      branches                         #  284.771 M/sec                     
+           145,070      branch-misses                    #   25.97% of all branches           
+         1,073,108      L1-dcache-loads                  #  547.078 M/sec                     
+           297,222      L1-dcache-load-misses            #   27.70% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001150291 seconds time elapsed
+
+Test starst: 17 2 3
+
+ Performance counter stats for process id '811147':
+
+              1.98 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.009 K/sec                     
+         7,771,605      cycles                           #    3.921 GHz                         (25.17%)
+         3,551,052      instructions                     #    0.46  insn per cycle              (75.59%)
+           558,474      branches                         #  281.757 M/sec                     
+           145,216      branch-misses                    #   26.00% of all branches           
+         1,072,885      L1-dcache-loads                  #  541.284 M/sec                     
+           297,198      L1-dcache-load-misses            #   27.70% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001149659 seconds time elapsed
+
+Test starst: 17 2 4
+
+ Performance counter stats for process id '811163':
+
+              1.96 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.020 K/sec                     
+         7,509,493      cycles                           #    3.829 GHz                         (11.17%)
+         3,377,097      instructions                     #    0.45  insn per cycle              (61.91%)
+           558,538      branches                         #  284.805 M/sec                     
+           145,259      branch-misses                    #   26.01% of all branches           
+         1,072,973      L1-dcache-loads                  #  547.121 M/sec                     
+           297,189      L1-dcache-load-misses            #   27.70% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001150894 seconds time elapsed
+
+Test starst: 17 2 5
+
+ Performance counter stats for process id '811177':
+
+              1.97 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.013 K/sec                     
+         7,715,788      cycles                           #    3.907 GHz                         (23.29%)
+         3,534,410      instructions                     #    0.46  insn per cycle              (73.87%)
+           558,913      branches                         #  283.022 M/sec                     
+           145,374      branch-misses                    #   26.01% of all branches           
+         1,073,543      L1-dcache-loads                  #  543.621 M/sec                     
+           297,286      L1-dcache-load-misses            #   27.69% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001156078 seconds time elapsed
+
+Test starst: 17 2 6
+
+ Performance counter stats for process id '811192':
+
+              2.01 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  995.351 /sec                      
+         7,911,200      cycles                           #    3.937 GHz                         (35.18%)
+         3,764,289      instructions                     #    0.48  insn per cycle              (84.85%)
+           560,511      branches                         #  278.953 M/sec                     
+           145,742      branch-misses                    #   26.00% of all branches           
+         1,075,696      L1-dcache-loads                  #  535.348 M/sec                     
+           297,440      L1-dcache-load-misses            #   27.65% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001150682 seconds time elapsed
+
+Test starst: 17 2 7
+
+ Performance counter stats for process id '811210':
+
+              1.97 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.018 K/sec                     
+         7,751,226      cycles                           #    3.944 GHz                         (39.24%)
+         3,714,054      instructions                     #    0.48  insn per cycle              (90.02%)
+           558,990      branches                         #  284.395 M/sec                     
+           145,655      branch-misses                    #   26.06% of all branches           
+         1,073,755      L1-dcache-loads                  #  546.290 M/sec                     
+           297,292      L1-dcache-load-misses            #   27.69% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001154670 seconds time elapsed
+
+Test starst: 17 2 8
+
+ Performance counter stats for process id '811226':
+
+              2.00 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  998.129 /sec                      
+         7,848,468      cycles                           #    3.917 GHz                         (27.03%)
+         3,661,073      instructions                     #    0.47  insn per cycle              (76.93%)
+           558,561      branches                         #  278.758 M/sec                     
+           145,332      branch-misses                    #   26.02% of all branches           
+         1,072,953      L1-dcache-loads                  #  535.473 M/sec                     
+           297,172      L1-dcache-load-misses            #   27.70% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001156012 seconds time elapsed
+
+Test starst: 17 2 9
+
+ Performance counter stats for process id '811242':
+
+              1.96 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.019 K/sec                     
+         7,553,899      cycles                           #    3.849 GHz                         (13.72%)
+         3,432,199      instructions                     #    0.45  insn per cycle              (64.63%)
+           558,480      branches                         #  284.549 M/sec                     
+           144,829      branch-misses                    #   25.93% of all branches           
+         1,072,846      L1-dcache-loads                  #  546.622 M/sec                     
+           297,200      L1-dcache-load-misses            #   27.70% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001162036 seconds time elapsed
+
+Test starst: 17 2 10
+
+ Performance counter stats for process id '811258':
+
+              1.95 msec task-clock                       #    0.002 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.024 K/sec                     
+         7,707,169      cycles                           #    3.946 GHz                         (43.38%)
+         3,735,788      instructions                     #    0.48  insn per cycle              (94.51%)
+           559,099      branches                         #  286.272 M/sec                     
+           145,244      branch-misses                    #   25.98% of all branches           
+         1,073,816      L1-dcache-loads                  #  549.819 M/sec                     
+           297,286      L1-dcache-load-misses            #   27.69% of all L1-dcache accesses 
+     <not counted>      LLC-loads                                                               (0.00%)
+     <not counted>      LLC-load-misses                                                         (0.00%)
+
+       1.001152198 seconds time elapsed
+
+Test starst: 18 2 1
+
+ Performance counter stats for process id '811273':
+
+              3.96 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  504.986 /sec                      
+        15,573,575      cycles                           #    3.932 GHz                         (24.28%)
+         6,187,889      instructions                     #    0.40  insn per cycle              (49.51%)
+         1,017,794      branches                         #  256.986 M/sec                       (64.32%)
+           286,054      branch-misses                    #   28.11% of all branches             (89.57%)
+         2,138,813      L1-dcache-loads                  #  540.036 M/sec                     
+           593,694      L1-dcache-load-misses            #   27.76% of all L1-dcache accesses 
+           621,007      LLC-loads                        #  156.800 M/sec                       (35.68%)
+             3,538      LLC-load-misses                  #    0.57% of all LL-cache accesses    (10.43%)
+
+       1.001161310 seconds time elapsed
+
+Test starst: 18 2 2
+
+ Performance counter stats for process id '811288':
+
+              3.90 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  512.906 /sec                      
+        15,318,284      cycles                           #    3.928 GHz                         (23.09%)
+         6,389,714      instructions                     #    0.42  insn per cycle              (48.73%)
+           971,168      branches                         #  249.059 M/sec                       (54.76%)
+           280,221      branch-misses                    #   28.85% of all branches             (80.39%)
+         2,139,033      L1-dcache-loads                  #  548.562 M/sec                     
+           593,677      L1-dcache-load-misses            #   27.75% of all L1-dcache accesses 
+           622,537      LLC-loads                        #  159.652 M/sec                       (45.24%)
+             1,657      LLC-load-misses                  #    0.27% of all LL-cache accesses    (19.61%)
+
+       1.001157807 seconds time elapsed
+
+Test starst: 18 2 3
+
+ Performance counter stats for process id '811307':
+
+              3.99 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  500.632 /sec                      
+        15,707,736      cycles                           #    3.932 GHz                         (24.95%)
+         6,285,747      instructions                     #    0.40  insn per cycle              (49.96%)
+         1,023,685      branches                         #  256.245 M/sec                       (64.57%)
+           286,531      branch-misses                    #   27.99% of all branches             (89.60%)
+         2,139,326      L1-dcache-loads                  #  535.507 M/sec                     
+           593,634      L1-dcache-load-misses            #   27.75% of all L1-dcache accesses 
+           616,276      LLC-loads                        #  154.264 M/sec                       (35.43%)
+             6,068      LLC-load-misses                  #    0.98% of all LL-cache accesses    (10.40%)
+
+       1.001157241 seconds time elapsed
+
+Test starst: 18 2 4
+
+ Performance counter stats for process id '811322':
+
+              3.94 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  507.548 /sec                      
+        15,492,753      cycles                           #    3.932 GHz                         (23.89%)
+         6,180,871      instructions                     #    0.40  insn per cycle              (49.26%)
+         1,009,980      branches                         #  256.306 M/sec                       (61.97%)
+           284,487      branch-misses                    #   28.17% of all branches             (87.35%)
+         2,139,086      L1-dcache-loads                  #  542.844 M/sec                     
+           593,700      L1-dcache-load-misses            #   27.75% of all L1-dcache accesses 
+           619,033      LLC-loads                        #  157.094 M/sec                       (38.03%)
+             4,901      LLC-load-misses                  #    0.79% of all LL-cache accesses    (12.65%)
+
+       1.001156487 seconds time elapsed
+
+Test starst: 18 2 5
+
+ Performance counter stats for process id '811338':
+
+              4.02 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  497.011 /sec                      
+        15,810,804      cycles                           #    3.929 GHz                         (25.43%)
+         6,431,751      instructions                     #    0.41  insn per cycle              (50.27%)
+         1,016,613      branches                         #  252.634 M/sec                       (59.29%)
+           281,971      branch-misses                    #   27.74% of all branches             (84.18%)
+         2,138,709      L1-dcache-loads                  #  531.481 M/sec                     
+           593,679      L1-dcache-load-misses            #   27.76% of all L1-dcache accesses 
+           605,947      LLC-loads                        #  150.581 M/sec                       (40.71%)
+             5,005      LLC-load-misses                  #    0.83% of all LL-cache accesses    (15.82%)
+
+       1.001161000 seconds time elapsed
+
+Test starst: 18 2 6
+
+ Performance counter stats for process id '811355':
+
+              3.92 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  510.477 /sec                      
+        15,391,035      cycles                           #    3.928 GHz                         (23.58%)
+         6,197,738      instructions                     #    0.40  insn per cycle              (49.07%)
+         1,001,141      branches                         #  255.530 M/sec                       (60.43%)
+           284,098      branch-misses                    #   28.38% of all branches             (85.95%)
+         2,139,108      L1-dcache-loads                  #  545.982 M/sec                     
+           593,622      L1-dcache-load-misses            #   27.75% of all L1-dcache accesses 
+           620,601      LLC-loads                        #  158.401 M/sec                       (39.57%)
+             2,277      LLC-load-misses                  #    0.37% of all LL-cache accesses    (14.05%)
+
+       1.000835560 seconds time elapsed
+
+Test starst: 18 2 7
+
+ Performance counter stats for process id '811369':
+
+              3.89 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  514.442 /sec                      
+        15,257,180      cycles                           #    3.924 GHz                         (22.86%)
+         6,376,074      instructions                     #    0.42  insn per cycle              (48.54%)
+           984,757      branches                         #  253.300 M/sec                       (54.62%)
+           279,908      branch-misses                    #   28.42% of all branches             (80.34%)
+         2,138,550      L1-dcache-loads                  #  550.079 M/sec                     
+           593,634      L1-dcache-load-misses            #   27.76% of all L1-dcache accesses 
+           613,008      LLC-loads                        #  157.678 M/sec                       (45.38%)
+             1,633      LLC-load-misses                  #    0.27% of all LL-cache accesses    (19.66%)
+
+       1.001160492 seconds time elapsed
+
+Test starst: 18 2 8
+
+ Performance counter stats for process id '811384':
+
+              6.71 msec task-clock                       #    0.007 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  298.243 /sec                      
+        23,914,054      cycles                           #    3.566 GHz                         (54.98%)
+         7,036,896      instructions                     #    0.29  insn per cycle              (70.11%)
+         1,129,286      branches                         #  168.401 M/sec                       (69.86%)
+           302,727      branch-misses                    #   26.81% of all branches             (70.34%)
+         2,392,801      L1-dcache-loads                  #  356.818 M/sec                       (70.41%)
+           715,608      L1-dcache-load-misses            #   29.91% of all L1-dcache accesses   (83.58%)
+           460,622      LLC-loads                        #   68.689 M/sec                       (59.73%)
+            93,987      LLC-load-misses                  #   20.40% of all LL-cache accesses    (46.08%)
+
+       1.001083967 seconds time elapsed
+
+Test starst: 18 2 9
+
+ Performance counter stats for process id '811400':
+
+              5.28 msec task-clock                       #    0.005 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  379.066 /sec                      
+        19,223,051      cycles                           #    3.643 GHz                         (43.11%)
+         7,700,225      instructions                     #    0.40  insn per cycle              (62.23%)
+         1,106,385      branches                         #  209.696 M/sec                       (62.07%)
+           259,416      branch-misses                    #   23.45% of all branches             (62.10%)
+         2,034,804      L1-dcache-loads                  #  385.662 M/sec                       (80.43%)
+           597,820      L1-dcache-load-misses            #   29.38% of all L1-dcache accesses   (99.38%)
+           582,543      LLC-loads                        #  110.411 M/sec                       (57.50%)
+            47,182      LLC-load-misses                  #    8.10% of all LL-cache accesses    (38.51%)
+
+       1.001052460 seconds time elapsed
+
+Test starst: 18 2 10
+
+ Performance counter stats for process id '811417':
+
+              3.92 msec task-clock                       #    0.004 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  509.814 /sec                      
+        15,394,820      cycles                           #    3.924 GHz                         (23.57%)
+         6,264,588      instructions                     #    0.41  insn per cycle              (49.02%)
+         1,010,701      branches                         #  257.635 M/sec                       (60.95%)
+           283,962      branch-misses                    #   28.10% of all branches             (86.43%)
+         2,138,802      L1-dcache-loads                  #  545.196 M/sec                     
+           593,698      L1-dcache-load-misses            #   27.76% of all L1-dcache accesses 
+           615,121      LLC-loads                        #  156.799 M/sec                       (39.05%)
+             3,655      LLC-load-misses                  #    0.59% of all LL-cache accesses    (13.57%)
+
+       1.001168464 seconds time elapsed
+
+Test starst: 19 2 1
+
+ Performance counter stats for process id '811433':
+
+             12.43 msec task-clock                       #    0.012 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  160.884 /sec                      
+        47,783,463      cycles                           #    3.844 GHz                         (51.74%)
+        14,827,540      instructions                     #    0.31  insn per cycle              (67.94%)
+         2,188,373      branches                         #  176.037 M/sec                       (68.23%)
+           568,632      branch-misses                    #   25.98% of all branches             (76.28%)
+         4,227,005      L1-dcache-loads                  #  340.029 M/sec                       (83.91%)
+         2,357,695      L1-dcache-load-misses            #   55.78% of all L1-dcache accesses   (83.91%)
+         1,139,825      LLC-loads                        #   91.690 M/sec                       (47.86%)
+           234,721      LLC-load-misses                  #   20.59% of all LL-cache accesses    (39.81%)
+
+       1.001157863 seconds time elapsed
+
+Test starst: 19 2 2
+
+ Performance counter stats for process id '811450':
+
+             12.26 msec task-clock                       #    0.012 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  163.133 /sec                      
+        44,609,548      cycles                           #    3.639 GHz                         (51.14%)
+        14,211,400      instructions                     #    0.32  insn per cycle              (67.37%)
+         2,130,857      branches                         #  173.806 M/sec                       (69.91%)
+           587,055      branch-misses                    #   27.55% of all branches             (78.19%)
+         4,488,624      L1-dcache-loads                  #  366.121 M/sec                       (83.79%)
+         2,071,468      L1-dcache-load-misses            #   46.15% of all L1-dcache accesses   (83.69%)
+         1,044,313      LLC-loads                        #   85.181 M/sec                       (46.29%)
+           264,534      LLC-load-misses                  #   25.33% of all LL-cache accesses    (38.12%)
+
+       1.001178901 seconds time elapsed
+
+Test starst: 19 2 3
+
+ Performance counter stats for process id '811463':
+
+             11.20 msec task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  178.620 /sec                      
+        44,351,751      cycles                           #    3.961 GHz                         (50.80%)
+        14,897,436      instructions                     #    0.34  insn per cycle              (68.72%)
+         2,230,252      branches                         #  199.184 M/sec                       (77.60%)
+           569,985      branch-misses                    #   25.56% of all branches             (82.14%)
+         4,233,985      L1-dcache-loads                  #  378.137 M/sec                       (82.08%)
+         1,646,386      L1-dcache-load-misses            #   38.89% of all L1-dcache accesses   (82.11%)
+         1,095,925      LLC-loads                        #   97.877 M/sec                       (40.32%)
+           166,423      LLC-load-misses                  #   15.19% of all LL-cache accesses    (35.75%)
+
+       1.001166241 seconds time elapsed
+
+Test starst: 19 2 4
+
+ Performance counter stats for process id '811481':
+
+             18.49 msec task-clock                       #    0.018 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  108.150 /sec                      
+        64,871,102      cycles                           #    3.508 GHz                         (57.41%)
+        14,952,781      instructions                     #    0.23  insn per cycle              (73.61%)
+         2,232,517      branches                         #  120.723 M/sec                       (78.34%)
+           569,912      branch-misses                    #   25.53% of all branches             (78.39%)
+         4,297,867      L1-dcache-loads                  #  232.406 M/sec                       (78.39%)
+         2,384,030      L1-dcache-load-misses            #   55.47% of all L1-dcache accesses   (78.32%)
+         1,083,570      LLC-loads                        #   58.594 M/sec                       (43.28%)
+           622,781      LLC-load-misses                  #   57.47% of all LL-cache accesses    (43.29%)
+
+       1.001099579 seconds time elapsed
+
+Test starst: 19 2 5
+
+ Performance counter stats for process id '811495':
+
+             11.34 msec task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  176.394 /sec                      
+        44,285,998      cycles                           #    3.906 GHz                         (47.08%)
+        14,770,198      instructions                     #    0.33  insn per cycle              (64.72%)
+         2,216,236      branches                         #  195.465 M/sec                       (72.40%)
+           574,379      branch-misses                    #   25.92% of all branches             (81.21%)
+         4,241,491      L1-dcache-loads                  #  374.087 M/sec                       (82.36%)
+         1,646,565      L1-dcache-load-misses            #   38.82% of all L1-dcache accesses   (82.36%)
+         1,089,703      LLC-loads                        #   96.108 M/sec                       (45.25%)
+           168,290      LLC-load-misses                  #   15.44% of all LL-cache accesses    (36.43%)
+
+       1.001054438 seconds time elapsed
+
+Test starst: 19 2 6
+
+ Performance counter stats for process id '811511':
+
+             11.27 msec task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  177.528 /sec                      
+        44,612,653      cycles                           #    3.960 GHz                         (47.87%)
+        14,939,506      instructions                     #    0.33  insn per cycle              (65.61%)
+         2,221,325      branches                         #  197.173 M/sec                       (74.48%)
+           572,222      branch-misses                    #   25.76% of all branches             (82.24%)
+         4,245,880      L1-dcache-loads                  #  376.881 M/sec                       (82.25%)
+         1,632,350      L1-dcache-load-misses            #   38.45% of all L1-dcache accesses   (82.24%)
+         1,083,741      LLC-loads                        #   96.197 M/sec                       (43.27%)
+           176,676      LLC-load-misses                  #   16.30% of all LL-cache accesses    (35.51%)
+
+       1.001160062 seconds time elapsed
+
+Test starst: 19 2 7
+
+ Performance counter stats for process id '811529':
+
+             11.16 msec task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  179.277 /sec                      
+        44,126,957      cycles                           #    3.955 GHz                         (46.23%)
+        14,807,091      instructions                     #    0.34  insn per cycle              (64.15%)
+         2,214,941      branches                         #  198.544 M/sec                       (72.89%)
+           574,407      branch-misses                    #   25.93% of all branches             (81.85%)
+         4,245,566      L1-dcache-loads                  #  380.567 M/sec                       (82.07%)
+         1,633,612      L1-dcache-load-misses            #   38.48% of all L1-dcache accesses   (82.07%)
+         1,096,870      LLC-loads                        #   98.322 M/sec                       (45.04%)
+           171,724      LLC-load-misses                  #   15.66% of all LL-cache accesses    (36.08%)
+
+       1.001169519 seconds time elapsed
+
+Test starst: 19 2 8
+
+ Performance counter stats for process id '811547':
+
+             11.26 msec task-clock                       #    0.011 CPUs utilized             
+                 1      context-switches                 #   88.848 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  177.696 /sec                      
+        44,226,755      cycles                           #    3.929 GHz                         (46.70%)
+        14,718,377      instructions                     #    0.33  insn per cycle              (64.46%)
+         2,206,694      branches                         #  196.060 M/sec                       (72.22%)
+           572,962      branch-misses                    #   25.96% of all branches             (81.11%)
+         4,256,998      L1-dcache-loads                  #  378.225 M/sec                       (82.23%)
+         1,647,859      L1-dcache-load-misses            #   38.71% of all L1-dcache accesses   (82.69%)
+         1,093,638      LLC-loads                        #   97.167 M/sec                       (45.55%)
+           168,873      LLC-load-misses                  #   15.44% of all LL-cache accesses    (36.20%)
+
+       1.001163855 seconds time elapsed
+
+Test starst: 19 2 9
+
+ Performance counter stats for process id '811562':
+
+             11.24 msec task-clock                       #    0.011 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  177.939 /sec                      
+        44,533,361      cycles                           #    3.962 GHz                         (49.69%)
+        14,837,607      instructions                     #    0.33  insn per cycle              (67.47%)
+         2,212,844      branches                         #  196.875 M/sec                       (76.41%)
+           571,505      branch-misses                    #   25.83% of all branches             (82.20%)
+         4,249,222      L1-dcache-loads                  #  378.050 M/sec                       (82.20%)
+         1,651,972      L1-dcache-load-misses            #   38.88% of all L1-dcache accesses   (82.20%)
+         1,093,393      LLC-loads                        #   97.278 M/sec                       (41.39%)
+           172,357      LLC-load-misses                  #   15.76% of all LL-cache accesses    (35.59%)
+
+       1.001165212 seconds time elapsed
+
+Test starst: 19 2 10
+
+ Performance counter stats for process id '811579':
+
+             11.67 msec task-clock                       #    0.012 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #  171.323 /sec                      
+        45,702,634      cycles                           #    3.915 GHz                         (48.71%)
+        14,676,241      instructions                     #    0.32  insn per cycle              (65.73%)
+         2,190,868      branches                         #  187.674 M/sec                       (72.21%)
+           577,673      branch-misses                    #   26.37% of all branches             (80.76%)
+         4,312,556      L1-dcache-loads                  #  369.421 M/sec                       (82.86%)
+         2,024,979      L1-dcache-load-misses            #   46.96% of all L1-dcache accesses   (82.88%)
+         1,091,030      LLC-loads                        #   93.460 M/sec                       (44.93%)
+           222,039      LLC-load-misses                  #   20.35% of all LL-cache accesses    (36.36%)
+
+       1.001160054 seconds time elapsed
+
+Test starst: 20 2 1
+
+ Performance counter stats for process id '811596':
+
+             27.59 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   72.487 /sec                      
+       106,758,728      cycles                           #    3.869 GHz                         (56.50%)
+        29,409,217      instructions                     #    0.28  insn per cycle              (71.00%)
+         4,425,607      branches                         #  160.400 M/sec                       (74.40%)
+         1,146,942      branch-misses                    #   25.92% of all branches             (78.05%)
+         8,516,245      L1-dcache-loads                  #  308.659 M/sec                       (78.27%)
+         3,957,918      L1-dcache-load-misses            #   46.47% of all L1-dcache accesses   (78.25%)
+         2,225,430      LLC-loads                        #   80.657 M/sec                       (47.33%)
+         1,794,799      LLC-load-misses                  #   80.65% of all LL-cache accesses    (43.70%)
+
+       1.001159400 seconds time elapsed
+
+Test starst: 20 2 2
+
+ Performance counter stats for process id '811611':
+
+             37.22 msec task-clock                       #    0.019 CPUs utilized             
+                 3      context-switches                 #   80.604 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   53.736 /sec                      
+       137,322,408      cycles                           #    3.690 GHz                         (59.96%)
+        30,266,425      instructions                     #    0.22  insn per cycle              (73.39%)
+         4,433,646      branches                         #  119.123 M/sec                       (73.37%)
+         1,129,844      branch-misses                    #   25.48% of all branches             (74.22%)
+         8,495,832      L1-dcache-loads                  #  228.265 M/sec                       (76.96%)
+         4,961,665      L1-dcache-load-misses            #   58.40% of all L1-dcache accesses   (78.57%)
+         2,483,309      LLC-loads                        #   66.721 M/sec                       (49.67%)
+         2,184,907      LLC-load-misses                  #   87.98% of all LL-cache accesses    (47.22%)
+
+       2.001907701 seconds time elapsed
+
+Test starst: 20 2 3
+
+ Performance counter stats for process id '811628':
+
+             27.22 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   73.463 /sec                      
+       107,890,630      cycles                           #    3.963 GHz                         (56.97%)
+        29,818,017      instructions                     #    0.28  insn per cycle              (71.64%)
+         4,437,558      branches                         #  162.998 M/sec                       (75.35%)
+         1,148,683      branch-misses                    #   25.89% of all branches             (77.95%)
+         8,518,593      L1-dcache-loads                  #  312.900 M/sec                       (77.96%)
+         3,934,514      L1-dcache-load-misses            #   46.19% of all L1-dcache accesses   (77.91%)
+         2,209,171      LLC-loads                        #   81.146 M/sec                       (46.69%)
+         1,816,895      LLC-load-misses                  #   82.24% of all LL-cache accesses    (44.13%)
+
+       2.002254195 seconds time elapsed
+
+Test starst: 20 2 4
+
+ Performance counter stats for process id '811645':
+
+             27.39 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   73.013 /sec                      
+       108,372,515      cycles                           #    3.956 GHz                         (56.20%)
+        29,748,854      instructions                     #    0.27  insn per cycle              (70.83%)
+         4,462,717      branches                         #  162.918 M/sec                       (73.24%)
+         1,151,694      branch-misses                    #   25.81% of all branches             (76.84%)
+         8,541,490      L1-dcache-loads                  #  311.819 M/sec                       (78.08%)
+         3,937,787      L1-dcache-load-misses            #   46.10% of all L1-dcache accesses   (78.10%)
+         2,287,176      LLC-loads                        #   83.496 M/sec                       (48.68%)
+         1,806,005      LLC-load-misses                  #   78.96% of all LL-cache accesses    (45.06%)
+
+       2.002305623 seconds time elapsed
+
+Test starst: 20 2 5
+
+ Performance counter stats for process id '811659':
+
+             27.08 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   73.847 /sec                      
+       107,055,674      cycles                           #    3.953 GHz                         (57.76%)
+        29,598,983      instructions                     #    0.28  insn per cycle              (72.53%)
+         4,448,231      branches                         #  164.244 M/sec                       (76.22%)
+         1,150,554      branch-misses                    #   25.87% of all branches             (77.86%)
+         8,538,929      L1-dcache-loads                  #  315.287 M/sec                       (77.86%)
+         3,942,371      L1-dcache-load-misses            #   46.17% of all L1-dcache accesses   (77.84%)
+         2,189,885      LLC-loads                        #   80.858 M/sec                       (45.92%)
+         1,805,092      LLC-load-misses                  #   82.43% of all LL-cache accesses    (44.30%)
+
+       2.002254271 seconds time elapsed
+
+Test starst: 20 2 6
+
+ Performance counter stats for process id '811672':
+
+             28.90 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   69.212 /sec                      
+       114,213,849      cycles                           #    3.952 GHz                         (58.47%)
+        29,856,722      instructions                     #    0.26  insn per cycle              (72.33%)
+         4,469,768      branches                         #  154.681 M/sec                       (72.32%)
+         1,152,508      branch-misses                    #   25.78% of all branches             (74.82%)
+         8,561,070      L1-dcache-loads                  #  296.265 M/sec                       (78.29%)
+         4,813,999      L1-dcache-load-misses            #   56.23% of all L1-dcache accesses   (79.24%)
+         2,420,810      LLC-loads                        #   83.775 M/sec                       (49.39%)
+         1,994,748      LLC-load-misses                  #   82.40% of all LL-cache accesses    (45.94%)
+
+       2.002273842 seconds time elapsed
+
+Test starst: 20 2 7
+
+ Performance counter stats for process id '811690':
+
+             27.14 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   73.680 /sec                      
+       107,613,218      cycles                           #    3.964 GHz                         (56.91%)
+        29,697,320      instructions                     #    0.28  insn per cycle              (71.62%)
+         4,434,404      branches                         #  163.363 M/sec                       (75.30%)
+         1,150,508      branch-misses                    #   25.95% of all branches             (77.89%)
+         8,543,768      L1-dcache-loads                  #  314.752 M/sec                       (77.90%)
+         3,938,801      L1-dcache-load-misses            #   46.10% of all L1-dcache accesses   (77.86%)
+         2,224,962      LLC-loads                        #   81.967 M/sec                       (46.81%)
+         1,799,320      LLC-load-misses                  #   80.87% of all LL-cache accesses    (44.25%)
+
+       2.002255118 seconds time elapsed
+
+Test starst: 20 2 8
+
+ Performance counter stats for process id '811707':
+
+             27.14 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   73.687 /sec                      
+       107,285,977      cycles                           #    3.953 GHz                         (58.95%)
+        29,699,719      instructions                     #    0.28  insn per cycle              (73.68%)
+         4,448,325      branches                         #  163.893 M/sec                       (77.39%)
+         1,147,852      branch-misses                    #   25.80% of all branches             (77.90%)
+         8,532,049      L1-dcache-loads                  #  314.352 M/sec                       (77.89%)
+         3,944,296      L1-dcache-load-misses            #   46.23% of all L1-dcache accesses   (77.85%)
+         2,180,730      LLC-loads                        #   80.346 M/sec                       (44.72%)
+         1,810,293      LLC-load-misses                  #   83.01% of all LL-cache accesses    (44.25%)
+
+       2.002262773 seconds time elapsed
+
+Test starst: 20 2 9
+
+ Performance counter stats for process id '811722':
+
+             30.44 msec task-clock                       #    0.015 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   65.698 /sec                      
+       116,009,235      cycles                           #    3.811 GHz                         (60.61%)
+        29,902,218      instructions                     #    0.26  insn per cycle              (73.74%)
+         4,430,328      branches                         #  145.531 M/sec                       (73.79%)
+         1,131,152      branch-misses                    #   25.53% of all branches             (73.70%)
+         8,383,529      L1-dcache-loads                  #  275.389 M/sec                       (73.72%)
+         4,553,571      L1-dcache-load-misses            #   54.32% of all L1-dcache accesses   (76.25%)
+         2,351,122      LLC-loads                        #   77.232 M/sec                       (52.49%)
+         2,015,598      LLC-load-misses                  #   85.73% of all LL-cache accesses    (50.05%)
+
+       2.002280311 seconds time elapsed
+
+Test starst: 20 2 10
+
+ Performance counter stats for process id '811735':
+
+             27.49 msec task-clock                       #    0.014 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   72.756 /sec                      
+       107,524,091      cycles                           #    3.912 GHz                         (56.35%)
+        29,766,806      instructions                     #    0.28  insn per cycle              (70.90%)
+         4,446,172      branches                         #  161.743 M/sec                       (73.58%)
+         1,149,609      branch-misses                    #   25.86% of all branches             (77.22%)
+         8,537,956      L1-dcache-loads                  #  310.595 M/sec                       (78.17%)
+         3,942,839      L1-dcache-load-misses            #   46.18% of all L1-dcache accesses   (78.17%)
+         2,167,337      LLC-loads                        #   78.844 M/sec                       (48.24%)
+         1,811,921      LLC-load-misses                  #   83.60% of all LL-cache accesses    (44.61%)
+
+       2.002253615 seconds time elapsed
+
+
+Test starst: 21 1 1
+
+ Performance counter stats for process id '542365':
+
+             55.75 msec task-clock                       #    0.028 CPUs utilized             
+                 1      context-switches                 #   17.937 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   35.875 /sec                      
+       221,037,373      cycles                           #    3.965 GHz                         (49.78%)
+        59,424,215      instructions                     #    0.27  insn per cycle              (62.34%)
+         8,868,378      branches                         #  159.074 M/sec                       (62.34%)
+         2,294,562      branch-misses                    #   25.87% of all branches             (62.31%)
+        17,060,706      L1-dcache-loads                  #  306.022 M/sec                       (62.50%)
+         8,934,088      L1-dcache-load-misses            #   52.37% of all L1-dcache accesses   (62.76%)
+         4,756,875      LLC-loads                        #   85.325 M/sec                       (50.23%)
+         3,901,641      LLC-load-misses                  #   82.02% of all LL-cache accesses    (50.07%)
+
+       2.002233471 seconds time elapsed
+
+Test starst: 21 1 2
+
+ Performance counter stats for process id '542374':
+
+             55.37 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   36.122 /sec                      
+       218,676,198      cycles                           #    3.950 GHz                         (49.43%)
+        59,234,038      instructions                     #    0.27  insn per cycle              (62.09%)
+         8,866,272      branches                         #  160.134 M/sec                       (62.07%)
+         2,296,522      branch-misses                    #   25.90% of all branches             (62.06%)
+        17,136,772      L1-dcache-loads                  #  309.508 M/sec                       (63.03%)
+         8,942,835      L1-dcache-load-misses            #   52.19% of all L1-dcache accesses   (63.21%)
+         4,704,177      LLC-loads                        #   84.962 M/sec                       (50.58%)
+         3,903,730      LLC-load-misses                  #   82.98% of all LL-cache accesses    (49.61%)
+
+       2.002234466 seconds time elapsed
+
+Test starst: 21 1 3
+
+ Performance counter stats for process id '542383':
+
+             60.29 msec task-clock                       #    0.030 CPUs utilized             
+                 1      context-switches                 #   16.587 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   33.173 /sec                      
+       238,710,040      cycles                           #    3.959 GHz                         (48.01%)
+        59,517,958      instructions                     #    0.25  insn per cycle              (61.28%)
+         8,910,214      branches                         #  147.790 M/sec                       (62.95%)
+         2,307,390      branch-misses                    #   25.90% of all branches             (64.58%)
+        17,157,408      L1-dcache-loads                  #  284.584 M/sec                       (65.17%)
+        10,516,391      L1-dcache-load-misses            #   61.29% of all L1-dcache accesses   (63.60%)
+         5,015,341      LLC-loads                        #   83.188 M/sec                       (48.66%)
+         3,905,091      LLC-load-misses                  #   77.86% of all LL-cache accesses    (47.03%)
+
+       2.002262940 seconds time elapsed
+
+Test starst: 21 1 4
+
+ Performance counter stats for process id '542392':
+
+             55.63 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   35.949 /sec                      
+       219,914,887      cycles                           #    3.953 GHz                         (49.67%)
+        59,218,298      instructions                     #    0.27  insn per cycle              (62.25%)
+         8,882,055      branches                         #  159.653 M/sec                       (62.24%)
+         2,303,175      branch-misses                    #   25.93% of all branches             (62.26%)
+        17,108,828      L1-dcache-loads                  #  307.527 M/sec                       (62.25%)
+         8,946,959      L1-dcache-load-misses            #   52.29% of all L1-dcache accesses   (62.92%)
+         4,739,782      LLC-loads                        #   85.196 M/sec                       (50.33%)
+         3,913,916      LLC-load-misses                  #   82.58% of all LL-cache accesses    (50.33%)
+
+       2.002276890 seconds time elapsed
+
+Test starst: 21 1 5
+
+ Performance counter stats for process id '542401':
+
+             55.46 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   36.060 /sec                      
+       219,551,153      cycles                           #    3.958 GHz                         (49.54%)
+        59,378,747      instructions                     #    0.27  insn per cycle              (62.15%)
+         8,890,426      branches                         #  160.293 M/sec                       (62.13%)
+         2,300,804      branch-misses                    #   25.88% of all branches             (62.13%)
+        17,100,389      L1-dcache-loads                  #  308.316 M/sec                       (62.14%)
+         8,939,021      L1-dcache-load-misses            #   52.27% of all L1-dcache accesses   (63.09%)
+         4,676,566      LLC-loads                        #   84.318 M/sec                       (50.49%)
+         3,895,692      LLC-load-misses                  #   83.30% of all LL-cache accesses    (50.48%)
+
+       2.002245195 seconds time elapsed
+
+Test starst: 21 1 6
+
+ Performance counter stats for process id '542410':
+
+             55.43 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   36.084 /sec                      
+       219,844,859      cycles                           #    3.966 GHz                         (49.48%)
+        59,484,617      instructions                     #    0.27  insn per cycle              (62.11%)
+         8,877,784      branches                         #  160.172 M/sec                       (62.11%)
+         2,299,615      branch-misses                    #   25.90% of all branches             (62.11%)
+        17,064,769      L1-dcache-loads                  #  307.881 M/sec                       (62.25%)
+         8,916,377      L1-dcache-load-misses            #   52.25% of all L1-dcache accesses   (63.15%)
+         4,750,567      LLC-loads                        #   85.709 M/sec                       (50.51%)
+         3,910,340      LLC-load-misses                  #   82.31% of all LL-cache accesses    (50.39%)
+
+       2.002236469 seconds time elapsed
+
+Test starst: 21 1 7
+
+ Performance counter stats for process id '542419':
+
+             55.58 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   35.985 /sec                      
+       219,805,462      cycles                           #    3.955 GHz                         (49.62%)
+        59,392,866      instructions                     #    0.27  insn per cycle              (62.21%)
+         8,876,746      branches                         #  159.714 M/sec                       (62.22%)
+         2,296,297      branch-misses                    #   25.87% of all branches             (62.21%)
+        17,056,654      L1-dcache-loads                  #  306.891 M/sec                       (62.22%)
+         8,938,370      L1-dcache-load-misses            #   52.40% of all L1-dcache accesses   (62.97%)
+         4,612,408      LLC-loads                        #   82.989 M/sec                       (50.38%)
+         3,934,936      LLC-load-misses                  #   85.31% of all LL-cache accesses    (50.38%)
+
+       2.002243868 seconds time elapsed
+
+Test starst: 21 1 8
+
+ Performance counter stats for process id '542428':
+
+             55.76 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   35.868 /sec                      
+       220,195,766      cycles                           #    3.949 GHz                         (49.78%)
+        59,398,942      instructions                     #    0.27  insn per cycle              (62.34%)
+         8,866,063      branches                         #  159.004 M/sec                       (62.34%)
+         2,299,093      branch-misses                    #   25.93% of all branches             (62.33%)
+        17,051,437      L1-dcache-loads                  #  305.801 M/sec                       (62.34%)
+         8,929,142      L1-dcache-load-misses            #   52.37% of all L1-dcache accesses   (62.77%)
+         4,701,607      LLC-loads                        #   84.319 M/sec                       (50.22%)
+         3,918,470      LLC-load-misses                  #   83.34% of all LL-cache accesses    (50.22%)
+
+       2.002231660 seconds time elapsed
+
+Test starst: 21 1 9
+
+ Performance counter stats for process id '542437':
+
+             56.02 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   35.698 /sec                      
+       221,397,282      cycles                           #    3.952 GHz                         (50.02%)
+        59,219,231      instructions                     #    0.27  insn per cycle              (62.52%)
+         8,884,100      branches                         #  158.574 M/sec                       (62.51%)
+         2,299,444      branch-misses                    #   25.88% of all branches             (62.52%)
+        17,121,140      L1-dcache-loads                  #  305.599 M/sec                       (62.52%)
+         8,936,668      L1-dcache-load-misses            #   52.20% of all L1-dcache accesses   (62.46%)
+         4,997,566      LLC-loads                        #   89.203 M/sec                       (49.99%)
+         3,901,928      LLC-load-misses                  #   78.08% of all LL-cache accesses    (49.97%)
+
+       2.002243882 seconds time elapsed
+
+Test starst: 21 1 10
+
+ Performance counter stats for process id '542446':
+
+             55.34 msec task-clock                       #    0.028 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   36.141 /sec                      
+       218,946,086      cycles                           #    3.956 GHz                         (49.40%)
+        59,332,176      instructions                     #    0.27  insn per cycle              (62.05%)
+         8,894,135      branches                         #  160.721 M/sec                       (62.05%)
+         2,300,268      branch-misses                    #   25.86% of all branches             (62.06%)
+        17,081,328      L1-dcache-loads                  #  308.667 M/sec                       (62.13%)
+         8,926,964      L1-dcache-load-misses            #   52.26% of all L1-dcache accesses   (63.24%)
+         4,775,970      LLC-loads                        #   86.304 M/sec                       (50.59%)
+         3,911,042      LLC-load-misses                  #   81.89% of all LL-cache accesses    (50.52%)
+
+       2.001849945 seconds time elapsed
+
+Test starst: 22 1 1
+
+ Performance counter stats for process id '542455':
+
+            115.60 msec task-clock                       #    0.058 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   17.301 /sec                      
+       458,319,241      cycles                           #    3.965 GHz                         (48.61%)
+       118,780,227      instructions                     #    0.26  insn per cycle              (61.59%)
+        17,712,564      branches                         #  153.224 M/sec                       (62.45%)
+         4,593,063      branch-misses                    #   25.93% of all branches             (63.31%)
+        34,163,076      L1-dcache-loads                  #  295.531 M/sec                       (63.67%)
+        18,465,085      L1-dcache-load-misses            #   54.05% of all L1-dcache accesses   (63.50%)
+        11,195,460      LLC-loads                        #   96.847 M/sec                       (49.66%)
+         8,103,612      LLC-load-misses                  #   72.38% of all LL-cache accesses    (48.80%)
+
+       2.002233889 seconds time elapsed
+
+Test starst: 22 1 2
+
+ Performance counter stats for process id '542465':
+
+            117.61 msec task-clock                       #    0.059 CPUs utilized             
+                 1      context-switches                 #    8.502 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   17.005 /sec                      
+       466,723,966      cycles                           #    3.968 GHz                         (49.00%)
+       118,945,560      instructions                     #    0.25  insn per cycle              (61.75%)
+        17,777,161      branches                         #  151.147 M/sec                       (61.99%)
+         4,595,000      branch-misses                    #   25.85% of all branches             (62.84%)
+        34,121,214      L1-dcache-loads                  #  290.110 M/sec                       (63.68%)
+        18,748,329      L1-dcache-load-misses            #   54.95% of all L1-dcache accesses   (63.51%)
+        12,199,838      LLC-loads                        #  103.727 M/sec                       (49.91%)
+         8,153,442      LLC-load-misses                  #   66.83% of all LL-cache accesses    (49.07%)
+
+       2.002241765 seconds time elapsed
+
+Test starst: 22 1 3
+
+ Performance counter stats for process id '542475':
+
+            118.59 msec task-clock                       #    0.059 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.865 /sec                      
+       470,742,606      cycles                           #    3.969 GHz                         (49.40%)
+       118,809,127      instructions                     #    0.25  insn per cycle              (62.05%)
+        17,761,814      branches                         #  149.774 M/sec                       (62.06%)
+         4,600,149      branch-misses                    #   25.90% of all branches             (62.05%)
+        34,196,417      L1-dcache-loads                  #  288.357 M/sec                       (62.52%)
+        19,147,681      L1-dcache-load-misses            #   55.99% of all L1-dcache accesses   (63.24%)
+        12,125,364      LLC-loads                        #  102.246 M/sec                       (50.60%)
+         8,100,733      LLC-load-misses                  #   66.81% of all LL-cache accesses    (50.13%)
+
+       2.002234322 seconds time elapsed
+
+Test starst: 22 1 4
+
+ Performance counter stats for process id '542485':
+
+            120.39 msec task-clock                       #    0.060 CPUs utilized             
+                 0      context-switches                 #    0.000 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.613 /sec                      
+       477,899,817      cycles                           #    3.970 GHz                         (50.07%)
+       119,040,502      instructions                     #    0.25  insn per cycle              (62.62%)
+        17,772,078      branches                         #  147.622 M/sec                       (62.63%)
+         4,594,692      branch-misses                    #   25.85% of all branches             (62.63%)
+        34,123,275      L1-dcache-loads                  #  283.442 M/sec                       (62.63%)
+        19,423,784      L1-dcache-load-misses            #   56.92% of all L1-dcache accesses   (62.39%)
+        12,540,263      LLC-loads                        #  104.165 M/sec                       (49.83%)
+         8,149,281      LLC-load-misses                  #   64.98% of all LL-cache accesses    (49.83%)
+
+       2.002241893 seconds time elapsed
+
+Test starst: 22 1 5
+
+ Performance counter stats for process id '542495':
+
+            123.80 msec task-clock                       #    0.062 CPUs utilized             
+                 2      context-switches                 #   16.155 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.155 /sec                      
+       484,899,474      cycles                           #    3.917 GHz                         (49.13%)
+       118,191,910      instructions                     #    0.24  insn per cycle              (62.05%)
+        17,729,181      branches                         #  143.210 M/sec                       (62.86%)
+         4,608,211      branch-misses                    #   25.99% of all branches             (63.66%)
+        34,445,741      L1-dcache-loads                  #  278.241 M/sec                       (63.66%)
+        20,034,499      L1-dcache-load-misses            #   58.16% of all L1-dcache accesses   (62.98%)
+        12,936,355      LLC-loads                        #  104.495 M/sec                       (49.25%)
+         8,173,344      LLC-load-misses                  #   63.18% of all LL-cache accesses    (48.45%)
+
+       2.002246462 seconds time elapsed
+
+Test starst: 22 1 6
+
+ Performance counter stats for process id '542505':
+
+            122.86 msec task-clock                       #    0.061 CPUs utilized             
+                 1      context-switches                 #    8.139 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.279 /sec                      
+       481,440,877      cycles                           #    3.919 GHz                         (49.49%)
+       118,568,996      instructions                     #    0.25  insn per cycle              (62.49%)
+        17,771,771      branches                         #  144.651 M/sec                       (63.30%)
+         4,607,721      branch-misses                    #   25.93% of all branches             (63.37%)
+        34,316,086      L1-dcache-loads                  #  279.311 M/sec                       (63.37%)
+        20,189,089      L1-dcache-load-misses            #   58.83% of all L1-dcache accesses   (62.73%)
+        12,469,547      LLC-loads                        #  101.494 M/sec                       (48.90%)
+         8,101,131      LLC-load-misses                  #   64.97% of all LL-cache accesses    (48.84%)
+
+       2.002260623 seconds time elapsed
+
+Test starst: 22 1 7
+
+ Performance counter stats for process id '542515':
+
+            122.77 msec task-clock                       #    0.061 CPUs utilized             
+                 1      context-switches                 #    8.145 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.290 /sec                      
+       486,330,494      cycles                           #    3.961 GHz                         (49.49%)
+       118,489,418      instructions                     #    0.24  insn per cycle              (62.53%)
+        17,733,398      branches                         #  144.443 M/sec                       (63.34%)
+         4,598,567      branch-misses                    #   25.93% of all branches             (63.36%)
+        34,324,880      L1-dcache-loads                  #  279.584 M/sec                       (63.37%)
+        20,643,270      L1-dcache-load-misses            #   60.14% of all L1-dcache accesses   (62.73%)
+        12,724,022      LLC-loads                        #  103.640 M/sec                       (48.86%)
+         8,068,525      LLC-load-misses                  #   63.41% of all LL-cache accesses    (48.85%)
+
+       2.001618474 seconds time elapsed
+
+Test starst: 22 1 8
+
+ Performance counter stats for process id '542525':
+
+            132.59 msec task-clock                       #    0.066 CPUs utilized             
+                 1      context-switches                 #    7.542 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   15.084 /sec                      
+       523,889,951      cycles                           #    3.951 GHz                         (48.74%)
+       119,535,474      instructions                     #    0.23  insn per cycle              (61.56%)
+        17,889,184      branches                         #  134.918 M/sec                       (62.31%)
+         4,626,419      branch-misses                    #   25.86% of all branches             (63.05%)
+        34,212,070      L1-dcache-loads                  #  258.023 M/sec                       (63.80%)
+        22,651,819      L1-dcache-load-misses            #   66.21% of all L1-dcache accesses   (63.34%)
+        13,575,075      LLC-loads                        #  102.381 M/sec                       (49.76%)
+         8,026,218      LLC-load-misses                  #   59.12% of all LL-cache accesses    (49.00%)
+
+       2.002234112 seconds time elapsed
+
+Test starst: 22 1 9
+
+ Performance counter stats for process id '542535':
+
+            124.97 msec task-clock                       #    0.062 CPUs utilized             
+                 1      context-switches                 #    8.002 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   16.004 /sec                      
+       493,614,127      cycles                           #    3.950 GHz                         (48.79%)
+       118,831,364      instructions                     #    0.24  insn per cycle              (61.60%)
+        17,774,990      branches                         #  142.231 M/sec                       (61.68%)
+         4,588,787      branch-misses                    #   25.82% of all branches             (62.49%)
+        34,162,888      L1-dcache-loads                  #  273.363 M/sec                       (63.28%)
+        21,244,539      L1-dcache-load-misses            #   62.19% of all L1-dcache accesses   (63.92%)
+        12,566,931      LLC-loads                        #  100.557 M/sec                       (50.33%)
+         8,089,865      LLC-load-misses                  #   64.37% of all LL-cache accesses    (49.52%)
+
+       2.002227671 seconds time elapsed
+
+Test starst: 22 1 10
+
+ Performance counter stats for process id '542545':
+
+            129.62 msec task-clock                       #    0.065 CPUs utilized             
+                 2      context-switches                 #   15.430 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #   15.430 /sec                      
+       511,074,909      cycles                           #    3.943 GHz                         (49.72%)
+       118,605,137      instructions                     #    0.23  insn per cycle              (62.84%)
+        17,784,189      branches                         #  137.204 M/sec                       (62.98%)
+         4,609,119      branch-misses                    #   25.92% of all branches             (62.98%)
+        34,359,637      L1-dcache-loads                  #  265.082 M/sec                       (62.97%)
+        22,791,690      L1-dcache-load-misses            #   66.33% of all L1-dcache accesses   (62.62%)
+        13,333,626      LLC-loads                        #  102.868 M/sec                       (49.37%)
+         7,954,181      LLC-load-misses                  #   59.66% of all LL-cache accesses    (49.36%)
+
+       2.002231483 seconds time elapsed
+
+Test starst: 23 1 1
+
+ Performance counter stats for process id '542555':
+
+            263.54 msec task-clock                       #    0.132 CPUs utilized             
+                 2      context-switches                 #    7.589 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.589 /sec                      
+     1,045,514,129      cycles                           #    3.967 GHz                         (49.92%)
+       238,159,356      instructions                     #    0.23  insn per cycle              (62.44%)
+        35,594,756      branches                         #  135.066 M/sec                       (62.43%)
+         9,194,879      branch-misses                    #   25.83% of all branches             (62.44%)
+        68,425,510      L1-dcache-loads                  #  259.644 M/sec                       (62.55%)
+        41,917,420      L1-dcache-load-misses            #   61.26% of all L1-dcache accesses   (62.61%)
+        32,342,451      LLC-loads                        #  122.725 M/sec                       (50.09%)
+        16,660,480      LLC-load-misses                  #   51.51% of all LL-cache accesses    (49.96%)
+
+       2.002255998 seconds time elapsed
+
+Test starst: 23 1 2
+
+ Performance counter stats for process id '542566':
+
+            267.63 msec task-clock                       #    0.134 CPUs utilized             
+                 1      context-switches                 #    3.737 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.473 /sec                      
+     1,059,177,910      cycles                           #    3.958 GHz                         (49.65%)
+       238,415,510      instructions                     #    0.23  insn per cycle              (62.36%)
+        35,511,430      branches                         #  132.690 M/sec                       (62.74%)
+         9,165,007      branch-misses                    #   25.81% of all branches             (63.01%)
+        68,252,000      L1-dcache-loads                  #  255.026 M/sec                       (63.00%)
+        42,730,464      L1-dcache-load-misses            #   62.61% of all L1-dcache accesses   (62.67%)
+        32,774,333      LLC-loads                        #  122.463 M/sec                       (49.59%)
+        16,746,491      LLC-load-misses                  #   51.10% of all LL-cache accesses    (49.33%)
+
+       2.002237195 seconds time elapsed
+
+Test starst: 23 1 3
+
+ Performance counter stats for process id '542577':
+
+            271.64 msec task-clock                       #    0.136 CPUs utilized             
+                 3      context-switches                 #   11.044 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.363 /sec                      
+     1,076,515,042      cycles                           #    3.963 GHz                         (49.94%)
+       237,559,380      instructions                     #    0.22  insn per cycle              (62.45%)
+        35,558,911      branches                         #  130.906 M/sec                       (62.45%)
+         9,198,923      branch-misses                    #   25.87% of all branches             (62.45%)
+        68,526,897      L1-dcache-loads                  #  252.273 M/sec                       (62.57%)
+        45,557,260      L1-dcache-load-misses            #   66.48% of all L1-dcache accesses   (62.58%)
+        32,997,887      LLC-loads                        #  121.477 M/sec                       (50.06%)
+        16,532,130      LLC-load-misses                  #   50.10% of all LL-cache accesses    (49.95%)
+
+       2.002237890 seconds time elapsed
+
+Test starst: 23 1 4
+
+ Performance counter stats for process id '542588':
+
+            274.70 msec task-clock                       #    0.137 CPUs utilized             
+                 1      context-switches                 #    3.640 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.281 /sec                      
+     1,086,706,148      cycles                           #    3.956 GHz                         (49.62%)
+       237,930,982      instructions                     #    0.22  insn per cycle              (62.36%)
+        35,537,472      branches                         #  129.368 M/sec                       (62.73%)
+         9,180,073      branch-misses                    #   25.83% of all branches             (62.87%)
+        68,349,797      L1-dcache-loads                  #  248.816 M/sec                       (62.87%)
+        45,823,311      L1-dcache-load-misses            #   67.04% of all L1-dcache accesses   (62.76%)
+        33,237,200      LLC-loads                        #  120.994 M/sec                       (49.65%)
+        16,597,042      LLC-load-misses                  #   49.94% of all LL-cache accesses    (49.51%)
+
+       2.002232808 seconds time elapsed
+
+Test starst: 23 1 5
+
+ Performance counter stats for process id '542599':
+
+            247.22 msec task-clock                       #    0.123 CPUs utilized             
+                 3      context-switches                 #   12.135 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    8.090 /sec                      
+       978,130,339      cycles                           #    3.956 GHz                         (49.85%)
+       237,269,066      instructions                     #    0.24  insn per cycle              (62.38%)
+        35,530,350      branches                         #  143.719 M/sec                       (62.38%)
+         9,207,172      branch-misses                    #   25.91% of all branches             (62.39%)
+        68,516,530      L1-dcache-loads                  #  277.146 M/sec                       (62.39%)
+        35,981,195      L1-dcache-load-misses            #   52.51% of all L1-dcache accesses   (62.69%)
+        31,287,728      LLC-loads                        #  126.557 M/sec                       (50.15%)
+        16,803,891      LLC-load-misses                  #   53.71% of all LL-cache accesses    (50.15%)
+
+       2.002225783 seconds time elapsed
+
+Test starst: 23 1 6
+
+ Performance counter stats for process id '542610':
+
+            274.09 msec task-clock                       #    0.137 CPUs utilized             
+                 3      context-switches                 #   10.945 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.297 /sec                      
+     1,084,970,746      cycles                           #    3.958 GHz                         (49.93%)
+       237,823,621      instructions                     #    0.22  insn per cycle              (62.70%)
+        35,576,450      branches                         #  129.800 M/sec                       (62.81%)
+         9,201,038      branch-misses                    #   25.86% of all branches             (62.81%)
+        68,535,090      L1-dcache-loads                  #  250.049 M/sec                       (62.79%)
+        46,360,200      L1-dcache-load-misses            #   67.64% of all L1-dcache accesses   (62.47%)
+        33,139,303      LLC-loads                        #  120.908 M/sec                       (49.60%)
+        16,460,471      LLC-load-misses                  #   49.67% of all LL-cache accesses    (49.60%)
+
+       2.002243024 seconds time elapsed
+
+Test starst: 23 1 7
+
+ Performance counter stats for process id '542621':
+
+            272.64 msec task-clock                       #    0.136 CPUs utilized             
+                 2      context-switches                 #    7.336 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.336 /sec                      
+     1,076,276,992      cycles                           #    3.948 GHz                         (50.01%)
+       238,042,903      instructions                     #    0.22  insn per cycle              (62.59%)
+        35,638,460      branches                         #  130.715 M/sec                       (62.59%)
+         9,203,085      branch-misses                    #   25.82% of all branches             (62.60%)
+        68,454,873      L1-dcache-loads                  #  251.079 M/sec                       (62.60%)
+        45,486,338      L1-dcache-load-misses            #   66.45% of all L1-dcache accesses   (62.46%)
+        32,935,178      LLC-loads                        #  120.800 M/sec                       (49.87%)
+        16,563,247      LLC-load-misses                  #   50.29% of all LL-cache accesses    (49.87%)
+
+       2.001579642 seconds time elapsed
+
+Test starst: 23 1 8
+
+ Performance counter stats for process id '542632':
+
+            273.25 msec task-clock                       #    0.136 CPUs utilized             
+                 2      context-switches                 #    7.319 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.319 /sec                      
+     1,082,038,468      cycles                           #    3.960 GHz                         (50.01%)
+       237,483,408      instructions                     #    0.22  insn per cycle              (62.68%)
+        35,568,245      branches                         #  130.168 M/sec                       (62.68%)
+         9,202,379      branch-misses                    #   25.87% of all branches             (62.68%)
+        68,545,704      L1-dcache-loads                  #  250.855 M/sec                       (62.67%)
+        46,006,695      L1-dcache-load-misses            #   67.12% of all L1-dcache accesses   (62.43%)
+        33,215,441      LLC-loads                        #  121.558 M/sec                       (49.76%)
+        16,473,747      LLC-load-misses                  #   49.60% of all LL-cache accesses    (49.76%)
+
+       2.002220205 seconds time elapsed
+
+Test starst: 23 1 9
+
+ Performance counter stats for process id '542643':
+
+            274.52 msec task-clock                       #    0.137 CPUs utilized             
+                 2      context-switches                 #    7.286 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.286 /sec                      
+     1,083,599,073      cycles                           #    3.947 GHz                         (49.54%)
+       237,577,274      instructions                     #    0.22  insn per cycle              (62.29%)
+        35,652,119      branches                         #  129.873 M/sec                       (62.66%)
+         9,224,768      branch-misses                    #   25.87% of all branches             (62.86%)
+        68,675,191      L1-dcache-loads                  #  250.169 M/sec                       (62.87%)
+        45,900,280      L1-dcache-load-misses            #   66.84% of all L1-dcache accesses   (62.84%)
+        32,904,087      LLC-loads                        #  119.862 M/sec                       (49.72%)
+        16,485,236      LLC-load-misses                  #   50.10% of all LL-cache accesses    (49.51%)
+
+       2.001720686 seconds time elapsed
+
+Test starst: 23 1 10
+
+ Performance counter stats for process id '542654':
+
+            272.32 msec task-clock                       #    0.136 CPUs utilized             
+                 1      context-switches                 #    3.672 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    7.344 /sec                      
+     1,078,695,877      cycles                           #    3.961 GHz                         (50.07%)
+       237,500,435      instructions                     #    0.22  insn per cycle              (62.55%)
+        35,530,552      branches                         #  130.472 M/sec                       (62.55%)
+         9,186,100      branch-misses                    #   25.85% of all branches             (62.54%)
+        68,529,540      L1-dcache-loads                  #  251.648 M/sec                       (62.55%)
+        46,220,834      L1-dcache-load-misses            #   67.45% of all L1-dcache accesses   (62.42%)
+        33,105,750      LLC-loads                        #  121.568 M/sec                       (49.94%)
+        16,487,313      LLC-load-misses                  #   49.80% of all LL-cache accesses    (49.94%)
+
+       2.002224478 seconds time elapsed
+
+Test starst: 24 1 1
+
+ Performance counter stats for process id '542665':
+
+            551.49 msec task-clock                       #    0.275 CPUs utilized             
+                 5      context-switches                 #    9.066 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.627 /sec                      
+     2,173,307,705      cycles                           #    3.941 GHz                         (49.95%)
+       475,236,190      instructions                     #    0.22  insn per cycle              (62.46%)
+        71,198,623      branches                         #  129.102 M/sec                       (62.47%)
+        18,417,830      branch-misses                    #   25.87% of all branches             (62.48%)
+       137,267,655      L1-dcache-loads                  #  248.903 M/sec                       (62.50%)
+        90,475,275      L1-dcache-load-misses            #   65.91% of all L1-dcache accesses   (62.55%)
+        68,089,884      LLC-loads                        #  123.465 M/sec                       (50.03%)
+        33,842,833      LLC-load-misses                  #   49.70% of all LL-cache accesses    (50.01%)
+
+       2.002227713 seconds time elapsed
+
+Test starst: 24 1 2
+
+ Performance counter stats for process id '542679':
+
+            505.18 msec task-clock                       #    0.252 CPUs utilized             
+                 4      context-switches                 #    7.918 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.959 /sec                      
+     1,997,515,422      cycles                           #    3.954 GHz                         (49.98%)
+       475,107,423      instructions                     #    0.24  insn per cycle              (62.59%)
+        71,108,662      branches                         #  140.760 M/sec                       (62.60%)
+        18,408,735      branch-misses                    #   25.89% of all branches             (62.60%)
+       136,952,365      L1-dcache-loads                  #  271.099 M/sec                       (62.60%)
+        71,899,791      L1-dcache-load-misses            #   52.50% of all L1-dcache accesses   (62.48%)
+        67,182,444      LLC-loads                        #  132.988 M/sec                       (49.87%)
+        34,290,571      LLC-load-misses                  #   51.04% of all LL-cache accesses    (49.87%)
+
+       2.002243253 seconds time elapsed
+
+Test starst: 24 1 3
+
+ Performance counter stats for process id '542693':
+
+            507.84 msec task-clock                       #    0.254 CPUs utilized             
+                 3      context-switches                 #    5.907 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.938 /sec                      
+     2,009,402,128      cycles                           #    3.957 GHz                         (49.69%)
+       475,611,229      instructions                     #    0.24  insn per cycle              (62.28%)
+        71,099,347      branches                         #  140.003 M/sec                       (62.47%)
+        18,393,829      branch-misses                    #   25.87% of all branches             (62.67%)
+       136,648,462      L1-dcache-loads                  #  269.077 M/sec                       (62.78%)
+        71,807,272      L1-dcache-load-misses            #   52.55% of all L1-dcache accesses   (62.72%)
+        67,066,706      LLC-loads                        #  132.062 M/sec                       (49.93%)
+        34,391,380      LLC-load-misses                  #   51.28% of all LL-cache accesses    (49.73%)
+
+       2.002248489 seconds time elapsed
+
+Test starst: 24 1 4
+
+ Performance counter stats for process id '542707':
+
+            505.60 msec task-clock                       #    0.253 CPUs utilized             
+                 3      context-switches                 #    5.934 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.956 /sec                      
+     2,003,858,066      cycles                           #    3.963 GHz                         (49.94%)
+       475,653,837      instructions                     #    0.24  insn per cycle              (62.59%)
+        71,148,284      branches                         #  140.721 M/sec                       (62.63%)
+        18,405,323      branch-misses                    #   25.87% of all branches             (62.62%)
+       136,853,512      L1-dcache-loads                  #  270.676 M/sec                       (62.62%)
+        71,886,450      L1-dcache-load-misses            #   52.53% of all L1-dcache accesses   (62.52%)
+        67,057,964      LLC-loads                        #  132.631 M/sec                       (49.83%)
+        34,306,974      LLC-load-misses                  #   51.16% of all LL-cache accesses    (49.84%)
+
+       2.002228828 seconds time elapsed
+
+Test starst: 24 1 5
+
+ Performance counter stats for process id '542721':
+
+            554.98 msec task-clock                       #    0.277 CPUs utilized             
+                 4      context-switches                 #    7.207 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.604 /sec                      
+     2,195,472,999      cycles                           #    3.956 GHz                         (49.87%)
+       475,695,884      instructions                     #    0.22  insn per cycle              (62.48%)
+        71,092,533      branches                         #  128.099 M/sec                       (62.64%)
+        18,391,914      branch-misses                    #   25.87% of all branches             (62.70%)
+       137,034,763      L1-dcache-loads                  #  246.919 M/sec                       (62.70%)
+        91,835,927      L1-dcache-load-misses            #   67.02% of all L1-dcache accesses   (62.57%)
+        68,297,491      LLC-loads                        #  123.063 M/sec                       (49.80%)
+        33,884,551      LLC-load-misses                  #   49.61% of all LL-cache accesses    (49.73%)
+
+       2.002198530 seconds time elapsed
+
+Test starst: 24 1 6
+
+ Performance counter stats for process id '542735':
+
+            552.90 msec task-clock                       #    0.276 CPUs utilized             
+                 6      context-switches                 #   10.852 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.617 /sec                      
+     2,181,986,134      cycles                           #    3.946 GHz                         (50.06%)
+       475,650,444      instructions                     #    0.22  insn per cycle              (62.56%)
+        71,117,636      branches                         #  128.625 M/sec                       (62.56%)
+        18,396,441      branch-misses                    #   25.87% of all branches             (62.56%)
+       136,991,832      L1-dcache-loads                  #  247.768 M/sec                       (62.56%)
+        91,796,673      L1-dcache-load-misses            #   67.01% of all L1-dcache accesses   (62.42%)
+        68,196,603      LLC-loads                        #  123.342 M/sec                       (49.92%)
+        33,861,635      LLC-load-misses                  #   49.65% of all LL-cache accesses    (49.92%)
+
+       2.002207992 seconds time elapsed
+
+Test starst: 24 1 7
+
+ Performance counter stats for process id '542749':
+
+            554.97 msec task-clock                       #    0.277 CPUs utilized             
+                 8      context-switches                 #   14.415 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.604 /sec                      
+     2,193,365,618      cycles                           #    3.952 GHz                         (49.78%)
+       475,594,183      instructions                     #    0.22  insn per cycle              (62.39%)
+        71,191,266      branches                         #  128.281 M/sec                       (62.56%)
+        18,421,089      branch-misses                    #   25.88% of all branches             (62.71%)
+       137,091,887      L1-dcache-loads                  #  247.028 M/sec                       (62.70%)
+        91,885,319      L1-dcache-load-misses            #   67.02% of all L1-dcache accesses   (62.65%)
+        68,177,922      LLC-loads                        #  122.851 M/sec                       (49.87%)
+        33,825,618      LLC-load-misses                  #   49.61% of all LL-cache accesses    (49.72%)
+
+       2.002201177 seconds time elapsed
+
+Test starst: 24 1 8
+
+ Performance counter stats for process id '542763':
+
+            552.95 msec task-clock                       #    0.276 CPUs utilized             
+                 6      context-switches                 #   10.851 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.617 /sec                      
+     2,181,488,292      cycles                           #    3.945 GHz                         (50.06%)
+       475,586,193      instructions                     #    0.22  insn per cycle              (62.57%)
+        71,122,937      branches                         #  128.625 M/sec                       (62.56%)
+        18,385,604      branch-misses                    #   25.85% of all branches             (62.56%)
+       137,044,196      L1-dcache-loads                  #  247.843 M/sec                       (62.57%)
+        92,037,962      L1-dcache-load-misses            #   67.16% of all L1-dcache accesses   (62.42%)
+        68,266,810      LLC-loads                        #  123.460 M/sec                       (49.92%)
+        33,815,156      LLC-load-misses                  #   49.53% of all LL-cache accesses    (49.91%)
+
+       2.002192530 seconds time elapsed
+
+Test starst: 24 1 9
+
+ Performance counter stats for process id '542777':
+
+            554.37 msec task-clock                       #    0.277 CPUs utilized             
+                 7      context-switches                 #   12.627 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.608 /sec                      
+     2,191,355,008      cycles                           #    3.953 GHz                         (49.87%)
+       475,129,621      instructions                     #    0.22  insn per cycle              (62.49%)
+        71,039,833      branches                         #  128.145 M/sec                       (62.66%)
+        18,387,597      branch-misses                    #   25.88% of all branches             (62.66%)
+       137,101,136      L1-dcache-loads                  #  247.309 M/sec                       (62.68%)
+        91,991,667      L1-dcache-load-misses            #   67.10% of all L1-dcache accesses   (62.58%)
+        68,385,718      LLC-loads                        #  123.357 M/sec                       (49.79%)
+        33,846,524      LLC-load-misses                  #   49.49% of all LL-cache accesses    (49.77%)
+
+       2.002194333 seconds time elapsed
+
+Test starst: 24 1 10
+
+ Performance counter stats for process id '542791':
+
+            535.36 msec task-clock                       #    0.267 CPUs utilized             
+                 7      context-switches                 #   13.075 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    3.736 /sec                      
+     2,114,756,725      cycles                           #    3.950 GHz                         (49.94%)
+       475,547,142      instructions                     #    0.22  insn per cycle              (62.45%)
+        71,182,067      branches                         #  132.961 M/sec                       (62.47%)
+        18,436,695      branch-misses                    #   25.90% of all branches             (62.47%)
+       137,160,197      L1-dcache-loads                  #  256.201 M/sec                       (62.55%)
+        84,088,348      L1-dcache-load-misses            #   61.31% of all L1-dcache accesses   (62.56%)
+        67,672,952      LLC-loads                        #  126.406 M/sec                       (50.04%)
+        33,958,299      LLC-load-misses                  #   50.18% of all LL-cache accesses    (49.97%)
+
+       2.002236234 seconds time elapsed
+
+Test starst: 25 1 1
+
+ Performance counter stats for process id '542805':
+
+          1,110.34 msec task-clock                       #    0.370 CPUs utilized             
+                 8      context-switches                 #    7.205 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.801 /sec                      
+     4,392,568,277      cycles                           #    3.956 GHz                         (49.93%)
+       951,054,484      instructions                     #    0.22  insn per cycle              (62.45%)
+       142,401,921      branches                         #  128.250 M/sec                       (62.46%)
+        36,840,336      branch-misses                    #   25.87% of all branches             (62.45%)
+       274,192,370      L1-dcache-loads                  #  246.944 M/sec                       (62.53%)
+       184,862,830      L1-dcache-load-misses            #   67.42% of all L1-dcache accesses   (62.58%)
+       136,818,015      LLC-loads                        #  123.221 M/sec                       (50.06%)
+        68,678,932      LLC-load-misses                  #   50.20% of all LL-cache accesses    (49.98%)
+
+       3.003217875 seconds time elapsed
+
+Test starst: 25 1 2
+
+ Performance counter stats for process id '542830':
+
+          1,109.23 msec task-clock                       #    0.369 CPUs utilized             
+                 8      context-switches                 #    7.212 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.803 /sec                      
+     4,383,901,852      cycles                           #    3.952 GHz                         (49.89%)
+       950,514,877      instructions                     #    0.22  insn per cycle              (62.41%)
+       142,281,148      branches                         #  128.270 M/sec                       (62.43%)
+        36,813,850      branch-misses                    #   25.87% of all branches             (62.51%)
+       273,802,858      L1-dcache-loads                  #  246.841 M/sec                       (62.60%)
+       183,162,385      L1-dcache-load-misses            #   66.90% of all L1-dcache accesses   (62.63%)
+       137,131,745      LLC-loads                        #  123.628 M/sec                       (50.02%)
+        68,828,270      LLC-load-misses                  #   50.19% of all LL-cache accesses    (49.93%)
+
+       3.003359046 seconds time elapsed
+
+Test starst: 25 1 3
+
+ Performance counter stats for process id '542850':
+
+          1,115.07 msec task-clock                       #    0.371 CPUs utilized             
+                10      context-switches                 #    8.968 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.794 /sec                      
+     4,403,334,333      cycles                           #    3.949 GHz                         (49.92%)
+       950,836,559      instructions                     #    0.22  insn per cycle              (62.47%)
+       142,353,944      branches                         #  127.664 M/sec                       (62.57%)
+        36,813,926      branch-misses                    #   25.86% of all branches             (62.62%)
+       274,090,815      L1-dcache-loads                  #  245.806 M/sec                       (62.61%)
+       185,939,490      L1-dcache-load-misses            #   67.84% of all L1-dcache accesses   (62.54%)
+       137,015,198      LLC-loads                        #  122.876 M/sec                       (49.89%)
+        68,713,504      LLC-load-misses                  #   50.15% of all LL-cache accesses    (49.85%)
+
+       3.003291966 seconds time elapsed
+
+Test starst: 25 1 4
+
+ Performance counter stats for process id '542871':
+
+          1,104.15 msec task-clock                       #    0.368 CPUs utilized             
+                 8      context-switches                 #    7.245 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.811 /sec                      
+     4,358,423,704      cycles                           #    3.947 GHz                         (50.02%)
+       951,411,188      instructions                     #    0.22  insn per cycle              (62.51%)
+       142,438,033      branches                         #  129.002 M/sec                       (62.52%)
+        36,828,844      branch-misses                    #   25.86% of all branches             (62.51%)
+       274,008,752      L1-dcache-loads                  #  248.163 M/sec                       (62.51%)
+       181,002,595      L1-dcache-load-misses            #   66.06% of all L1-dcache accesses   (62.48%)
+       136,734,656      LLC-loads                        #  123.837 M/sec                       (49.98%)
+        68,809,760      LLC-load-misses                  #   50.32% of all LL-cache accesses    (49.99%)
+
+       3.002672025 seconds time elapsed
+
+Test starst: 25 1 5
+
+ Performance counter stats for process id '542891':
+
+          1,112.90 msec task-clock                       #    0.371 CPUs utilized             
+                 6      context-switches                 #    5.391 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.797 /sec                      
+     4,402,209,308      cycles                           #    3.956 GHz                         (50.00%)
+       951,747,258      instructions                     #    0.22  insn per cycle              (62.53%)
+       142,373,552      branches                         #  127.930 M/sec                       (62.53%)
+        36,796,136      branch-misses                    #   25.84% of all branches             (62.53%)
+       273,851,509      L1-dcache-loads                  #  246.069 M/sec                       (62.53%)
+       185,581,238      L1-dcache-load-misses            #   67.77% of all L1-dcache accesses   (62.48%)
+       137,082,408      LLC-loads                        #  123.175 M/sec                       (49.96%)
+        68,791,382      LLC-load-misses                  #   50.18% of all LL-cache accesses    (49.96%)
+
+       3.003331063 seconds time elapsed
+
+Test starst: 25 1 6
+
+ Performance counter stats for process id '542911':
+
+          1,112.65 msec task-clock                       #    0.370 CPUs utilized             
+                 7      context-switches                 #    6.291 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.798 /sec                      
+     4,395,916,509      cycles                           #    3.951 GHz                         (50.00%)
+       951,694,334      instructions                     #    0.22  insn per cycle              (62.53%)
+       142,450,236      branches                         #  128.027 M/sec                       (62.53%)
+        36,817,830      branch-misses                    #   25.85% of all branches             (62.53%)
+       273,825,483      L1-dcache-loads                  #  246.101 M/sec                       (62.52%)
+       184,595,888      L1-dcache-load-misses            #   67.41% of all L1-dcache accesses   (62.49%)
+       136,921,759      LLC-loads                        #  123.059 M/sec                       (49.96%)
+        68,715,456      LLC-load-misses                  #   50.19% of all LL-cache accesses    (49.96%)
+
+       3.003228009 seconds time elapsed
+
+Test starst: 25 1 7
+
+ Performance counter stats for process id '542931':
+
+          1,113.28 msec task-clock                       #    0.371 CPUs utilized             
+                 8      context-switches                 #    7.186 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.796 /sec                      
+     4,396,015,282      cycles                           #    3.949 GHz                         (50.01%)
+       950,601,779      instructions                     #    0.22  insn per cycle              (62.54%)
+       142,106,446      branches                         #  127.646 M/sec                       (62.54%)
+        36,805,703      branch-misses                    #   25.90% of all branches             (62.55%)
+       274,131,889      L1-dcache-loads                  #  246.237 M/sec                       (62.55%)
+       185,348,219      L1-dcache-load-misses            #   67.61% of all L1-dcache accesses   (62.48%)
+       137,113,079      LLC-loads                        #  123.161 M/sec                       (49.94%)
+        68,741,306      LLC-load-misses                  #   50.13% of all LL-cache accesses    (49.94%)
+
+       3.002471564 seconds time elapsed
+
+Test starst: 25 1 8
+
+ Performance counter stats for process id '542951':
+
+          1,110.92 msec task-clock                       #    0.370 CPUs utilized             
+                 8      context-switches                 #    7.201 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.800 /sec                      
+     4,392,976,550      cycles                           #    3.954 GHz                         (49.96%)
+       951,582,196      instructions                     #    0.22  insn per cycle              (62.47%)
+       142,364,591      branches                         #  128.150 M/sec                       (62.47%)
+        36,806,586      branch-misses                    #   25.85% of all branches             (62.48%)
+       273,921,350      L1-dcache-loads                  #  246.572 M/sec                       (62.50%)
+       184,672,944      L1-dcache-load-misses            #   67.42% of all L1-dcache accesses   (62.55%)
+       136,967,469      LLC-loads                        #  123.292 M/sec                       (50.04%)
+        68,770,518      LLC-load-misses                  #   50.21% of all LL-cache accesses    (50.00%)
+
+       3.003224619 seconds time elapsed
+
+Test starst: 25 1 9
+
+ Performance counter stats for process id '542971':
+
+          1,117.72 msec task-clock                       #    0.372 CPUs utilized             
+                 7      context-switches                 #    6.263 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.789 /sec                      
+     4,417,668,251      cycles                           #    3.952 GHz                         (49.91%)
+       951,750,298      instructions                     #    0.22  insn per cycle              (62.42%)
+       142,399,153      branches                         #  127.402 M/sec                       (62.42%)
+        36,794,141      branch-misses                    #   25.84% of all branches             (62.46%)
+       273,786,767      L1-dcache-loads                  #  244.952 M/sec                       (62.54%)
+       185,864,093      L1-dcache-load-misses            #   67.89% of all L1-dcache accesses   (62.62%)
+       136,944,184      LLC-loads                        #  122.522 M/sec                       (50.07%)
+        68,779,480      LLC-load-misses                  #   50.22% of all LL-cache accesses    (49.98%)
+
+       3.003241065 seconds time elapsed
+
+Test starst: 25 1 10
+
+ Performance counter stats for process id '542991':
+
+          1,114.21 msec task-clock                       #    0.371 CPUs utilized             
+                 8      context-switches                 #    7.180 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    1.795 /sec                      
+     4,400,559,486      cycles                           #    3.949 GHz                         (49.97%)
+       950,601,026      instructions                     #    0.22  insn per cycle              (62.53%)
+       142,126,113      branches                         #  127.558 M/sec                       (62.57%)
+        36,779,198      branch-misses                    #   25.88% of all branches             (62.57%)
+       274,017,112      L1-dcache-loads                  #  245.930 M/sec                       (62.58%)
+       184,954,190      L1-dcache-load-misses            #   67.50% of all L1-dcache accesses   (62.51%)
+       137,288,010      LLC-loads                        #  123.216 M/sec                       (49.90%)
+        68,788,722      LLC-load-misses                  #   50.11% of all LL-cache accesses    (49.89%)
+
+       3.003234333 seconds time elapsed
+
+Test starst: 26 1 1
+
+ Performance counter stats for process id '543011':
+
+          2,216.52 msec task-clock                       #    0.554 CPUs utilized             
+                16      context-switches                 #    7.219 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.902 /sec                      
+     8,763,816,380      cycles                           #    3.954 GHz                         (50.01%)
+     1,901,757,090      instructions                     #    0.22  insn per cycle              (62.51%)
+       284,073,542      branches                         #  128.162 M/sec                       (62.51%)
+        73,452,946      branch-misses                    #   25.86% of all branches             (62.51%)
+       547,631,018      L1-dcache-loads                  #  247.068 M/sec                       (62.52%)
+       371,547,172      L1-dcache-load-misses            #   67.85% of all L1-dcache accesses   (62.49%)
+       275,719,409      LLC-loads                        #  124.393 M/sec                       (49.99%)
+       139,340,253      LLC-load-misses                  #   50.54% of all LL-cache accesses    (49.98%)
+
+       4.004283649 seconds time elapsed
+
+Test starst: 26 1 2
+
+ Performance counter stats for process id '543044':
+
+          2,215.72 msec task-clock                       #    0.553 CPUs utilized             
+                19      context-switches                 #    8.575 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.903 /sec                      
+     8,770,529,715      cycles                           #    3.958 GHz                         (50.00%)
+     1,903,457,619      instructions                     #    0.22  insn per cycle              (62.50%)
+       284,488,588      branches                         #  128.396 M/sec                       (62.50%)
+        73,599,396      branch-misses                    #   25.87% of all branches             (62.51%)
+       547,543,113      L1-dcache-loads                  #  247.118 M/sec                       (62.50%)
+       370,877,500      L1-dcache-load-misses            #   67.73% of all L1-dcache accesses   (62.50%)
+       274,928,602      LLC-loads                        #  124.081 M/sec                       (50.00%)
+       139,098,079      LLC-load-misses                  #   50.59% of all LL-cache accesses    (50.00%)
+
+       4.004313895 seconds time elapsed
+
+Test starst: 26 1 3
+
+ Performance counter stats for process id '543077':
+
+          2,220.54 msec task-clock                       #    0.555 CPUs utilized             
+                16      context-switches                 #    7.205 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.901 /sec                      
+     8,774,342,926      cycles                           #    3.951 GHz                         (49.92%)
+     1,902,527,547      instructions                     #    0.22  insn per cycle              (62.44%)
+       284,439,822      branches                         #  128.095 M/sec                       (62.48%)
+        73,602,875      branch-misses                    #   25.88% of all branches             (62.53%)
+       547,551,030      L1-dcache-loads                  #  246.585 M/sec                       (62.57%)
+       371,155,039      L1-dcache-load-misses            #   67.78% of all L1-dcache accesses   (62.56%)
+       274,950,811      LLC-loads                        #  123.822 M/sec                       (49.99%)
+       139,065,601      LLC-load-misses                  #   50.58% of all LL-cache accesses    (49.95%)
+
+       4.004301519 seconds time elapsed
+
+Test starst: 26 1 4
+
+ Performance counter stats for process id '543109':
+
+          2,181.95 msec task-clock                       #    0.545 CPUs utilized             
+                18      context-switches                 #    8.249 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.917 /sec                      
+     8,626,946,089      cycles                           #    3.954 GHz                         (49.95%)
+     1,901,579,404      instructions                     #    0.22  insn per cycle              (62.47%)
+       284,577,087      branches                         #  130.423 M/sec                       (62.48%)
+        73,659,885      branch-misses                    #   25.88% of all branches             (62.48%)
+       548,074,679      L1-dcache-loads                  #  251.186 M/sec                       (62.52%)
+       356,363,043      L1-dcache-load-misses            #   65.02% of all L1-dcache accesses   (62.55%)
+       274,415,832      LLC-loads                        #  125.766 M/sec                       (50.03%)
+       138,877,029      LLC-load-misses                  #   50.61% of all LL-cache accesses    (49.99%)
+
+       4.003779018 seconds time elapsed
+
+Test starst: 26 1 5
+
+ Performance counter stats for process id '543141':
+
+          2,208.18 msec task-clock                       #    0.551 CPUs utilized             
+                15      context-switches                 #    6.793 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.906 /sec                      
+     8,730,171,955      cycles                           #    3.954 GHz                         (50.01%)
+     1,903,466,963      instructions                     #    0.22  insn per cycle              (62.51%)
+       284,402,862      branches                         #  128.795 M/sec                       (62.50%)
+        73,560,894      branch-misses                    #   25.87% of all branches             (62.50%)
+       547,338,431      L1-dcache-loads                  #  247.868 M/sec                       (62.50%)
+       367,781,728      L1-dcache-load-misses            #   67.19% of all L1-dcache accesses   (62.49%)
+       275,036,833      LLC-loads                        #  124.554 M/sec                       (49.99%)
+       139,101,661      LLC-load-misses                  #   50.58% of all LL-cache accesses    (50.00%)
+
+       4.004407349 seconds time elapsed
+
+Test starst: 26 1 6
+
+ Performance counter stats for process id '543173':
+
+          2,217.21 msec task-clock                       #    0.554 CPUs utilized             
+                18      context-switches                 #    8.118 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.902 /sec                      
+     8,750,108,430      cycles                           #    3.946 GHz                         (49.97%)
+     1,898,132,276      instructions                     #    0.22  insn per cycle              (62.51%)
+       284,147,089      branches                         #  128.155 M/sec                       (62.53%)
+        73,560,907      branch-misses                    #   25.89% of all branches             (62.53%)
+       548,465,281      L1-dcache-loads                  #  247.367 M/sec                       (62.53%)
+       369,719,132      L1-dcache-load-misses            #   67.41% of all L1-dcache accesses   (62.51%)
+       275,208,512      LLC-loads                        #  124.124 M/sec                       (49.96%)
+       138,899,897      LLC-load-misses                  #   50.47% of all LL-cache accesses    (49.96%)
+
+       4.004425816 seconds time elapsed
+
+Test starst: 26 1 7
+
+ Performance counter stats for process id '543206':
+
+          2,219.19 msec task-clock                       #    0.554 CPUs utilized             
+                13      context-switches                 #    5.858 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.901 /sec                      
+     8,772,459,532      cycles                           #    3.953 GHz                         (49.93%)
+     1,904,258,867      instructions                     #    0.22  insn per cycle              (62.46%)
+       284,441,374      branches                         #  128.173 M/sec                       (62.51%)
+        73,537,084      branch-misses                    #   25.85% of all branches             (62.55%)
+       546,745,922      L1-dcache-loads                  #  246.372 M/sec                       (62.55%)
+       370,436,101      L1-dcache-load-misses            #   67.75% of all L1-dcache accesses   (62.55%)
+       275,048,194      LLC-loads                        #  123.941 M/sec                       (49.98%)
+       139,303,961      LLC-load-misses                  #   50.65% of all LL-cache accesses    (49.93%)
+
+       4.004430466 seconds time elapsed
+
+Test starst: 26 1 8
+
+ Performance counter stats for process id '543238':
+
+          2,220.07 msec task-clock                       #    0.554 CPUs utilized             
+                18      context-switches                 #    8.108 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.901 /sec                      
+     8,774,366,764      cycles                           #    3.952 GHz                         (49.93%)
+     1,902,820,326      instructions                     #    0.22  insn per cycle              (62.46%)
+       284,174,127      branches                         #  128.002 M/sec                       (62.50%)
+        73,520,069      branch-misses                    #   25.87% of all branches             (62.56%)
+       547,174,074      L1-dcache-loads                  #  246.467 M/sec                       (62.58%)
+       370,362,913      L1-dcache-load-misses            #   67.69% of all L1-dcache accesses   (62.55%)
+       275,272,571      LLC-loads                        #  123.993 M/sec                       (49.97%)
+       139,331,478      LLC-load-misses                  #   50.62% of all LL-cache accesses    (49.92%)
+
+       4.004407126 seconds time elapsed
+
+Test starst: 26 1 9
+
+ Performance counter stats for process id '543270':
+
+          2,201.39 msec task-clock                       #    0.550 CPUs utilized             
+                16      context-switches                 #    7.268 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.909 /sec                      
+     8,695,628,306      cycles                           #    3.950 GHz                         (49.99%)
+     1,900,391,741      instructions                     #    0.22  insn per cycle              (62.52%)
+       284,304,116      branches                         #  129.148 M/sec                       (62.52%)
+        73,630,751      branch-misses                    #   25.90% of all branches             (62.53%)
+       547,874,028      L1-dcache-loads                  #  248.877 M/sec                       (62.53%)
+       364,705,679      L1-dcache-load-misses            #   66.57% of all L1-dcache accesses   (62.50%)
+       274,995,965      LLC-loads                        #  124.919 M/sec                       (49.97%)
+       139,025,101      LLC-load-misses                  #   50.56% of all LL-cache accesses    (49.97%)
+
+       4.003714002 seconds time elapsed
+
+Test starst: 26 1 10
+
+ Performance counter stats for process id '543302':
+
+          2,190.20 msec task-clock                       #    0.547 CPUs utilized             
+                19      context-switches                 #    8.675 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.913 /sec                      
+     8,658,064,570      cycles                           #    3.953 GHz                         (49.97%)
+     1,900,580,417      instructions                     #    0.22  insn per cycle              (62.48%)
+       284,365,386      branches                         #  129.835 M/sec                       (62.48%)
+        73,635,790      branch-misses                    #   25.89% of all branches             (62.49%)
+       548,016,556      L1-dcache-loads                  #  250.213 M/sec                       (62.53%)
+       358,427,610      L1-dcache-load-misses            #   65.40% of all L1-dcache accesses   (62.54%)
+       274,547,123      LLC-loads                        #  125.352 M/sec                       (50.01%)
+       138,962,111      LLC-load-misses                  #   50.62% of all LL-cache accesses    (49.98%)
+
+       4.004410955 seconds time elapsed
+
+Test starst: 27 1 1
+
+ Performance counter stats for process id '543334':
+
+          5,315.42 msec task-clock                       #    0.759 CPUs utilized             
+                41      context-switches                 #    7.713 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.376 /sec                      
+    20,987,772,931      cycles                           #    3.948 GHz                         (49.97%)
+     3,807,938,301      instructions                     #    0.18  insn per cycle              (62.49%)
+       569,929,912      branches                         #  107.222 M/sec                       (62.51%)
+       147,084,794      branch-misses                    #   25.81% of all branches             (62.53%)
+     1,098,244,136      L1-dcache-loads                  #  206.615 M/sec                       (62.53%)
+       753,322,752      L1-dcache-load-misses            #   68.59% of all L1-dcache accesses   (62.51%)
+       548,712,189      LLC-loads                        #  103.230 M/sec                       (49.98%)
+       338,691,550      LLC-load-misses                  #   61.72% of all LL-cache accesses    (49.96%)
+
+       7.007709816 seconds time elapsed
+
+Test starst: 27 1 2
+
+ Performance counter stats for process id '543391':
+
+          5,327.59 msec task-clock                       #    0.760 CPUs utilized             
+                35      context-switches                 #    6.570 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.375 /sec                      
+    21,020,147,260      cycles                           #    3.946 GHz                         (50.00%)
+     3,807,501,497      instructions                     #    0.18  insn per cycle              (62.50%)
+       569,625,948      branches                         #  106.920 M/sec                       (62.49%)
+       147,118,506      branch-misses                    #   25.83% of all branches             (62.51%)
+     1,098,116,481      L1-dcache-loads                  #  206.119 M/sec                       (62.51%)
+       751,220,229      L1-dcache-load-misses            #   68.41% of all L1-dcache accesses   (62.51%)
+       548,763,529      LLC-loads                        #  103.004 M/sec                       (50.00%)
+       339,163,658      LLC-load-misses                  #   61.81% of all LL-cache accesses    (50.00%)
+
+       7.007713798 seconds time elapsed
+
+Test starst: 27 1 3
+
+ Performance counter stats for process id '543448':
+
+          5,336.60 msec task-clock                       #    0.762 CPUs utilized             
+                34      context-switches                 #    6.371 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.375 /sec                      
+    21,069,285,057      cycles                           #    3.948 GHz                         (49.99%)
+     3,808,769,289      instructions                     #    0.18  insn per cycle              (62.50%)
+       569,676,287      branches                         #  106.749 M/sec                       (62.50%)
+       147,119,874      branch-misses                    #   25.83% of all branches             (62.51%)
+     1,098,155,873      L1-dcache-loads                  #  205.778 M/sec                       (62.51%)
+       757,669,874      L1-dcache-load-misses            #   68.99% of all L1-dcache accesses   (62.51%)
+       548,776,594      LLC-loads                        #  102.833 M/sec                       (49.99%)
+       339,146,090      LLC-load-misses                  #   61.80% of all LL-cache accesses    (49.99%)
+
+       7.007493019 seconds time elapsed
+
+Test starst: 27 1 4
+
+ Performance counter stats for process id '543505':
+
+          5,310.99 msec task-clock                       #    0.758 CPUs utilized             
+                41      context-switches                 #    7.720 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.377 /sec                      
+    20,979,547,049      cycles                           #    3.950 GHz                         (50.00%)
+     3,811,944,725      instructions                     #    0.18  insn per cycle              (62.49%)
+       570,212,430      branches                         #  107.365 M/sec                       (62.49%)
+       147,118,862      branch-misses                    #   25.80% of all branches             (62.49%)
+     1,097,402,503      L1-dcache-loads                  #  206.629 M/sec                       (62.49%)
+       749,971,706      L1-dcache-load-misses            #   68.34% of all L1-dcache accesses   (62.50%)
+       548,701,088      LLC-loads                        #  103.314 M/sec                       (50.01%)
+       339,032,853      LLC-load-misses                  #   61.79% of all LL-cache accesses    (50.01%)
+
+       7.007693550 seconds time elapsed
+
+Test starst: 27 1 5
+
+ Performance counter stats for process id '543567':
+
+          5,393.80 msec task-clock                       #    0.770 CPUs utilized             
+                33      context-switches                 #    6.118 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.371 /sec                      
+    21,293,389,252      cycles                           #    3.948 GHz                         (50.00%)
+     3,811,960,311      instructions                     #    0.18  insn per cycle              (62.51%)
+       570,349,333      branches                         #  105.742 M/sec                       (62.52%)
+       147,027,973      branch-misses                    #   25.78% of all branches             (62.51%)
+     1,097,463,050      L1-dcache-loads                  #  203.467 M/sec                       (62.51%)
+       757,325,859      L1-dcache-load-misses            #   69.01% of all L1-dcache accesses   (62.49%)
+       548,532,420      LLC-loads                        #  101.697 M/sec                       (49.97%)
+       342,677,514      LLC-load-misses                  #   62.47% of all LL-cache accesses    (49.98%)
+
+       7.007062413 seconds time elapsed
+
+Test starst: 27 1 6
+
+ Performance counter stats for process id '543626':
+
+          5,341.79 msec task-clock                       #    0.762 CPUs utilized             
+                34      context-switches                 #    6.365 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.374 /sec                      
+    21,084,481,320      cycles                           #    3.947 GHz                         (49.98%)
+     3,809,466,632      instructions                     #    0.18  insn per cycle              (62.49%)
+       569,795,046      branches                         #  106.667 M/sec                       (62.48%)
+       146,980,219      branch-misses                    #   25.80% of all branches             (62.50%)
+     1,097,490,711      L1-dcache-loads                  #  205.454 M/sec                       (62.52%)
+       755,496,266      L1-dcache-load-misses            #   68.84% of all L1-dcache accesses   (62.53%)
+       549,209,258      LLC-loads                        #  102.814 M/sec                       (50.01%)
+       339,865,699      LLC-load-misses                  #   61.88% of all LL-cache accesses    (49.99%)
+
+       7.007240348 seconds time elapsed
+
+Test starst: 27 1 7
+
+ Performance counter stats for process id '543684':
+
+          5,297.83 msec task-clock                       #    0.756 CPUs utilized             
+                32      context-switches                 #    6.040 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.378 /sec                      
+    20,937,857,497      cycles                           #    3.952 GHz                         (49.99%)
+     3,814,189,846      instructions                     #    0.18  insn per cycle              (62.50%)
+       570,015,501      branches                         #  107.594 M/sec                       (62.51%)
+       147,030,806      branch-misses                    #   25.79% of all branches             (62.51%)
+     1,096,906,569      L1-dcache-loads                  #  207.048 M/sec                       (62.51%)
+       752,218,687      L1-dcache-load-misses            #   68.58% of all L1-dcache accesses   (62.51%)
+       548,935,654      LLC-loads                        #  103.615 M/sec                       (49.98%)
+       337,907,022      LLC-load-misses                  #   61.56% of all LL-cache accesses    (49.98%)
+
+       7.007622796 seconds time elapsed
+
+Test starst: 27 1 8
+
+ Performance counter stats for process id '543741':
+
+          5,345.24 msec task-clock                       #    0.763 CPUs utilized             
+                43      context-switches                 #    8.045 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.374 /sec                      
+    21,098,021,351      cycles                           #    3.947 GHz                         (49.98%)
+     3,811,861,518      instructions                     #    0.18  insn per cycle              (62.50%)
+       570,030,786      branches                         #  106.643 M/sec                       (62.51%)
+       147,076,023      branch-misses                    #   25.80% of all branches             (62.52%)
+     1,097,340,989      L1-dcache-loads                  #  205.293 M/sec                       (62.52%)
+       757,550,502      L1-dcache-load-misses            #   69.04% of all L1-dcache accesses   (62.52%)
+       548,824,376      LLC-loads                        #  102.675 M/sec                       (49.98%)
+       339,593,019      LLC-load-misses                  #   61.88% of all LL-cache accesses    (49.98%)
+
+       7.007641442 seconds time elapsed
+
+Test starst: 27 1 9
+
+ Performance counter stats for process id '543798':
+
+          5,357.72 msec task-clock                       #    0.765 CPUs utilized             
+                42      context-switches                 #    7.839 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.373 /sec                      
+    21,162,207,017      cycles                           #    3.950 GHz                         (49.99%)
+     3,812,175,603      instructions                     #    0.18  insn per cycle              (62.50%)
+       570,271,660      branches                         #  106.439 M/sec                       (62.48%)
+       147,124,282      branch-misses                    #   25.80% of all branches             (62.49%)
+     1,098,177,940      L1-dcache-loads                  #  204.971 M/sec                       (62.51%)
+       755,516,030      L1-dcache-load-misses            #   68.80% of all L1-dcache accesses   (62.52%)
+       548,513,123      LLC-loads                        #  102.378 M/sec                       (50.02%)
+       341,088,800      LLC-load-misses                  #   62.18% of all LL-cache accesses    (50.00%)
+
+       7.007713216 seconds time elapsed
+
+Test starst: 27 1 10
+
+ Performance counter stats for process id '543855':
+
+          5,267.65 msec task-clock                       #    0.752 CPUs utilized             
+                36      context-switches                 #    6.834 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.380 /sec                      
+    20,794,076,276      cycles                           #    3.948 GHz                         (49.97%)
+     3,809,868,071      instructions                     #    0.18  insn per cycle              (62.48%)
+       569,979,304      branches                         #  108.204 M/sec                       (62.50%)
+       147,127,636      branch-misses                    #   25.81% of all branches             (62.52%)
+     1,097,464,823      L1-dcache-loads                  #  208.341 M/sec                       (62.53%)
+       753,363,740      L1-dcache-load-misses            #   68.65% of all L1-dcache accesses   (62.52%)
+       548,855,557      LLC-loads                        #  104.194 M/sec                       (49.99%)
+       335,286,256      LLC-load-misses                  #   61.09% of all LL-cache accesses    (49.97%)
+
+       7.007711222 seconds time elapsed
+
+Test starst: 28 1 1
+
+ Performance counter stats for process id '543912':
+
+         11,529.57 msec task-clock                       #    0.886 CPUs utilized             
+                88      context-switches                 #    7.633 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.173 /sec                      
+    45,615,913,114      cycles                           #    3.956 GHz                         (50.00%)
+     7,633,205,614      instructions                     #    0.17  insn per cycle              (62.51%)
+     1,141,430,386      branches                         #   99.000 M/sec                       (62.50%)
+       293,998,818      branch-misses                    #   25.76% of all branches             (62.51%)
+     2,196,913,819      L1-dcache-loads                  #  190.546 M/sec                       (62.50%)
+     1,520,187,878      L1-dcache-load-misses            #   69.20% of all L1-dcache accesses   (62.50%)
+     1,098,006,733      LLC-loads                        #   95.234 M/sec                       (49.99%)
+       735,495,030      LLC-load-misses                  #   66.98% of all LL-cache accesses    (49.99%)
+
+      13.014280544 seconds time elapsed
+
+Test starst: 28 1 2
+
+ Performance counter stats for process id '544028':
+
+         11,333.63 msec task-clock                       #    0.871 CPUs utilized             
+                90      context-switches                 #    7.941 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.176 /sec                      
+    44,805,953,907      cycles                           #    3.953 GHz                         (50.00%)
+     7,627,691,323      instructions                     #    0.17  insn per cycle              (62.50%)
+     1,141,221,178      branches                         #  100.693 M/sec                       (62.50%)
+       294,122,929      branch-misses                    #   25.77% of all branches             (62.50%)
+     2,197,286,502      L1-dcache-loads                  #  193.873 M/sec                       (62.50%)
+     1,508,280,795      L1-dcache-load-misses            #   68.64% of all L1-dcache accesses   (62.50%)
+     1,097,502,003      LLC-loads                        #   96.836 M/sec                       (50.00%)
+       724,042,834      LLC-load-misses                  #   65.97% of all LL-cache accesses    (49.99%)
+
+      13.014206762 seconds time elapsed
+
+Test starst: 28 1 3
+
+ Performance counter stats for process id '544136':
+
+         11,459.11 msec task-clock                       #    0.881 CPUs utilized             
+                89      context-switches                 #    7.767 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,299,862,908      cycles                           #    3.953 GHz                         (49.98%)
+     7,628,032,233      instructions                     #    0.17  insn per cycle              (62.48%)
+     1,140,885,893      branches                         #   99.562 M/sec                       (62.49%)
+       293,946,219      branch-misses                    #   25.76% of all branches             (62.50%)
+     2,196,820,713      L1-dcache-loads                  #  191.710 M/sec                       (62.51%)
+     1,521,715,857      L1-dcache-load-misses            #   69.27% of all L1-dcache accesses   (62.52%)
+     1,098,463,685      LLC-loads                        #   95.859 M/sec                       (50.00%)
+       731,440,038      LLC-load-misses                  #   66.59% of all LL-cache accesses    (49.99%)
+
+      13.014039610 seconds time elapsed
+
+Test starst: 28 1 4
+
+ Performance counter stats for process id '544250':
+
+         11,443.42 msec task-clock                       #    0.879 CPUs utilized             
+                89      context-switches                 #    7.777 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,254,471,225      cycles                           #    3.955 GHz                         (49.99%)
+     7,627,581,685      instructions                     #    0.17  insn per cycle              (62.49%)
+     1,141,355,343      branches                         #   99.739 M/sec                       (62.50%)
+       293,937,275      branch-misses                    #   25.75% of all branches             (62.51%)
+     2,196,916,604      L1-dcache-loads                  #  191.981 M/sec                       (62.51%)
+     1,520,437,571      L1-dcache-load-misses            #   69.21% of all L1-dcache accesses   (62.50%)
+     1,098,070,088      LLC-loads                        #   95.956 M/sec                       (50.00%)
+       729,559,075      LLC-load-misses                  #   66.44% of all LL-cache accesses    (49.99%)
+
+      13.014261714 seconds time elapsed
+
+Test starst: 28 1 5
+
+ Performance counter stats for process id '544358':
+
+         11,431.03 msec task-clock                       #    0.878 CPUs utilized             
+               101      context-switches                 #    8.836 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,214,639,501      cycles                           #    3.955 GHz                         (50.01%)
+     7,627,418,213      instructions                     #    0.17  insn per cycle              (62.51%)
+     1,141,446,841      branches                         #   99.855 M/sec                       (62.51%)
+       293,897,683      branch-misses                    #   25.75% of all branches             (62.50%)
+     2,197,252,588      L1-dcache-loads                  #  192.218 M/sec                       (62.50%)
+     1,518,238,953      L1-dcache-load-misses            #   69.10% of all L1-dcache accesses   (62.50%)
+     1,097,257,449      LLC-loads                        #   95.989 M/sec                       (50.00%)
+       730,658,820      LLC-load-misses                  #   66.59% of all LL-cache accesses    (50.00%)
+
+      13.013554325 seconds time elapsed
+
+Test starst: 28 1 6
+
+ Performance counter stats for process id '544467':
+
+         11,426.29 msec task-clock                       #    0.878 CPUs utilized             
+                90      context-switches                 #    7.877 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,196,474,547      cycles                           #    3.955 GHz                         (50.00%)
+     7,626,873,303      instructions                     #    0.17  insn per cycle              (62.50%)
+     1,140,953,958      branches                         #   99.853 M/sec                       (62.50%)
+       293,919,944      branch-misses                    #   25.76% of all branches             (62.51%)
+     2,196,260,848      L1-dcache-loads                  #  192.211 M/sec                       (62.51%)
+     1,518,331,196      L1-dcache-load-misses            #   69.13% of all L1-dcache accesses   (62.50%)
+     1,098,261,497      LLC-loads                        #   96.117 M/sec                       (49.99%)
+       729,049,801      LLC-load-misses                  #   66.38% of all LL-cache accesses    (49.99%)
+
+      13.014208139 seconds time elapsed
+
+Test starst: 28 1 7
+
+ Performance counter stats for process id '544578':
+
+         11,506.97 msec task-clock                       #    0.884 CPUs utilized             
+                85      context-switches                 #    7.387 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.174 /sec                      
+    45,489,630,832      cycles                           #    3.953 GHz                         (49.99%)
+     7,625,461,675      instructions                     #    0.17  insn per cycle              (62.49%)
+     1,141,340,626      branches                         #   99.187 M/sec                       (62.51%)
+       294,103,121      branch-misses                    #   25.77% of all branches             (62.52%)
+     2,197,852,728      L1-dcache-loads                  #  191.002 M/sec                       (62.52%)
+     1,522,437,869      L1-dcache-load-misses            #   69.27% of all L1-dcache accesses   (62.50%)
+     1,097,557,216      LLC-loads                        #   95.382 M/sec                       (49.99%)
+       733,309,826      LLC-load-misses                  #   66.81% of all LL-cache accesses    (49.98%)
+
+      13.013825702 seconds time elapsed
+
+Test starst: 28 1 8
+
+ Performance counter stats for process id '544686':
+
+         11,443.39 msec task-clock                       #    0.879 CPUs utilized             
+               103      context-switches                 #    9.001 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,253,115,548      cycles                           #    3.955 GHz                         (49.99%)
+     7,631,589,617      instructions                     #    0.17  insn per cycle              (62.49%)
+     1,141,423,414      branches                         #   99.745 M/sec                       (62.49%)
+       293,997,187      branch-misses                    #   25.76% of all branches             (62.50%)
+     2,197,040,949      L1-dcache-loads                  #  191.992 M/sec                       (62.51%)
+     1,519,615,010      L1-dcache-load-misses            #   69.17% of all L1-dcache accesses   (62.51%)
+     1,098,010,650      LLC-loads                        #   95.952 M/sec                       (50.00%)
+       730,251,024      LLC-load-misses                  #   66.51% of all LL-cache accesses    (49.99%)
+
+      13.014155204 seconds time elapsed
+
+Test starst: 28 1 9
+
+ Performance counter stats for process id '544799':
+
+         11,455.08 msec task-clock                       #    0.880 CPUs utilized             
+                96      context-switches                 #    8.381 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.175 /sec                      
+    45,285,260,502      cycles                           #    3.953 GHz                         (49.99%)
+     7,626,662,537      instructions                     #    0.17  insn per cycle              (62.50%)
+     1,141,756,587      branches                         #   99.673 M/sec                       (62.51%)
+       294,199,228      branch-misses                    #   25.77% of all branches             (62.51%)
+     2,197,947,574      L1-dcache-loads                  #  191.875 M/sec                       (62.51%)
+     1,516,434,203      L1-dcache-load-misses            #   68.99% of all L1-dcache accesses   (62.50%)
+     1,097,287,435      LLC-loads                        #   95.790 M/sec                       (49.99%)
+       729,970,861      LLC-load-misses                  #   66.53% of all LL-cache accesses    (49.99%)
+
+      13.014276994 seconds time elapsed
+
+Test starst: 28 1 10
+
+ Performance counter stats for process id '544912':
+
+         11,467.60 msec task-clock                       #    0.881 CPUs utilized             
+                96      context-switches                 #    8.371 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                 2      page-faults                      #    0.174 /sec                      
+    45,340,195,671      cycles                           #    3.954 GHz                         (49.99%)
+     7,629,289,095      instructions                     #    0.17  insn per cycle              (62.50%)
+     1,141,443,067      branches                         #   99.536 M/sec                       (62.50%)
+       294,272,955      branch-misses                    #   25.78% of all branches             (62.51%)
+     2,197,939,294      L1-dcache-loads                  #  191.665 M/sec                       (62.51%)
+     1,524,892,784      L1-dcache-load-misses            #   69.38% of all L1-dcache accesses   (62.51%)
+     1,097,103,325      LLC-loads                        #   95.670 M/sec                       (49.99%)
+       730,794,788      LLC-load-misses                  #   66.61% of all LL-cache accesses    (49.99%)
+
+      13.014185252 seconds time elapsed
+
